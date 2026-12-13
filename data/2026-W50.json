@@ -59,5 +59,7 @@
 {"g":"hard","s":"Hardcore","a":["Thyron"],"t":"goodbye","ty":"Single","l":"Scantraxx","b":178.2,"k":"3A","e":9,"m":"bke","q":2,"kv":8,"kn":8,"eb":178.2,"lf":-3.5,"dz":0.9,"tv":"dfbfgihmiiffpbcb","md":"r0jzr804","ds":[["Chiptune",37],["Dubstep",31],["Hardcore",31]]},
 {"g":"hard","s":"Jumpstyle","a":["Mental Theo","Dr Rude","Runeforce"],"t":"Scorchbite","ty":"Single","l":"BOUNCE","b":155.5,"k":"12B","e":7,"m":"bke","q":2,"kv":5,"kn":8,"eb":155.5,"lf":-8.5,"dz":1.0,"tv":"e8cafgkkfgiikbhc","md":"8g8vz400","ds":[["Industrial",51],["Hardstyle",37],["EBM",11]]},
 {"g":"hard","s":"Hard Dance","a":["Mat Weasel Busters"],"t":"Fat Ball 03","ty":"EP","l":"Fat Ball","b":178.2,"e":9,"m":"be","kv":4,"kn":8,"eb":178.2,"lf":-6.0,"dz":1.4,"tv":"diqtmjijlpohjoeh","md":"804rr00j","ds":[["Drum n Bass",66],["Halftime",17],["Psy-Trance",17]],"ek":"11B"},
-{"g":"hardt","s":"Hard Techno","a":["Rikhter"],"t":"HOLBON, Pt. 1","ty":"EP","l":"DOMA","b":134.9,"k":"8A","e":2,"m":"bk","q":2,"kv":4,"kn":4,"eb":134.9,"lf":-15.0,"dz":0.9,"tv":"f000000077bedtob","md":"rvv0z48j","ds":[["Techno",37],["Neo Trance",31],["Trance",31]]}
+{"g":"hardt","s":"Hard Techno","a":["Rikhter"],"t":"HOLBON, Pt. 1","ty":"EP","l":"DOMA","b":134.9,"k":"8A","e":2,"m":"bk","q":2,"kv":4,"kn":4,"eb":134.9,"lf":-15.0,"dz":0.9,"tv":"f000000077bedtob","md":"rvv0z48j","ds":[["Techno",37],["Neo Trance",31],["Trance",31]]},
+{"g":"mini","s":"Deep Tech","a":["A.B.C.","Rossi.","Silva Bumpa"],"t":"PEOPLE IN THE PLACE","ty":"Single","l":"Room Two Recordings","b":132,"k":"9A"},
+{"g":"mini","s":"Deep Tech","a":["SEBS"],"t":"Talk 2 Me","ty":"Single","l":"Insomniac Records","b":131,"k":"3B"}
 ]
