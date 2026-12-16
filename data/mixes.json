@@ -22,7 +22,8 @@
 "bp": "",
 "n": "Gleiche Tonart. Lass den Groove lange übereinander laufen.",
 "at": 0,
-"e": 5
+"e": 5,
+"cv": "d:94bd9d267e1ac1ddf0de5da1f5333398"
 },
 {
 "ph": "",
@@ -65,7 +66,8 @@
 "Progressive House",
 21
 ]
-]
+],
+"cv": "d:d6f5b443b974dd52c4b202cf7dae876c"
 },
 {
 "ph": "",
@@ -87,7 +89,8 @@
 "bp": "",
 "n": "Gleiche Tonart. Vocal raus, dann die Melodie rein.",
 "at": 662,
-"e": 5
+"e": 5,
+"cv": "d:99686e25844002bd353470232c046218"
 },
 {
 "ph": "Melodic",
@@ -108,7 +111,8 @@
 "bp": "",
 "n": "Eine Stufe höher. Langer Übergang, die Melodien tragen sich.",
 "at": 951,
-"e": 5
+"e": 5,
+"cv": "a:Music221/v4/cc/19/1c/cc191ca9-99e3-5996-ecfb-1476a3fb2ad8/1200220354177.jpg"
 },
 {
 "ph": "",
@@ -130,7 +134,8 @@
 "bp": "",
 "n": "Gleiche Tonart. Im Break wechseln, dann trifft der Drop.",
 "at": 1237,
-"e": 5
+"e": 5,
+"cv": "a:Music221/v4/f9/e8/7e/f9e87e66-794a-9122-fc77-0eb7235af689/cover.jpg"
 },
 {
 "ph": "Future Rave",
@@ -173,7 +178,8 @@
 "House",
 21
 ]
-]
+],
+"cv": "d:fa80d8f1f1d34199878977ab8fab263f"
 },
 {
 "ph": "",
@@ -217,7 +223,8 @@
 "Tech Trance",
 23
 ]
-]
+],
+"cv": "d:5fc24a7e692e5c5a1d1e2dd671189068"
 },
 {
 "ph": "Trance-Moment",
@@ -260,7 +267,8 @@
 "Progressive House",
 25
 ]
-]
+],
+"cv": "d:cfcfda723571016dca09e70a6c141870"
 },
 {
 "ph": "",
@@ -303,7 +311,8 @@
 "Hands Up",
 24
 ]
-]
+],
+"cv": "d:6f071d8a773c2444f0b994359fe5b535"
 },
 {
 "ph": "",
@@ -323,7 +332,8 @@
 "bp": "track/interstellar-cornfield-chase/31231685",
 "n": "Energie-Sprung: zwei Stufen höher. Kurz und hart wechseln, nur über die Drums.",
 "at": 2694,
-"e": 6
+"e": 6,
+"cv": "a:Music221/v4/6a/e9/35/6ae9358e-535d-5a6e-a1d2-f0716b6070ba/8718525415392.png"
 },
 {
 "ph": "Techno-Peak",
@@ -343,7 +353,8 @@
 "bp": "",
 "n": "Gleiche Tonart. Bass tauschen, fertig.",
 "at": 2997,
-"e": 4
+"e": 4,
+"cv": "d:d24f6e077b264de03ebc8130dcd40460"
 },
 {
 "ph": "",
@@ -386,7 +397,8 @@
 "Deep Techno",
 16
 ]
-]
+],
+"cv": "d:c7d03c6e214671a4543a2d264a96fa17"
 },
 {
 "ph": "Mainstage-Finale",
@@ -428,7 +440,8 @@
 "Neo Trance",
 24
 ]
-]
+],
+"cv": "d:a4a341dbd560eb950280d18db51dac12"
 },
 {
 "ph": "",
@@ -453,7 +466,8 @@
 "bp": "",
 "n": "Eine Stufe höher. Vom großen Gefühl zurück in den Groove.",
 "at": 4294,
-"e": 6
+"e": 6,
+"cv": "a:Music221/v4/4c/17/0d/4c170d0f-4ea3-92a9-029b-895e84deca33/cover.jpg"
 },
 {
 "ph": "",
@@ -473,7 +487,8 @@
 "bp": "track/feel-the-power/31214797",
 "n": "Von Moll nach Dur: macht den Raum heller.",
 "at": 4560,
-"e": 5
+"e": 5,
+"cv": "a:Music211/v4/c2/31/77/c2317771-a952-e9dc-f1fc-818c29ee66ad/19195.jpg"
 },
 {
 "ph": "",
@@ -495,7 +510,8 @@
 "bp": "release/london-feat-tinie-tempah-extended-mix/7759978",
 "n": "Gleiche Tonart. Letzter Track, alle Hände hoch.",
 "at": 4891,
-"e": 7
+"e": 7,
+"cv": "a:Music221/v4/23/c0/0c/23c00c7a-4af6-9669-100e-7da31f4eb9a8/1200220238361.jpg"
 },
 {
 "ph": "",
@@ -537,7 +553,8 @@
 "Neofolk",
 33
 ]
-]
+],
+"cv": "d:30bc3d8c348ddddb00c44f28d3120ac5"
 }
 ]
 }
