@@ -10,6 +10,8 @@ Jede Folge hat einen festen Startwert, abgeleitet aus ihrer Nummer. Lightline 00
 
 Die Typografie tritt zurück und dient als Messskala: kleine, weit gesperrte Versalien für Absender und Folge, darunter der Name in kräftiger Schrift. Der Titel ist ein Etikett auf einer Aufnahme, kein Plakat über ihr.
 
+**Die Eklipse:** In jeder Folge steht ein dunkler Kreis mit heller Korona im Bild, an einer anderen Stelle. Die Lichtströme werden von ihm angezogen und laufen um ihn herum, wie Tracks, die sich um den Höhepunkt des Sets drehen. Dazu kommen ein leiser Nebel in den Farben des Sets, Sternenstaub, ein weiches Glühen und feines Korn wie auf Film.
+
 **Versteckter Bezug:** Die Anzahl der Lichtströme ist die Anzahl der Tracks, ihre Reihenfolge von oben nach unten ist die Reihenfolge im Set, und die Neigung jedes Stroms folgt dem Tempo-Unterschied zum nächsten Track, also dem Pitch, den der DJ beim Übergang fährt.
 
 ## Parameter
