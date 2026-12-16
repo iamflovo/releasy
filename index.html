@@ -745,6 +745,7 @@ let sdRaf=0;const sdAnim=(cv,l,w)=>{if(!cv)return;cancelAnimationFrame(sdRaf);co
  if(matchMedia('(prefers-reduced-motion: reduce)').matches){sdSteps(c,W,W,p,S,1e6);sdFin(c,W,W,S);sdVig(c,W,W);return}
  const fr=()=>{if(!cv.isConnected)return;const done=sdSteps(c,W,W,p,S,5);if(done){sdFin(c,W,W,S);sdVig(c,W,W);return}sdRaf=requestAnimationFrame(fr)};sdRaf=requestAnimationFrame(fr)};
 // ---------- Quiet Signal: Lightline-Poster (Philosophie: docs/lightline-poster.md) ----------
+const FLOGO='img/flovo-logo.png';
 const llPoster=async(l,w)=>{try{await fnt()}catch(e){}const W=1080,H=1350,M=72,cv=document.createElement('canvas');cv.width=W;cv.height=H;const c=cv.getContext('2d'),p=sdParams(l,w),ls=x=>{try{c.letterSpacing=x}catch(e){}};
  c.fillStyle='#07060c';c.fillRect(0,0,W,H);
  c.fillStyle='#fff';c.globalAlpha=.85;c.font='400 20px Michroma, Figtree, sans-serif';ls('6px');c.fillText('FLOVO PRESENTS',M,96);ls('0px');c.globalAlpha=1;try{markC(c,W-M-44,62,44)}catch(e){}
@@ -757,7 +758,7 @@ const llPoster=async(l,w)=>{try{await fnt()}catch(e){}const W=1080,H=1350,M=72,c
  const cols=2,per=Math.ceil(n/cols),cw=(W-2*M-40)/cols,rh=Math.min(40,300/Math.max(1,per));l.forEach((t,i)=>{const col=Math.floor(i/per),row=i%per,x=M+col*(cw+40),y=990+row*rh;
   c.font='600 19px Figtree, sans-serif';c.fillStyle='rgba(255,255,255,.45)';c.fillText(String(i+1).padStart(2,'0'),x,y);
   c.fillStyle='#fff';c.font='400 19px Figtree, sans-serif';c.fillText(fitT(c,t.a[0]+' – '+t.t,cw-56),x+48,y)});
- c.fillStyle='rgba(255,255,255,.3)';c.fillRect(M,H-104,W-2*M,1);if(typeof FLOGO!='undefined'&&FLOGO){try{const im=await new Promise((ok,no)=>{const x=new Image();x.onload=()=>ok(x);x.onerror=no;x.src=FLOGO});const h=64,w2=im.width*h/im.height;c.drawImage(im,W-M-w2,H-84,w2,h)}catch(e){}}
+ c.fillStyle='rgba(255,255,255,.3)';c.fillRect(M,H-104,W-2*M,1);if(typeof FLOGO!='undefined'&&FLOGO){try{const im=await new Promise((ok,no)=>{const x=new Image();x.onload=()=>ok(x);x.onerror=no;x.src=FLOGO});const h=52,w2=im.width*h/im.height;c.globalAlpha=.92;c.drawImage(im,W-M-w2,H-80,w2,h);c.globalAlpha=1}catch(e){}}
  return cv};
 const setArt=(l,w)=>{const u=sdImg(l,w,400);return u?`<img class="sart" alt="Cover: FLOVO presents Lightline ${epNo(w).toString().padStart(3,'0')}" src="${u}">`:setArtSvg(l,w).replace('class="sart"','class="sart sart-ph"')};
 const wset=()=>{const w=W[0];if(!w)return [];const no=S.no||[],lk=new Set([...S.fav,...(S.sup||[])]),jk='peak',J=JR[jk],pool=[...T,...ML].filter(t=>ready(t)&&t.b>=J[4][0]&&t.b<=J[4][1]&&!no.includes(t.id)&&(t.w==w.id||lk.has(t.id))),p=prof(),want=Math.min(14,pool.length),out=[],used=new Set;
