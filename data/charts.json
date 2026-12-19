@@ -1,21 +1,6 @@
 {
- "week": "2026-W50",
+ "week": "2026-W51",
  "list": [
-  {
-   "g": "main",
-   "s": "Future Rave",
-   "a": [
-    "MORTEN"
-   ],
-   "t": "Gimme Dat",
-   "ty": "Single",
-   "l": "Future Rave",
-   "n": 89,
-   "yt": "_3A0bAFXlYM",
-   "bp": "track/gimme-dat/31102329",
-   "b": 132,
-   "k": "7B"
-  },
   {
    "g": "melo",
    "s": "Melodic Techno",
@@ -27,40 +12,26 @@
    "t": "Don't Laugh",
    "ty": "Single",
    "l": "Nervous",
-   "n": 77,
+   "n": 87,
    "yt": "Iwi-oZ4MdNU",
+   "bp": "track/don-t-laugh/31551402",
    "b": 132,
    "k": "9B"
   },
   {
-   "g": "melo",
-   "s": "Melodic Techno",
+   "g": "main",
+   "s": "Future Rave",
    "a": [
-    "ARTBAT",
-    "7 SKIES",
-    "Sadie Rose Van"
+    "MORTEN"
    ],
-   "t": "Mi Amor",
+   "t": "Gimme Dat",
    "ty": "Single",
-   "l": "UPPERGROUND",
-   "n": 76,
-   "bp": "release/mi-amor/7636448"
-  },
-  {
-   "g": "house",
-   "s": "House",
-   "a": [
-    "Junior Jack",
-    "Mark Knight",
-    "James Hurr"
-   ],
-   "t": "Feelings",
-   "ty": "Single",
-   "l": "Toolroom",
-   "n": 75,
-   "sp": "t:1I1J5PKyYma6QjBQTpQnNM",
-   "b": 126,
-   "k": "10A"
+   "l": "Future Rave",
+   "n": 71,
+   "yt": "_3A0bAFXlYM",
+   "bp": "track/gimme-dat/31102329",
+   "b": 132,
+   "k": "7B"
   },
   {
    "g": "tech",
@@ -73,20 +44,45 @@
    "t": "Rock The Funky Beat",
    "ty": "Single",
    "l": "Armada",
-   "n": 62,
-   "sp": "t:2sl56uQbAUhUaRUL61AWUx"
+   "n": 68,
+   "yt": "rSlQDOAg5KQ",
+   "sp": "t:2sl56uQbAUhUaRUL61AWUx",
+   "bp": "track/rock-the-funky-beat/31345184",
+   "b": 130,
+   "k": "9B"
+  },
+  {
+   "g": "main",
+   "s": "Future Rave",
+   "a": [
+    "MORTEN",
+    "David Guetta",
+    "Tinie Tempah"
+   ],
+   "t": "London",
+   "ty": "Single",
+   "l": "Future Rave",
+   "n": 68,
+   "yt": "2WYpeCympN0",
+   "sp": "t:5PblcXpyjy3NDBYYZ5ynln",
+   "bp": "release/london-feat-tinie-tempah-extended-mix/7759978",
+   "b": 130,
+   "k": "12B"
   },
   {
    "g": "melo",
-   "s": "Melodic House",
+   "s": "Melodic Techno",
    "a": [
-    "KREAM",
-    "BJOERN"
+    "Cassian"
    ],
-   "t": "Keep Me Up",
+   "t": "Lost (In All The Lights)",
    "ty": "Single",
-   "l": "Liquid Lab",
-   "n": 59
+   "l": "Three Six Zero",
+   "n": 63,
+   "yt": "HAr-Xlk9qWU",
+   "bp": "track/lost-in-all-the-lights/31353873",
+   "b": 130,
+   "k": "3B"
   },
   {
    "g": "tech",
@@ -99,70 +95,90 @@
    "t": "It's Like That",
    "ty": "Single",
    "l": "Sony",
-   "n": 58,
+   "n": 62,
    "yt": "A7CLO0TUiAM",
+   "sp": "a:2GPHZ6FJennECcAt9DaA3b",
+   "bp": "track/it-s-like-that/31349406",
    "b": 130,
    "k": "9A"
   },
   {
+   "g": "house",
+   "s": "House",
+   "a": [
+    "Junior Jack",
+    "Mark Knight",
+    "James Hurr"
+   ],
+   "t": "Feelings",
+   "ty": "Single",
+   "l": "Toolroom",
+   "n": 60,
+   "sp": "t:1I1J5PKyYma6QjBQTpQnNM",
+   "b": 126,
+   "k": "10A"
+  },
+  {
    "g": "main",
-   "s": "Electro House",
+   "s": "Big Room",
    "a": [
-    "Afrojack",
-    "Bart B More"
+    "R3HAB",
+    "Vion Konger",
+    "Skytech"
    ],
-   "t": "Nothing But This",
+   "t": "Ultimate",
    "ty": "Single",
-   "l": "MADMINDS",
-   "n": 58
+   "l": "Tomorrowland Music",
+   "n": 58,
+   "yt": "rvzY_bsuHGg",
+   "bp": "track/ultimate/31329765",
+   "b": 130,
+   "k": "12B"
   },
   {
-   "g": "pop",
-   "s": "Dance-Pop",
+   "g": "melo",
+   "s": "Melodic House",
    "a": [
-    "MEDUZA",
-    "Chromeo"
+    "KREAM",
+    "BJOERN"
    ],
-   "t": "Piece of Your Love",
+   "t": "Keep Me Up",
    "ty": "Single",
-   "l": "AETERNA",
-   "n": 54
-  },
-  {
-   "g": "pop",
-   "s": "Dance-Pop",
-   "a": [
-    "Joel Corry",
-    "ESSE"
-   ],
-   "t": "Shine",
-   "ty": "Single",
-   "l": "Sweat It Out",
-   "n": 54
+   "l": "Liquid Lab",
+   "n": 58,
+   "yt": "lk1gRY-D4cY",
+   "bp": "track/keep-me-up/31189669",
+   "b": 128,
+   "k": "5A"
   },
   {
    "g": "house",
    "s": "House",
    "a": [
-    "Elvis Guetta",
-    "James Brown"
+    "IDEMI"
    ],
-   "t": "The Boss",
+   "t": "Feel The Power",
    "ty": "Single",
-   "l": "Defected",
-   "n": 54,
-   "yt": "RPzqXCV-kLY"
+   "l": "Rendezvous Sound",
+   "n": 57,
+   "yt": "txL4NGBrTAA",
+   "bp": "track/feel-the-power/31214797",
+   "b": 132,
+   "k": "12A"
   },
   {
-   "g": "house",
-   "s": "House",
+   "g": "melo",
+   "s": "Melodic Techno",
    "a": [
-    "Chicago"
+    "ARTBAT",
+    "7 SKIES",
+    "Sadie Rose Van"
    ],
-   "t": "Street Player (ESSED Remix)",
+   "t": "Mi Amor",
    "ty": "Single",
-   "l": "Spinnin' Deep",
-   "n": 51
+   "l": "UPPERGROUND",
+   "n": 52,
+   "bp": "release/mi-amor/7636448"
   },
   {
    "g": "melo",
@@ -183,30 +199,42 @@
    "g": "house",
    "s": "House",
    "a": [
-    "Gorgon City",
-    "GENESI",
-    "Aya Anne"
+    "Chicago"
    ],
-   "t": "The Answer",
+   "t": "Street Player (ESSED Remix)",
    "ty": "Single",
-   "l": "REALM",
+   "l": "Spinnin' Deep",
    "n": 49
   },
   {
-   "g": "main",
-   "s": "Future Rave",
+   "g": "house",
+   "s": "House",
    "a": [
-    "MORTEN",
-    "David Guetta",
-    "Tinie Tempah"
+    "Elvis Guetta",
+    "James Brown"
    ],
-   "t": "London",
+   "t": "The Boss",
    "ty": "Single",
-   "l": "Future Rave",
+   "l": "Defected",
+   "n": 49,
+   "yt": "RPzqXCV-kLY"
+  },
+  {
+   "g": "melo",
+   "s": "Melodic Techno",
+   "a": [
+    "Alok",
+    "Massano"
+   ],
+   "t": "Time",
+   "ty": "Single",
+   "l": "Rave The World",
    "n": 47,
-   "yt": "2WYpeCympN0",
+   "yt": "o_SqWGIjt4o",
+   "sp": "t:1TPG2vR2CTGkjWdrTXqtcH",
+   "bp": "track/time/31495656",
    "b": 130,
-   "k": "12B"
+   "k": "10A"
   }
  ]
 }
