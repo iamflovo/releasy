@@ -1,0 +1,1473 @@
+{
+"updated": "2026-12-19",
+"src": "Beatport",
+"list": [
+{
+"a": [
+"deadmau5",
+"Layton Giordani"
+],
+"t": "Strobe (Layton Giordani Extended Remix)",
+"r": [
+"Layton Giordani"
+],
+"rx": "k",
+"o": "Strobe",
+"oy": 2009,
+"g": "melo",
+"s": "Melodic House & Techno",
+"l": "mau5trap",
+"y": "2024",
+"d": "2024-09-13",
+"b": 128,
+"k": "1A",
+"bp": "track/strobe/19431036",
+"cv": "https://geo-media.beatport.com/image_size/500x500/bf50982c-631a-41ce-8fa9-bad3f619e281.jpg",
+"pv": "32539e19-1235-4808-a986-aaed78ef8760",
+"x": "Layton Giordani macht aus der deadmau5-Hymne einen Melodic-Techno-Peak. Offiziell auf mau5trap, 2024.",
+"isrc": "GBTDG1302861"
+},
+{
+"a": [
+"deadmau5",
+"Victor Ruiz"
+],
+"t": "Strobe (Victor Ruiz Remix)",
+"r": [
+"Victor Ruiz"
+],
+"rx": "k",
+"o": "Strobe",
+"oy": 2009,
+"g": "melo",
+"s": "Melodic House & Techno",
+"l": "mau5trap",
+"y": "2024",
+"d": "2024-12-13",
+"b": 130,
+"k": "1A",
+"bp": "track/strobe/19797533",
+"cv": "https://geo-media.beatport.com/image_size/500x500/06a24f30-5cab-4cb0-8af6-f0915d1d17aa.jpg",
+"pv": "e37a768b-4340-4097-8d56-6f243ba237a1",
+"x": "Härter und treibender als Giordanis Version, ebenfalls offiziell auf mau5trap.",
+"isrc": "GBTDG1302885"
+},
+{
+"a": [
+"Faithless",
+"Disclosure"
+],
+"t": "Insomnia (Disclosure's 2025 Edit - Extended)",
+"r": [
+"Disclosure"
+],
+"rx": "k",
+"o": "Insomnia",
+"oy": 1995,
+"g": "trance",
+"s": "Trance",
+"l": "Sony Music Entertainment",
+"y": "2025",
+"d": "2025-11-14",
+"b": 138,
+"k": "10A",
+"bp": "track/insomnia/22432053",
+"cv": "https://geo-media.beatport.com/image_size/500x500/5abeafe9-1c39-4671-8571-737599b9097a.jpg",
+"pv": "84bb5d77-8fdc-479f-b13f-fda7129db9ef",
+"x": "Disclosure holt den Faithless-Klassiker 2025 in die Gegenwart, mit 138 BPM klar für die späte Stunde.",
+"isrc": "GBARL2501850"
+},
+{
+"a": [
+"Faithless",
+"Maceo Plex"
+],
+"t": "Insomnia 2021 (Epic Mix)",
+"r": [
+"Maceo Plex"
+],
+"rx": "k",
+"o": "Insomnia",
+"oy": 1995,
+"g": "melo",
+"s": "Melodic House & Techno",
+"l": "Ministry of Sound Recordings",
+"y": "2021",
+"d": "2021-06-11",
+"b": 126,
+"k": "11B",
+"bp": "track/insomnia-2021/15350623",
+"cv": "https://geo-media.beatport.com/image_size/500x500/72c7c644-002d-4ad9-b2cb-f9dab056aa30.jpg",
+"pv": "7bec15b0-89f4-432e-a20c-2c743e30fbf9",
+"x": "Maceo Plex’ Melodic-Version von 2021, auf Beatport eine der meistgespielten Insomnia-Fassungen.",
+"isrc": "GBCEN2100064"
+},
+{
+"a": [
+"Robert Miles",
+"Undercatt"
+],
+"t": "Children (Undercatt Remix)",
+"r": [
+"Undercatt"
+],
+"rx": "k",
+"o": "Children",
+"oy": 1995,
+"g": "melo",
+"s": "Melodic House & Techno",
+"l": "Smilax Publishing Srl",
+"y": "2025",
+"d": "2025-10-28",
+"b": 126,
+"k": "4A",
+"bp": "track/children/28101643",
+"cv": "https://geo-media.beatport.com/image_size/500x500/efb0c17b-f933-4a98-866c-103be64c2ab1.jpg",
+"pv": "94ae2b0b-3384-40a0-bd90-4ed62f643d53",
+"x": "Undercatt übersetzt Robert Miles in tiefen Melodic Techno, ruhig, aber mit Zug.",
+"isrc": "ITJ872100038"
+},
+{
+"a": [
+"Darude",
+"ZANS"
+],
+"t": "Sandstorm (ZANS Extended Remix)",
+"r": [
+"ZANS"
+],
+"rx": "k",
+"o": "Sandstorm",
+"oy": 1999,
+"g": "pop",
+"s": "Dance-Pop",
+"l": "Vibing Out",
+"y": "2026",
+"d": "2026-10-02",
+"b": 128,
+"k": "12B",
+"bp": "track/sandstorm/30567115",
+"cv": "https://geo-media.beatport.com/image_size/500x500/1376e039-4af5-48b4-8eaa-96b2a97953c4.jpg",
+"pv": "2323e55b-7393-4f1c-bc40-9b619d67eec5",
+"x": "Aus dem offiziellen Remix-Paket zu 25 Jahren Sandstorm, Oktober 2026.",
+"isrc": "FIHDQ2600034"
+},
+{
+"a": [
+"Darude",
+"VNSSA"
+],
+"t": "Sandstorm (VNSSA Remix)",
+"r": [
+"VNSSA"
+],
+"rx": "k",
+"o": "Sandstorm",
+"oy": 1999,
+"g": "pop",
+"s": "Dance-Pop",
+"l": "Vibing Out",
+"y": "2026",
+"d": "2026-10-02",
+"b": 130,
+"k": "9A",
+"bp": "track/sandstorm/30567120",
+"cv": "https://geo-media.beatport.com/image_size/500x500/1376e039-4af5-48b4-8eaa-96b2a97953c4.jpg",
+"pv": "e7838ced-7183-40f3-9076-05c74e805479",
+"x": "VNSSA dreht Sandstorm in Richtung Tech House, ebenfalls aus dem Paket von 2026.",
+"isrc": "FIHDQ2600030"
+},
+{
+"a": [
+"Delerium",
+"Sarah McLachlan",
+"John Summit"
+],
+"t": "Silence (John Summit Extended Remix)",
+"r": [
+"John Summit"
+],
+"rx": "k",
+"o": "Silence",
+"oy": 1999,
+"g": "pop",
+"s": "Dance-Pop",
+"l": "Experts Only",
+"y": "2025",
+"d": "2025-05-14",
+"b": 133,
+"k": "8A",
+"bp": "track/silence/20488876",
+"cv": "https://geo-media.beatport.com/image_size/500x500/e5964459-8218-453e-9de9-8a6eb00a88be.jpg",
+"pv": "a3898c44-fd00-4a74-9cb4-faaf606a3663",
+"x": "John Summits Version von 2025, auf Beatport ein Riesenerfolg. Funktioniert als Höhepunkt.",
+"isrc": "BE5KW2500718"
+},
+{
+"a": [
+"Delerium",
+"Sarah McLachlan",
+"Stone Van Brooken",
+"Pete K"
+],
+"t": "Silence (Stone Van Brooken, Pete K Extended Mix)",
+"r": [
+"Stone Van Brooken",
+"Pete K"
+],
+"rx": "k",
+"o": "Silence",
+"oy": 1999,
+"g": "prog",
+"s": "Progressive House",
+"l": "Zerothree",
+"y": "2023",
+"d": "2023-08-04",
+"b": 125,
+"k": "8A",
+"bp": "track/silence/17936485",
+"cv": "https://geo-media.beatport.com/image_size/500x500/c1a111d2-1794-48a1-806e-d0a45029b932.jpg",
+"pv": "d7960cfd-f5b4-419f-81f2-ad4025b2d53a",
+"x": "Progressive-Fassung mit viel Raum für lange Übergänge.",
+"isrc": "GBJAJ2300884"
+},
+{
+"a": [
+"Tiësto",
+"Blasterjaxx"
+],
+"t": "Adagio For Strings (Blasterjaxx Remix)",
+"r": [
+"Blasterjaxx"
+],
+"rx": "k",
+"o": "Adagio For Strings",
+"oy": 2004,
+"g": "main",
+"s": "Mainstage",
+"l": "Musical Freedom",
+"y": "2025",
+"d": "2025-02-04",
+"b": 130,
+"k": "6B",
+"bp": "track/adagio-for-strings/4418611",
+"cv": "https://geo-media.beatport.com/image_size/500x500/711ecafb-2f07-4ec1-a67c-6375b036f52b.jpg",
+"pv": "1262464f-66c9-4af2-a495-bb2c4eb4a4e1",
+"x": "Big-Room-Version auf Tiëstos Label Musical Freedom.",
+"isrc": "NLE711310481"
+},
+{
+"a": [
+"Tiësto",
+"Phynn"
+],
+"t": "Adagio For Strings (Phynn Remix)",
+"r": [
+"Phynn"
+],
+"rx": "k",
+"o": "Adagio For Strings",
+"oy": 2004,
+"g": "trance",
+"s": "Trance",
+"l": "Musical Freedom",
+"y": "2025",
+"d": "2025-02-04",
+"b": 138,
+"k": "3A",
+"bp": "track/adagio-for-strings/913089",
+"cv": "https://geo-media.beatport.com/image_size/500x500/958651bd-f9ad-4024-b13e-99868e39c64c.jpg",
+"pv": "f1811471-8a26-44fd-9c79-c709caa5867a",
+"x": "Phynn bleibt beim Trance-Kern des Originals, nur druckvoller.",
+"isrc": "NLE710582352"
+},
+{
+"a": [
+"Energy 52",
+"Tale Of Us"
+],
+"t": "Café Del Mar (Tale Of Us Renaissance Remix)",
+"r": [
+"Tale Of Us"
+],
+"rx": "k",
+"o": "Café Del Mar",
+"oy": 1993,
+"g": "trance",
+"s": "Deep Trance",
+"l": "Superstition Records",
+"y": "2024",
+"d": "2024-11-29",
+"b": 125,
+"k": "4A",
+"bp": "track/caf-del-mar/19731330",
+"cv": "https://geo-media.beatport.com/image_size/500x500/39e758d2-8ea3-4219-b733-f061990a3c6c.jpg",
+"pv": "4553e27e-45a3-4447-b72c-b83ecdbb97c3",
+"x": "Tale Of Us interpretieren den Ibiza-Klassiker hypnotisch und dunkel, 2024.",
+"isrc": "DEL021840003"
+},
+{
+"a": [
+"Energy 52",
+"Three 'N One"
+],
+"t": "Café Del Mar (Three 'N One Extended Remix)",
+"r": [
+"Three 'N One"
+],
+"rx": "k",
+"o": "Café Del Mar",
+"oy": 1993,
+"g": "trance",
+"s": "Trance",
+"l": "Armada Music Albums",
+"y": "2025",
+"d": "2025-01-24",
+"b": 133,
+"k": "4A",
+"bp": "track/caf-del-mar/19996284",
+"cv": "https://geo-media.beatport.com/image_size/500x500/664353f2-8cfa-4827-9226-72ac139514c8.jpg",
+"pv": "0b1266f2-c319-4868-9c24-eec5d9414982",
+"x": "Klassische Trance-Version auf Armada, nah am Original.",
+"isrc": "NLS241200178"
+},
+{
+"a": [
+"Zedd",
+"Foxes",
+"BUNT."
+],
+"t": "Clarity (BUNT. Remix)",
+"r": [
+"BUNT."
+],
+"rx": "k",
+"o": "Clarity",
+"oy": 2012,
+"g": "pop",
+"s": "Dance-Pop",
+"l": "Interscope Records",
+"y": "2026",
+"d": "2026-03-15",
+"b": 128,
+"k": "6B",
+"bp": "track/clarity/26962298",
+"cv": "https://geo-media.beatport.com/image_size/500x500/774d988a-4d83-4db2-ba06-46f5272eef34.jpg",
+"pv": "becba339-c6a4-481b-ad23-6bc55cc58af1",
+"x": "BUNT. macht aus Clarity 2026 einen warmen Dance-Track mit Gitarren-Vibe.",
+"isrc": "USUM72601773"
+},
+{
+"a": [
+"Benny Benassi",
+"The Biz",
+"Vidojean X Oliver Loenn",
+"Sunnery James & Ryan Marciano"
+],
+"t": "Satisfaction (Vidojean X Oliver Loenn, Sunnery James & Ryan Marciano Extended Remix)",
+"r": [
+"Vidojean X Oliver Loenn",
+"Sunnery James & Ryan Marciano"
+],
+"rx": "k",
+"o": "Satisfaction",
+"oy": 2002,
+"g": "afro",
+"s": "Afro House",
+"l": "d:vision",
+"y": "2025",
+"d": "2025-02-21",
+"b": 123,
+"k": "6B",
+"bp": "track/satisfaction/20007121",
+"cv": "https://geo-media.beatport.com/image_size/500x500/7fcbc162-cf21-4b22-bf31-2b7085df9ff5.jpg",
+"pv": "1fb17efc-569c-49f2-8d39-2833710d2da3",
+"x": "Afro-House-Version von 2025, auf Beatport sehr stark gefragt.",
+"isrc": "IT00D2500502"
+},
+{
+"a": [
+"Benny Benassi",
+"The Biz",
+"Isak"
+],
+"t": "Satisfaction (Isak Extended Uk Mix)",
+"r": [
+"Isak"
+],
+"rx": "k",
+"o": "Satisfaction",
+"oy": 2002,
+"g": "main",
+"s": "Mainstage",
+"l": "d:vision",
+"y": "2024",
+"d": "2024-10-27",
+"b": 130,
+"k": "6B",
+"bp": "track/satisfaction/19686774",
+"cv": "https://geo-media.beatport.com/image_size/500x500/b1fafc71-3c9d-4232-bc5c-49069f1c37bc.jpg",
+"pv": "71a3cf4c-1a0f-478a-873e-feccbabca92c",
+"x": "Offizieller UK-Mix auf d:vision, nah am harten Original.",
+"isrc": "IT00D0206433"
+},
+{
+"a": [
+"Above & Beyond",
+"Richard Bedford",
+"Blastoyz"
+],
+"t": "Sun & Moon (Blastoyz Extended Mix)",
+"r": [
+"Blastoyz"
+],
+"rx": "k",
+"o": "Sun & Moon",
+"oy": 2011,
+"g": "trance",
+"s": "Psytrance",
+"l": "Anjunabeats",
+"y": "2022",
+"d": "2022-09-29",
+"b": 138,
+"k": "11A",
+"bp": "track/sun-moon/16928316",
+"cv": "https://geo-media.beatport.com/image_size/500x500/6bec42ab-081b-47bf-9a0f-004b8ccbaf29.jpg",
+"pv": "bf84bf93-9edb-4556-9e13-3e93111b4e33",
+"x": "Blastoyz bringt die Anjunabeats-Hymne in den Psytrance, 2022.",
+"isrc": "GBEWA2205726"
+},
+{
+"a": [
+"CamelPhat",
+"Elderbrook",
+"ARTBAT"
+],
+"t": "Cola (ARTBAT Extended Remix)",
+"r": [
+"ARTBAT"
+],
+"rx": "k",
+"o": "Cola",
+"oy": 2017,
+"g": "tech",
+"s": "Tech House",
+"l": "Defected",
+"y": "2025",
+"d": "2025-08-08",
+"b": 125,
+"k": "4A",
+"bp": "track/cola/20790162",
+"cv": "https://geo-media.beatport.com/image_size/500x500/a215dc7b-bf5c-4672-b2a5-ca824f5feed8.jpg",
+"pv": "2f015b96-ff86-4637-8138-37dcb6af46a3",
+"x": "ARTBAT-Remix von 2025 auf Defected, auf Beatport einer der meistgespielten Remixe hier.",
+"isrc": "GBCPZ2524668"
+},
+{
+"a": [
+"CamelPhat",
+"Elderbrook",
+"Tutara Peak"
+],
+"t": "Cola (Tutara Peak Remix)",
+"r": [
+"Tutara Peak"
+],
+"rx": "k",
+"o": "Cola",
+"oy": 2017,
+"g": "elec",
+"s": "Electronica",
+"l": "Defected",
+"y": "2024",
+"d": "2024-08-21",
+"b": 122,
+"k": "3A",
+"bp": "track/cola/19384393",
+"cv": "https://geo-media.beatport.com/image_size/500x500/69337eb3-2983-4a6b-bb9d-9c747730e00c.jpg",
+"pv": "57f5f409-f56e-40f7-aef9-659b39363c68",
+"x": "Tiefere, verspieltere Version auf Defected.",
+"isrc": "GBCPZ2423343"
+},
+{
+"a": [
+"Bob Sinclar",
+"Steve Edwards",
+"FISHER"
+],
+"t": "World Hold On (FISHER Extended Rework)",
+"r": [
+"FISHER"
+],
+"rx": "k",
+"o": "World Hold On",
+"oy": 2006,
+"g": "melo",
+"s": "Melodic House & Techno",
+"l": "Yellow Productions",
+"y": "2026",
+"d": "2026-07-03",
+"b": 127,
+"k": "1A",
+"bp": "track/world-hold-on/29596424",
+"cv": "https://geo-media.beatport.com/image_size/500x500/7fa9f932-558e-4183-a6dd-d73ec8c96401.jpg",
+"pv": "061de075-d432-488d-9665-1995f7e9175d",
+"x": "FISHER überarbeitet Bob Sinclars Hymne, offiziell auf Yellow Productions, 2026.",
+"isrc": "FR4E42228000"
+},
+{
+"a": [
+"Bob Sinclar",
+"Steve Edwards",
+"THEMBA"
+],
+"t": "World Hold On (THEMBA Extended Remix)",
+"r": [
+"THEMBA"
+],
+"rx": "k",
+"o": "World Hold On",
+"oy": 2006,
+"g": "pop",
+"s": "Dance-Pop",
+"l": "Yellow Productions",
+"y": "2023",
+"d": "2023-11-17",
+"b": 122,
+"k": "1A",
+"bp": "track/world-hold-on/18284631",
+"cv": "https://geo-media.beatport.com/image_size/500x500/c7776996-083b-42a7-af6f-98f88077d6c5.jpg",
+"pv": "05efe4ff-720c-4ab7-bb5c-e2c0a49bb76c",
+"x": "Afro-House-Interpretation von THEMBA, ebenfalls auf Yellow Productions.",
+"isrc": "FR4E42344880"
+},
+{
+"a": [
+"Mr. Probz",
+":DARREN"
+],
+"t": "Waves (:DARREN Remix)",
+"r": [
+":DARREN"
+],
+"rx": "k",
+"o": "Waves",
+"oy": 2013,
+"g": "house",
+"s": "Deep House",
+"l": "Left Lane Recordings",
+"y": "2025",
+"d": "2025-04-18",
+"b": 120,
+"k": "4A",
+"bp": "track/waves/20401641",
+"cv": "https://geo-media.beatport.com/image_size/500x500/c29d542e-7494-4b12-908b-d76ae7c11e8a.jpg",
+"pv": "f554c2dd-976f-4506-9fd8-8f7d9265b913",
+"x": "Deep-House-Version von 2025, ruhig genug für den Warm-up.",
+"isrc": "NLB8R2500001"
+},
+{
+"a": [
+"Paul van Dyk",
+"Kolonie"
+],
+"t": "For An Angel (Kolonie Extended Remix)",
+"r": [
+"Kolonie"
+],
+"rx": "k",
+"o": "For An Angel",
+"oy": 1994,
+"g": "pop",
+"s": "Dance-Pop",
+"l": "A State of Trance",
+"y": "2024",
+"d": "2024-12-13",
+"b": 128,
+"k": "7A",
+"bp": "track/for-an-angel/19895225",
+"cv": "https://geo-media.beatport.com/image_size/500x500/3a0398e1-4405-4202-8c12-460ad856689e.jpg",
+"pv": "065d5822-3541-4593-851b-113e159eef44",
+"x": "Kolonie verpasst dem Trance-Urgestein 2024 einen modernen Melodic-Sound.",
+"isrc": "DEQ692400138"
+},
+{
+"a": [
+"Paul van Dyk",
+"Öwnboss"
+],
+"t": "For An Angel (Öwnboss Remix)",
+"r": [
+"Öwnboss"
+],
+"rx": "k",
+"o": "For An Angel",
+"oy": 1994,
+"g": "main",
+"s": "Mainstage",
+"l": "VANDIT Records",
+"y": "2024",
+"d": "2024-10-25",
+"b": 128,
+"k": "10B",
+"bp": "track/for-an-angel/19616034",
+"cv": "https://geo-media.beatport.com/image_size/500x500/feb6962a-deb8-4f12-96b0-efad5d9db483.jpg",
+"pv": "d5aa5224-dc55-4965-9ca3-b90de4806d64",
+"x": "Mainstage-Version von Öwnboss, gebaut für große Bühnen.",
+"isrc": "DEQ692400132"
+},
+{
+"a": [
+"Chicane",
+"Moya Brennan",
+"Ilan Bluestone"
+],
+"t": "Saltwater (Ilan Bluestone Extended Remix)",
+"r": [
+"Ilan Bluestone"
+],
+"rx": "k",
+"o": "Saltwater",
+"oy": 1999,
+"g": "trance",
+"s": "Trance",
+"l": "Armada Music",
+"y": "2023",
+"d": "2023-09-01",
+"b": 128,
+"k": "4A",
+"bp": "track/saltwater/18053360",
+"cv": "https://geo-media.beatport.com/image_size/500x500/29e3a647-e2b6-400e-ac2d-5f18f756c20c.jpg",
+"pv": "99e54f1e-c0f5-41df-9eee-55cf6785cbcd",
+"x": "Ilan Bluestone hält die Melodie und legt Progressive-Druck darunter. Armada, 2023.",
+"isrc": "NLF712306539"
+},
+{
+"a": [
+"Chicane",
+"Moya Brennan",
+"Paul Webster",
+"Patrick Gormley"
+],
+"t": "Saltwater (Paul Webster & Patrick Gormley Extended Remix)",
+"r": [
+"Paul Webster",
+"Patrick Gormley"
+],
+"rx": "k",
+"o": "Saltwater",
+"oy": 1999,
+"g": "trance",
+"s": "Trance",
+"l": "Armada Music",
+"y": "2025",
+"d": "2025-04-04",
+"b": 144,
+"k": "4A",
+"bp": "track/saltwater/20253425",
+"cv": "https://geo-media.beatport.com/image_size/500x500/ace8a96a-92e9-4921-8f53-d3d6e412a0b0.jpg",
+"pv": "1ed25335-d23e-436d-87c7-2cf3d751e410",
+"x": "Harte Trance-Version mit 144 BPM, für den späten Höhepunkt.",
+"isrc": "NLF712501839"
+},
+{
+"a": [
+"Martin Solveig",
+"Dragonette",
+"Sidney Samson"
+],
+"t": "Hello (Sidney Samson Remix)",
+"r": [
+"Sidney Samson"
+],
+"rx": "k",
+"o": "Hello",
+"oy": 2010,
+"g": "pop",
+"s": "Dance-Pop",
+"l": "BMG Rights Management France SARL",
+"y": "2026",
+"d": "2026-01-28",
+"b": 128,
+"k": "5B",
+"bp": "track/hello/23777405",
+"cv": "https://geo-media.beatport.com/image_size/500x500/085ddab6-b5d3-43cd-aca0-f90e7d666725.jpg",
+"pv": "7c1d995b-8593-4898-bcd8-0349906c0cb3",
+"x": "Aus dem offiziellen Remix-Paket von 2026, Sidney Samson mit Club-Energie.",
+"isrc": "FR2PA1000050"
+},
+{
+"a": [
+"ATB",
+"Morten Granau"
+],
+"t": "Ecstasy (Morten Granau Remix)",
+"r": [
+"Morten Granau"
+],
+"rx": "k",
+"o": "Ecstasy",
+"oy": 2004,
+"g": "pop",
+"s": "Dance-Pop",
+"l": "Kontor Records",
+"y": "2018",
+"d": "2018-12-21",
+"b": 138,
+"k": "1A",
+"bp": "track/ecstasy/11331866",
+"cv": "https://geo-media.beatport.com/image_size/500x500/ecd95736-573b-4074-b08e-de47189b2083.jpg",
+"pv": "4674fbc2-2f01-4505-a319-ce8161084800",
+"x": "Morten Granau macht aus ATBs Klassiker energiegeladene Trance. Kontor Records.",
+"isrc": "DEN061801022"
+},
+{
+"a": [
+"Swedish House Mafia",
+"Niki & The Dove",
+"Argy"
+],
+"t": "Lioness (Argy Remix)",
+"r": [
+"Argy"
+],
+"rx": "n",
+"o": "Lioness",
+"oy": 2022,
+"g": "melo",
+"s": "Melodic House & Techno",
+"l": "Swedish House Mafia",
+"y": "2024",
+"d": "2024-12-13",
+"b": 128,
+"k": "11A",
+"bp": "track/lioness/19874374",
+"cv": "https://geo-media.beatport.com/image_size/500x500/2766e60f-630e-4623-bc9b-84b7a0f0d349.jpg",
+"pv": "dc4fe5c5-1a57-4ff7-9e84-1a6672e73691",
+"x": "Argy macht aus dem Swedish-House-Mafia-Track Melodic Techno, auf Beatport sehr gefragt.",
+"isrc": "USUG12405286"
+},
+{
+"a": [
+"Swedish House Mafia",
+"Niki & The Dove",
+"Francis Mercier"
+],
+"t": "Lioness (Francis Mercier Remix (Extended Mix))",
+"r": [
+"Francis Mercier"
+],
+"rx": "n",
+"o": "Lioness",
+"oy": 2022,
+"g": "afro",
+"s": "Afro House",
+"l": "Swedish House Mafia",
+"y": "2024",
+"d": "2024-08-23",
+"b": 122,
+"k": "12A",
+"bp": "track/lioness/19424126",
+"cv": "https://geo-media.beatport.com/image_size/500x500/076f3a6c-ae40-4a05-87e6-9741d4f14765.jpg",
+"pv": "fe18d791-cea6-4e3c-9014-a5df88337843",
+"x": "Afro-House-Version von Francis Mercier, offiziell auf dem Label von Swedish House Mafia.",
+"isrc": "USUG12405283"
+},
+{
+"a": [
+"Eric Prydz",
+"Four Tet"
+],
+"t": "Opus (Four Tet Remix)",
+"r": [
+"Four Tet"
+],
+"rx": "i",
+"o": "Opus",
+"oy": 2015,
+"g": "tech",
+"s": "Tech House",
+"l": "Virgin Records Ltd",
+"y": "2015",
+"d": "2015-10-09",
+"b": 126,
+"k": "11A",
+"bp": "track/opus/15746609",
+"cv": "https://geo-media.beatport.com/image_size/500x500/cdbe7681-9736-42d7-8103-c67496d63bf2.jpg",
+"pv": "d397a6b7-e539-465c-86fc-99e9a1f7efdb",
+"x": "Four Tets fast zehnminütige Version, ein Kult-Remix für lange Übergänge.",
+"isrc": "GBUM71505853"
+},
+{
+"a": [
+"Energy 52",
+"Ricardo Villalobos"
+],
+"t": "Café Del Mar (Ricardo Villalobos Remix)",
+"r": [
+"Ricardo Villalobos"
+],
+"rx": "i",
+"o": "Café Del Mar",
+"oy": 1993,
+"g": "mini",
+"s": "Minimal / Deep Tech",
+"l": "Flying Circus",
+"y": "2011",
+"d": "2011-05-11",
+"b": 128,
+"k": "7B",
+"bp": "track/caf-del-mar/1881241",
+"cv": "https://geo-media.beatport.com/image_size/500x500/311e5e66-187e-4d1f-b529-4ee049144548.jpg",
+"pv": "c50ef207-8614-4a2a-bf9f-43bdcb587dfb",
+"x": "Villalobos’ minimale Lesart, ein Klassiker für sich.",
+"isrc": "DEL021140024"
+},
+{
+"a": [
+"Armin van Buuren",
+"Trevor Guthrie",
+"W&W"
+],
+"t": "This Is What It Feels Like (W&W Extended Remix)",
+"r": [
+"W&W"
+],
+"rx": "i",
+"o": "This Is What It Feels Like",
+"oy": 2013,
+"g": "prog",
+"s": "Progressive House",
+"l": "Armind (Armada)",
+"y": "2013",
+"d": "2013-04-05",
+"b": 130,
+"k": "4B",
+"bp": "track/this-is-what-it-feels-like/4276028",
+"cv": "https://geo-media.beatport.com/image_size/500x500/642bd5dd-5518-416e-bfcd-b955c0ae5bcc.jpg",
+"pv": "bbeb1336-5c6e-4840-aa05-a291b0645631",
+"x": "Der Festival-Remix von W&W aus dem Jahr der Veröffentlichung.",
+"isrc": "NLF711303293"
+},
+{
+"a": [
+"Ivan Gough",
+"Feenixpawl",
+"Georgi Kay",
+"Axwell"
+],
+"t": "In My Mind (Axwell Mix)",
+"r": [
+"Axwell"
+],
+"rx": "i",
+"o": "In My Mind",
+"oy": 2012,
+"g": "main",
+"s": "Mainstage",
+"l": "Axtone Records",
+"y": "2015",
+"d": "2015-12-11",
+"b": 128,
+"k": "6A",
+"bp": "track/in-my-mind/7383199",
+"cv": "https://geo-media.beatport.com/image_size/500x500/d17f6135-efef-4819-933a-4232d9a5ba2c.jpg",
+"pv": "4eb0a338-5e7b-41c3-bac2-602c1c1cf1af",
+"x": "Axwells Version machte den Song erst groß, Big-Room-Kult auf Axtone.",
+"isrc": "GBKCF1200198"
+},
+{
+"a": [
+"Alan Walker",
+"Tiësto"
+],
+"t": "Faded (Tiesto's Northern Lights Remix)",
+"r": [
+"Tiësto"
+],
+"rx": "i",
+"o": "Faded",
+"oy": 2015,
+"g": "main",
+"s": "Mainstage",
+"l": "MER Recordings",
+"y": "2016",
+"d": "2016-04-29",
+"b": 126,
+"k": "2B",
+"bp": "track/faded/8870439",
+"cv": "https://geo-media.beatport.com/image_size/500x500/e960f7b5-e24e-4e5b-bf44-c8e686926fc3.jpg",
+"pv": "47ed7115-7f68-4a19-9e40-b8f2fbe1122b",
+"x": "Tiëstos Remix von 2016, ein Dauerbrenner auf Mainstage.",
+"isrc": "SEBGA1600374"
+},
+{
+"a": [
+"Avicii",
+"EDX"
+],
+"t": "Wake Me Up (EDX Miami Sunset Remix)",
+"r": [
+"EDX"
+],
+"rx": "i",
+"o": "Wake Me Up",
+"oy": 2013,
+"g": "pop",
+"s": "Dance-Pop",
+"l": "Universal Music AB",
+"y": "2013",
+"d": "2013-12-13",
+"b": 128,
+"k": "10A",
+"bp": "track/wake-me-up/15746738",
+"cv": "https://geo-media.beatport.com/image_size/500x500/51318825-bc90-426a-b1ed-5be440577ab5.jpg",
+"pv": "246b2c00-1af1-4a48-bdeb-02ab85ef8c0e",
+"x": "EDX’ sonnige Club-Version, offiziell auf Universal.",
+"isrc": "CH3131340284"
+},
+{
+"a": [
+"Swedish House Mafia",
+"John Martin",
+"Joris Voorn"
+],
+"t": "Don't You Worry Child (Joris Voorn Remix)",
+"r": [
+"Joris Voorn"
+],
+"rx": "i",
+"o": "Don't You Worry Child",
+"oy": 2012,
+"g": "pop",
+"s": "Dance-Pop",
+"l": "Virgin Records",
+"y": "2012",
+"d": "2012-10-26",
+"b": 126,
+"k": "10B",
+"bp": "track/don-t-you-worry-child/15723758",
+"cv": "https://geo-media.beatport.com/image_size/500x500/60fa61a4-2820-4525-ad7c-d18720635e5f.jpg",
+"pv": "b7b0effc-f816-4e2e-a2c4-90e39082a029",
+"x": "Joris Voorn macht die Stadionhymne tief und clubbig.",
+"isrc": "GBAAA1200784"
+},
+{
+"a": [
+"Swedish House Mafia",
+"Alesso"
+],
+"t": "Save The World (Alesso Remix)",
+"r": [
+"Alesso"
+],
+"rx": "i",
+"o": "Save The World",
+"oy": 2011,
+"g": "prog",
+"s": "Progressive House",
+"l": "Virgin Records",
+"y": "2011",
+"d": "2011-06-10",
+"b": 128,
+"k": "8B",
+"bp": "track/save-the-world/1970939",
+"cv": "https://geo-media.beatport.com/image_size/500x500/26ecfedc-e5b0-4909-beaa-67914ac84631.jpg",
+"pv": "fd6c81b3-0715-4c5c-9107-02912c8bb96b",
+"x": "Der Remix, mit dem Alesso bekannt wurde.",
+"isrc": "GBAYE1100778"
+},
+{
+"a": [
+"Eric Prydz",
+"Guy J"
+],
+"t": "Pjanoo (Guy J Remix)",
+"r": [
+"Guy J"
+],
+"rx": "i",
+"o": "Pjanoo",
+"oy": 2008,
+"g": "prog",
+"s": "Progressive House",
+"l": "Pryda Presents",
+"y": "2008",
+"d": "2008-08-29",
+"b": 127,
+"k": "7A",
+"bp": "track/pjanoo/9115973",
+"cv": "https://geo-media.beatport.com/image_size/500x500/95d19559-a614-4bde-803a-2448a7208b6b.jpg",
+"pv": "32927c8d-ace9-4604-935b-b348bc42c17e",
+"x": "Guy J nimmt dem Piano-Hit die Euphorie und macht Progressive daraus.",
+"isrc": "GBCEN0800954"
+},
+{
+"a": [
+"Calvin Harris",
+"Benny Benassi"
+],
+"t": "Feel So Close (Benny Benassi Remix)",
+"r": [
+"Benny Benassi"
+],
+"rx": "i",
+"o": "Feel So Close",
+"oy": 2011,
+"g": "main",
+"s": "Mainstage",
+"l": "Columbia (Sony)",
+"y": "2011",
+"d": "2011-08-19",
+"b": 128,
+"k": "9A",
+"bp": "track/feel-so-close/6477806",
+"cv": "https://geo-media.beatport.com/image_size/500x500/e84ca025-7420-4a67-b1c9-0e782298a612.jpg",
+"pv": "320a1702-1b49-4926-92f1-7861708a6bb1",
+"x": "Electro-House-Remix von Benny Benassi, Mainstage-Kult.",
+"isrc": "GBARL1100751"
+},
+{
+"a": [
+"David Guetta",
+"Sia",
+"Alesso"
+],
+"t": "Titanium (Alesso Remix)",
+"r": [
+"Alesso"
+],
+"rx": "i",
+"o": "Titanium",
+"oy": 2011,
+"g": "main",
+"s": "Mainstage",
+"l": "F*** Me I'm Famous",
+"y": "2011",
+"d": "2011-11-21",
+"b": 126,
+"k": "5B",
+"bp": "track/titanium/3106977",
+"cv": "https://geo-media.beatport.com/image_size/500x500/d7f0d915-f836-40fc-bf7d-d2642802c662.jpg",
+"pv": "e5289784-e13c-44ab-a848-7eab66ab572d",
+"x": "Alessos Titanium-Remix, auf Beatport bis heute gefragt.",
+"isrc": "GB28K1100170"
+},
+{
+"a": [
+"Meduza",
+"Goodboys",
+"Marcus Santoro"
+],
+"t": "Piece Of Your Heart (Marcus Santoro Remix)",
+"r": [
+"Marcus Santoro"
+],
+"rx": "i",
+"o": "Piece Of Your Heart",
+"oy": 2019,
+"g": "pop",
+"s": "Dance-Pop",
+"l": "Virgin",
+"y": "2019",
+"d": "2019-08-24",
+"b": 126,
+"k": "3A",
+"bp": "track/piece-of-your-heart/12474195",
+"cv": "https://geo-media.beatport.com/image_size/500x500/d51add5c-6afb-4430-9edd-4ef44da371e3.jpg",
+"pv": "74c171fa-a3c8-4af5-8cdb-1aab5342fdbe",
+"x": "Melodische House-Version aus dem offiziellen Remix-Paket.",
+"isrc": "DEUM71904852"
+},
+{
+"a": [
+"Martin Garrix",
+"Oliver Heldens"
+],
+"t": "Animals (Oliver Heldens Remix)",
+"r": [
+"Oliver Heldens"
+],
+"rx": "i",
+"o": "Animals",
+"oy": 2013,
+"g": "main",
+"s": "Mainstage",
+"l": "STMPD RCRDS",
+"y": "2018",
+"d": "2018-07-11",
+"b": 128,
+"k": "4A",
+"bp": "track/animals/10853453",
+"cv": "https://geo-media.beatport.com/image_size/500x500/0920e8b9-ddfa-4e9c-bf83-8ff17581581d.jpg",
+"pv": "cfe15b95-cd23-4a4b-a432-54d4e10608eb",
+"x": "Future-House-Version von Oliver Heldens auf STMPD RCRDS.",
+"isrc": "NLZ541300987"
+},
+{
+"a": [
+"Avicii",
+"Syn Cole"
+],
+"t": "Silhouettes (Syn Cole Creamfields Mix)",
+"r": [
+"Syn Cole"
+],
+"rx": "i",
+"o": "Silhouettes",
+"oy": 2012,
+"g": "pop",
+"s": "Dance-Pop",
+"l": "Universal Music AB",
+"y": "2012",
+"d": "2012-09-05",
+"b": 128,
+"k": "4A",
+"bp": "track/silhouettes/15755746",
+"cv": "https://geo-media.beatport.com/image_size/500x500/02dd256c-04f3-4831-97e0-b8737537131e.jpg",
+"pv": "81aabc94-6dfe-42fa-87a2-1e5784491060",
+"x": "Syn Coles Creamfields-Version, damals der Festival-Remix schlechthin.",
+"isrc": "SEUM71200858"
+},
+{
+"a": [
+"Avicii",
+"MFresh"
+],
+"t": "Levels (MFresh Remix)",
+"r": [
+"MFresh"
+],
+"rx": "e",
+"o": "Levels",
+"oy": 2011,
+"g": "prog",
+"s": "DJ-Edit",
+"l": "DJ Edits",
+"y": "2026",
+"d": "2026-07-25",
+"b": 128,
+"k": "12B",
+"bp": "track/levels/29936498",
+"cv": "https://geo-media.beatport.com/image_size/500x500/e75adcbd-8baf-4254-baeb-743b9d9a3806.jpg",
+"pv": "c7a77b70-28d8-4d73-8818-3653237e97e5",
+"x": "Lizenzierter DJ-Edit aus Beatports DJ-Edits-Programm."
+},
+{
+"a": [
+"Avicii",
+"Tiger Toast"
+],
+"t": "Wake Me Up (Tiger Toast Remix)",
+"r": [
+"Tiger Toast"
+],
+"rx": "e",
+"o": "Wake Me Up",
+"oy": 2013,
+"g": "main",
+"s": "DJ-Edit",
+"l": "DJ Edits",
+"y": "2026",
+"d": "2026-11-30",
+"b": 126,
+"k": "10A",
+"bp": "track/wake-me-up/31521610",
+"cv": "https://geo-media.beatport.com/image_size/500x500/d4d9ba72-6f70-406f-b4b2-2c11617d3178.jpg",
+"pv": "09ae9c83-a7d6-4aa4-a4f0-3114bea29765",
+"x": "Frischer DJ-Edit vom 30. November 2026."
+},
+{
+"a": [
+"deadmau5",
+"Tiger Toast"
+],
+"t": "Strobe (Tiger Toast Remix)",
+"r": [
+"Tiger Toast"
+],
+"rx": "e",
+"o": "Strobe",
+"oy": 2009,
+"g": "prog",
+"s": "DJ-Edit",
+"l": "DJ Edits",
+"y": "2026",
+"d": "2026-11-17",
+"b": 128,
+"k": "1A",
+"bp": "track/strobe/31380321",
+"cv": "https://geo-media.beatport.com/image_size/500x500/d4d9ba72-6f70-406f-b4b2-2c11617d3178.jpg",
+"pv": "86e2d3ce-aef3-4730-ab40-d3735c85235d",
+"x": "DJ-Edit vom November 2026, kürzer und direkter als das Original."
+},
+{
+"a": [
+"Eric Prydz",
+"Freejak"
+],
+"t": "Pjanoo (Freejak Remix)",
+"r": [
+"Freejak"
+],
+"rx": "e",
+"o": "Pjanoo",
+"oy": 2008,
+"g": "prog",
+"s": "DJ-Edit",
+"l": "DJ Edits",
+"y": "2026",
+"d": "2026-02-10",
+"b": 128,
+"k": "6A",
+"bp": "track/pjanoo/24383585",
+"cv": "https://geo-media.beatport.com/image_size/500x500/e1759698-dd30-4272-903f-15fc8e099ade.jpg",
+"pv": "e4003c7e-ed8a-421c-bf11-95b2a261f92b",
+"x": "Lizenzierter DJ-Edit von Freejak."
+},
+{
+"a": [
+"Darude",
+"CRG",
+"Thomas Anthony"
+],
+"t": "Sandstorm (CRG vs Thomas Anthony The Roof Is On Fire Hype Edit)",
+"r": [
+"CRG",
+"Thomas Anthony"
+],
+"rx": "e",
+"o": "Sandstorm",
+"oy": 1999,
+"g": "trance",
+"s": "DJ-Edit",
+"l": "DJ Edits",
+"y": "2026",
+"d": "2026-03-20",
+"b": 128,
+"k": "9A",
+"bp": "track/sandstorm/27446908",
+"cv": "https://geo-media.beatport.com/image_size/500x500/35bcde00-71db-4098-a52f-75cff39c8a76.jpg",
+"pv": "b4bf8567-c37d-4a9a-b767-c23ce9920ab9",
+"x": "Kurzer Hype-Edit, gemacht für den Moment, in dem alle springen."
+},
+{
+"a": [
+"Zedd",
+"Mark Anthony"
+],
+"t": "Clarity (Mark Anthony On My Way Edit)",
+"r": [
+"Mark Anthony"
+],
+"rx": "e",
+"o": "Clarity",
+"oy": 2012,
+"g": "main",
+"s": "DJ-Edit",
+"l": "DJ Edits",
+"y": "2026",
+"d": "2026-07-10",
+"b": 128,
+"k": "4A",
+"bp": "track/clarity/29683932",
+"cv": "https://geo-media.beatport.com/image_size/500x500/c6ce5120-f69f-4b5a-8244-8f6ac02a6ecb.jpg",
+"pv": "2685ba69-d36b-42bb-9423-b7e539403448",
+"x": "DJ-Edit mit Mashup-Charakter, kurz und schnell gemixt."
+},
+{
+"a": [
+"Calvin Harris",
+"Zillionaire"
+],
+"t": "Summer (Zillionaire Remix)",
+"r": [
+"Zillionaire"
+],
+"rx": "e",
+"o": "Summer",
+"oy": 2014,
+"g": "main",
+"s": "DJ-Edit",
+"l": "DJ Edits",
+"y": "2026",
+"d": "2026-11-17",
+"b": 124,
+"k": "9B",
+"bp": "track/summer/31380368",
+"cv": "https://geo-media.beatport.com/image_size/500x500/78b735e3-e7dc-461f-94fb-6122c922be8c.jpg",
+"pv": "f3e02ddd-0199-4301-a572-e0cfbfd3197c",
+"x": "Frischer DJ-Edit vom November 2026."
+},
+{
+"a": [
+"Benny Benassi",
+"The Biz",
+"Deville"
+],
+"t": "Satisfaction (Deville Just Feels Tight Edit)",
+"r": [
+"Deville"
+],
+"rx": "e",
+"o": "Satisfaction",
+"oy": 2002,
+"g": "main",
+"s": "DJ-Edit",
+"l": "DJ Edits",
+"y": "2025",
+"d": "2025-12-23",
+"b": 127,
+"k": "4B",
+"bp": "track/satisfaction/24383017",
+"cv": "https://geo-media.beatport.com/image_size/500x500/a2cb2e39-f1f1-43b2-ab23-d580d6376f9b.jpg",
+"pv": "0d76de8d-8c55-454a-9acd-2ba8e06fe67e",
+"x": "DJ-Edit mit Mashup, Dezember 2025."
+},
+{
+"a": [
+"Stardust",
+"James Hype"
+],
+"t": "Music Sounds Better With You (James Hype Edit)",
+"r": [
+"James Hype"
+],
+"rx": "e",
+"o": "Music Sounds Better With You",
+"oy": 1998,
+"g": "house",
+"s": "DJ-Edit",
+"l": "DJ Edits",
+"y": "2025",
+"d": "2025-04-08",
+"b": 128,
+"k": "11A",
+"bp": "track/music-sounds-better-with-you/24379862",
+"cv": "https://geo-media.beatport.com/image_size/500x500/5fd3d889-827d-4248-9186-14401a0865af.jpg",
+"pv": "4a01128f-1e99-4e11-a5cd-636b83b89dc2",
+"x": "James Hypes Edit des French-House-Klassikers."
+},
+{
+"a": [
+"Bob Sinclar",
+"Freejak"
+],
+"t": "World Hold On (Freejak Shooting Stars Remix)",
+"r": [
+"Freejak"
+],
+"rx": "e",
+"o": "World Hold On",
+"oy": 2006,
+"g": "house",
+"s": "DJ-Edit",
+"l": "DJ Edits",
+"y": "2026",
+"d": "2026-02-10",
+"b": 127,
+"k": "1B",
+"bp": "track/world-hold-on/24383569",
+"cv": "https://geo-media.beatport.com/image_size/500x500/e1759698-dd30-4272-903f-15fc8e099ade.jpg",
+"pv": "36e08e8a-6e62-433f-965c-6e3e23f8dd40",
+"x": "DJ-Edit mit „Shooting Stars“-Mashup."
+},
+{
+"a": [
+"Martin Solveig",
+"Dragonette",
+"DEELAN"
+],
+"t": "Hello (DEELAN Remix)",
+"r": [
+"DEELAN"
+],
+"rx": "e",
+"o": "Hello",
+"oy": 2010,
+"g": "main",
+"s": "DJ-Edit",
+"l": "DJ Edits",
+"y": "2026",
+"d": "2026-10-26",
+"b": 135,
+"k": "5B",
+"bp": "track/hello/31133851",
+"cv": "https://geo-media.beatport.com/image_size/500x500/303be827-97c8-41de-8488-dd09c6793b97.jpg",
+"pv": "02073b84-c6b0-44ef-86dc-b18e2fb67405",
+"x": "Schneller DJ-Edit mit 135 BPM, Oktober 2026."
+},
+{
+"a": [
+"Alice Deejay",
+"CRG"
+],
+"t": "Better Off Alone (CRG Hot Edit)",
+"r": [
+"CRG"
+],
+"rx": "e",
+"o": "Better Off Alone",
+"oy": 1999,
+"g": "trance",
+"s": "DJ-Edit",
+"l": "DJ Edits",
+"y": "2026",
+"d": "2026-03-20",
+"b": 128,
+"k": "8A",
+"bp": "track/better-off-alone/27439943",
+"cv": "https://geo-media.beatport.com/image_size/500x500/35bcde00-71db-4098-a52f-75cff39c8a76.jpg",
+"pv": "e72bdfb0-3e68-4755-8fe1-3d4e36bdce38",
+"x": "Kurzer Hype-Edit des Eurodance-Klassikers."
+},
+{
+"a": [
+"Mr. Probz",
+"Mark Anthony"
+],
+"t": "Waves (Mark Anthony Whistle Edit)",
+"r": [
+"Mark Anthony"
+],
+"rx": "e",
+"o": "Waves",
+"oy": 2013,
+"g": "house",
+"s": "DJ-Edit",
+"l": "DJ Edits",
+"y": "2026",
+"d": "2026-06-24",
+"b": 124,
+"k": "3A",
+"bp": "track/waves/29479672",
+"cv": "https://geo-media.beatport.com/image_size/500x500/c6ce5120-f69f-4b5a-8244-8f6ac02a6ecb.jpg",
+"pv": "23e46597-c1c1-4146-94cd-a4124b3a80d7",
+"x": "Kurzer DJ-Edit mit Pfeif-Hook."
+},
+{
+"a": [
+"FISHER",
+"MFresh"
+],
+"t": "Losing It (MFresh Remix)",
+"r": [
+"MFresh"
+],
+"rx": "e",
+"o": "Losing It",
+"oy": 2018,
+"g": "tech",
+"s": "DJ-Edit",
+"l": "DJ Edits",
+"y": "2025",
+"d": "2025-08-26",
+"b": 132,
+"k": "9B",
+"bp": "track/losing-it/24381532",
+"cv": "https://geo-media.beatport.com/image_size/500x500/30281cea-8bb2-43e4-9b55-3c1b8ad9e117.jpg",
+"pv": "b4c7cd89-7198-4df3-b492-19543ebd68d1",
+"x": "DJ-Edit des FISHER-Hits mit 132 BPM."
+}
+]
+}
