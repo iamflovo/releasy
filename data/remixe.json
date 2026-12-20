@@ -25,7 +25,16 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/bf50982c-631a-41ce-8fa9-bad3f619e281.jpg",
 "pv": "32539e19-1235-4808-a986-aaed78ef8760",
 "x": "Layton Giordani macht aus der deadmau5-Hymne einen Melodic-Techno-Peak. Offiziell auf mau5trap, 2024.",
-"isrc": "GBTDG1302861"
+"isrc": "GBTDG1302861",
+"kv": 4,
+"kn": 4,
+"ek": "1A",
+"eb": 128.05,
+"lf": -7.66,
+"dz": 1.2,
+"tv": "mgkhjfghjigecrge",
+"ch": "72n4",
+"tc": -2
 },
 {
 "a": [
@@ -50,7 +59,16 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/06a24f30-5cab-4cb0-8af6-f0915d1d17aa.jpg",
 "pv": "e37a768b-4340-4097-8d56-6f243ba237a1",
 "x": "Härter und treibender als Giordanis Version, ebenfalls offiziell auf mau5trap.",
-"isrc": "GBTDG1302885"
+"isrc": "GBTDG1302885",
+"kv": 4,
+"kn": 4,
+"ek": "1A",
+"eb": 129.81,
+"lf": -8.81,
+"dz": 1.1,
+"tv": "skiffccddeddbpne",
+"ch": "n27",
+"tc": -5
 },
 {
 "a": [
@@ -75,7 +93,32 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/5abeafe9-1c39-4671-8571-737599b9097a.jpg",
 "pv": "84bb5d77-8fdc-479f-b13f-fda7129db9ef",
 "x": "Disclosure holt den Faithless-Klassiker 2025 in die Gegenwart, mit 138 BPM klar für die späte Stunde.",
-"isrc": "GBARL2501850"
+"isrc": "GBARL2501850",
+"kv": 8,
+"kn": 8,
+"ek": "10A",
+"eb": 138.01,
+"lf": -9.94,
+"dz": 1.6,
+"tv": "kkhimkigedcegjhi",
+"md": "0ng8rj8g",
+"ds": [
+[
+"Tech Trance",
+40
+],
+[
+"Trance",
+39
+],
+[
+"Speed Garage",
+21
+]
+],
+"dn": 100,
+"ch": "e",
+"tc": -6
 },
 {
 "a": [
@@ -100,7 +143,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/72c7c644-002d-4ad9-b2cb-f9dab056aa30.jpg",
 "pv": "7bec15b0-89f4-432e-a20c-2c743e30fbf9",
 "x": "Maceo Plex’ Melodic-Version von 2021, auf Beatport eine der meistgespielten Insomnia-Fassungen.",
-"isrc": "GBCEN2100064"
+"isrc": "GBCEN2100064",
+"md": "44gc888j",
+"ds": [
+[
+"Techno",
+35
+],
+[
+"House",
+35
+],
+[
+"Progressive House",
+30
+]
+],
+"dn": 100,
+"ch": "0",
+"tc": -9
 },
 {
 "a": [
@@ -125,7 +186,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/efb0c17b-f933-4a98-866c-103be64c2ab1.jpg",
 "pv": "94ae2b0b-3384-40a0-bd90-4ed62f643d53",
 "x": "Undercatt übersetzt Robert Miles in tiefen Melodic Techno, ruhig, aber mit Zug.",
-"isrc": "ITJ872100038"
+"isrc": "ITJ872100038",
+"md": "4cr88vjg",
+"ds": [
+[
+"Progressive House",
+53
+],
+[
+"Progressive Trance",
+27
+],
+[
+"Progressive Breaks",
+20
+]
+],
+"dn": 100,
+"ch": "kb48",
+"tc": -13
 },
 {
 "a": [
@@ -150,7 +229,23 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/1376e039-4af5-48b4-8eaa-96b2a97953c4.jpg",
 "pv": "2323e55b-7393-4f1c-bc40-9b619d67eec5",
 "x": "Aus dem offiziellen Remix-Paket zu 25 Jahren Sandstorm, Oktober 2026.",
-"isrc": "FIHDQ2600034"
+"isrc": "FIHDQ2600034",
+"md": "444j8jjv",
+"ds": [
+[
+"House",
+39
+],
+[
+"Electro House",
+37
+],
+[
+"Progressive House",
+24
+]
+],
+"dn": 98
 },
 {
 "a": [
@@ -175,7 +270,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/1376e039-4af5-48b4-8eaa-96b2a97953c4.jpg",
 "pv": "e7838ced-7183-40f3-9076-05c74e805479",
 "x": "VNSSA dreht Sandstorm in Richtung Tech House, ebenfalls aus dem Paket von 2026.",
-"isrc": "FIHDQ2600030"
+"isrc": "FIHDQ2600030",
+"md": "n88jccgv",
+"ds": [
+[
+"Trance",
+46
+],
+[
+"Tech Trance",
+27
+],
+[
+"Hard Trance",
+26
+]
+],
+"dn": 98.9,
+"ch": "jea",
+"tc": -11
 },
 {
 "a": [
@@ -201,7 +314,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/e5964459-8218-453e-9de9-8a6eb00a88be.jpg",
 "pv": "a3898c44-fd00-4a74-9cb4-faaf606a3663",
 "x": "John Summits Version von 2025, auf Beatport ein Riesenerfolg. Funktioniert als Höhepunkt.",
-"isrc": "BE5KW2500718"
+"isrc": "BE5KW2500718",
+"md": "nrvnvv84",
+"ds": [
+[
+"Electro",
+45
+],
+[
+"Chiptune",
+27
+],
+[
+"Synth-pop",
+27
+]
+],
+"dn": 80.1,
+"ch": "8ch",
+"tc": -6
 },
 {
 "a": [
@@ -229,7 +360,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/c1a111d2-1794-48a1-806e-d0a45029b932.jpg",
 "pv": "d7960cfd-f5b4-419f-81f2-ad4025b2d53a",
 "x": "Progressive-Fassung mit viel Raum für lange Übergänge.",
-"isrc": "GBJAJ2300884"
+"isrc": "GBJAJ2300884",
+"md": "4vv4zr84",
+"ds": [
+[
+"Progressive House",
+44
+],
+[
+"Progressive Breaks",
+32
+],
+[
+"Progressive Trance",
+24
+]
+],
+"dn": 63.4,
+"ch": "ch38",
+"tc": -2
 },
 {
 "a": [
@@ -254,7 +403,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/711ecafb-2f07-4ec1-a67c-6375b036f52b.jpg",
 "pv": "1262464f-66c9-4af2-a495-bb2c4eb4a4e1",
 "x": "Big-Room-Version auf Tiëstos Label Musical Freedom.",
-"isrc": "NLE711310481"
+"isrc": "NLE711310481",
+"md": "rncg8g8n",
+"ds": [
+[
+"Trance",
+40
+],
+[
+"Hands Up",
+31
+],
+[
+"House",
+29
+]
+],
+"dn": 53.6,
+"ch": "92bk",
+"tc": -4
 },
 {
 "a": [
@@ -279,7 +446,23 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/958651bd-f9ad-4024-b13e-99868e39c64c.jpg",
 "pv": "f1811471-8a26-44fd-9c79-c709caa5867a",
 "x": "Phynn bleibt beim Trance-Kern des Originals, nur druckvoller.",
-"isrc": "NLE710582352"
+"isrc": "NLE710582352",
+"md": "cg4nn48n",
+"ds": [
+[
+"Trance",
+36
+],
+[
+"Tech Trance",
+36
+],
+[
+"Progressive Trance",
+28
+]
+],
+"dn": 91
 },
 {
 "a": [
@@ -304,7 +487,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/39e758d2-8ea3-4219-b733-f061990a3c6c.jpg",
 "pv": "4553e27e-45a3-4447-b72c-b83ecdbb97c3",
 "x": "Tale Of Us interpretieren den Ibiza-Klassiker hypnotisch und dunkel, 2024.",
-"isrc": "DEL021840003"
+"isrc": "DEL021840003",
+"md": "0ngcvjnc",
+"ds": [
+[
+"Deep Techno",
+35
+],
+[
+"Neo Trance",
+33
+],
+[
+"Techno",
+32
+]
+],
+"dn": 100,
+"ch": "k4",
+"tc": -3
 },
 {
 "a": [
@@ -329,7 +530,24 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/664353f2-8cfa-4827-9226-72ac139514c8.jpg",
 "pv": "0b1266f2-c319-4868-9c24-eec5d9414982",
 "x": "Klassische Trance-Version auf Armada, nah am Original.",
-"isrc": "NLS241200178"
+"isrc": "NLS241200178",
+"md": "c04jjrrn",
+"ds": [
+[
+"House",
+61
+],
+[
+"Speed Garage",
+23
+],
+[
+"Progressive House",
+16
+]
+],
+"dn": 100,
+"tc": -9
 },
 {
 "a": [
@@ -355,7 +573,23 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/774d988a-4d83-4db2-ba06-46f5272eef34.jpg",
 "pv": "becba339-c6a4-481b-ad23-6bc55cc58af1",
 "x": "BUNT. macht aus Clarity 2026 einen warmen Dance-Track mit Gitarren-Vibe.",
-"isrc": "USUM72601773"
+"isrc": "USUM72601773",
+"md": "vvv4czvc",
+"ds": [
+[
+"House",
+50
+],
+[
+"Electro House",
+25
+],
+[
+"Progressive House",
+25
+]
+],
+"dn": 96.3
 },
 {
 "a": [
@@ -383,7 +617,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/7fcbc162-cf21-4b22-bf31-2b7085df9ff5.jpg",
 "pv": "1fb17efc-569c-49f2-8d39-2833710d2da3",
 "x": "Afro-House-Version von 2025, auf Beatport sehr stark gefragt.",
-"isrc": "IT00D2500502"
+"isrc": "IT00D2500502",
+"md": "8g80zgg8",
+"ds": [
+[
+"House",
+43
+],
+[
+"Deep House",
+39
+],
+[
+"Tribal House",
+18
+]
+],
+"dn": 100,
+"ch": "1d",
+"tc": 2
 },
 {
 "a": [
@@ -409,7 +661,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/b1fafc71-3c9d-4232-bc5c-49069f1c37bc.jpg",
 "pv": "71a3cf4c-1a0f-478a-873e-feccbabca92c",
 "x": "Offizieller UK-Mix auf d:vision, nah am harten Original.",
-"isrc": "IT00D0206433"
+"isrc": "IT00D0206433",
+"md": "jjvj0cgv",
+"ds": [
+[
+"Electro House",
+61
+],
+[
+"House",
+23
+],
+[
+"Dubstep",
+15
+]
+],
+"dn": 100,
+"ch": "2",
+"tc": -2
 },
 {
 "a": [
@@ -435,7 +705,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/6bec42ab-081b-47bf-9a0f-004b8ccbaf29.jpg",
 "pv": "bf84bf93-9edb-4556-9e13-3e93111b4e33",
 "x": "Blastoyz bringt die Anjunabeats-Hymne in den Psytrance, 2022.",
-"isrc": "GBEWA2205726"
+"isrc": "GBEWA2205726",
+"md": "ncgvj48n",
+"ds": [
+[
+"Psy-Trance",
+40
+],
+[
+"Tech Trance",
+36
+],
+[
+"Hands Up",
+24
+]
+],
+"dn": 88.2,
+"ch": "0l",
+"tc": 2
 },
 {
 "a": [
@@ -461,7 +749,23 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/a215dc7b-bf5c-4672-b2a5-ca824f5feed8.jpg",
 "pv": "2f015b96-ff86-4637-8138-37dcb6af46a3",
 "x": "ARTBAT-Remix von 2025 auf Defected, auf Beatport einer der meistgespielten Remixe hier.",
-"isrc": "GBCPZ2524668"
+"isrc": "GBCPZ2524668",
+"md": "8vggzcg4",
+"ds": [
+[
+"Progressive House",
+48
+],
+[
+"House",
+33
+],
+[
+"Progressive Breaks",
+19
+]
+],
+"dn": 65.3
 },
 {
 "a": [
@@ -487,7 +791,23 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/69337eb3-2983-4a6b-bb9d-9c747730e00c.jpg",
 "pv": "57f5f409-f56e-40f7-aef9-659b39363c68",
 "x": "Tiefere, verspieltere Version auf Defected.",
-"isrc": "GBCPZ2423343"
+"isrc": "GBCPZ2423343",
+"md": "gnc0rjj0",
+"ds": [
+[
+"Techno",
+40
+],
+[
+"House",
+31
+],
+[
+"Neo Trance",
+30
+]
+],
+"dn": 95.4
 },
 {
 "a": [
@@ -513,7 +833,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/7fa9f932-558e-4183-a6dd-d73ec8c96401.jpg",
 "pv": "061de075-d432-488d-9665-1995f7e9175d",
 "x": "FISHER überarbeitet Bob Sinclars Hymne, offiziell auf Yellow Productions, 2026.",
-"isrc": "FR4E42228000"
+"isrc": "FR4E42228000",
+"md": "rg84cnnr",
+"ds": [
+[
+"Speed Garage",
+42
+],
+[
+"UK Garage",
+29
+],
+[
+"House",
+29
+]
+],
+"dn": 100,
+"ch": "d",
+"tc": -4
 },
 {
 "a": [
@@ -539,7 +877,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/c7776996-083b-42a7-af6f-98f88077d6c5.jpg",
 "pv": "05efe4ff-720c-4ab7-bb5c-e2c0a49bb76c",
 "x": "Afro-House-Interpretation von THEMBA, ebenfalls auf Yellow Productions.",
-"isrc": "FR4E42344880"
+"isrc": "FR4E42344880",
+"md": "4c88rnjc",
+"ds": [
+[
+"House",
+49
+],
+[
+"Deep House",
+33
+],
+[
+"Progressive House",
+18
+]
+],
+"dn": 100,
+"ch": "4",
+"tc": -20
 },
 {
 "a": [
@@ -564,7 +920,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/c29d542e-7494-4b12-908b-d76ae7c11e8a.jpg",
 "pv": "f554c2dd-976f-4506-9fd8-8f7d9265b913",
 "x": "Deep-House-Version von 2025, ruhig genug für den Warm-up.",
-"isrc": "NLB8R2500001"
+"isrc": "NLB8R2500001",
+"md": "jzz0vnz0",
+"ds": [
+[
+"Deep House",
+36
+],
+[
+"House",
+33
+],
+[
+"Progressive House",
+32
+]
+],
+"dn": 15.3,
+"ch": "k4bd",
+"tc": 0
 },
 {
 "a": [
@@ -589,7 +963,9 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/3a0398e1-4405-4202-8c12-460ad856689e.jpg",
 "pv": "065d5822-3541-4593-851b-113e159eef44",
 "x": "Kolonie verpasst dem Trance-Urgestein 2024 einen modernen Melodic-Sound.",
-"isrc": "DEQ692400138"
+"isrc": "DEQ692400138",
+"ch": "h835",
+"tc": -5
 },
 {
 "a": [
@@ -614,7 +990,23 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/feb6962a-deb8-4f12-96b0-efad5d9db483.jpg",
 "pv": "d5aa5224-dc55-4965-9ca3-b90de4806d64",
 "x": "Mainstage-Version von Öwnboss, gebaut für große Bühnen.",
-"isrc": "DEQ692400132"
+"isrc": "DEQ692400132",
+"md": "nzn0zjg8",
+"ds": [
+[
+"Progressive Breaks",
+41
+],
+[
+"Progressive House",
+41
+],
+[
+"Trance",
+18
+]
+],
+"dn": 94.4
 },
 {
 "a": [
@@ -640,7 +1032,9 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/29e3a647-e2b6-400e-ac2d-5f18f756c20c.jpg",
 "pv": "99e54f1e-c0f5-41df-9eee-55cf6785cbcd",
 "x": "Ilan Bluestone hält die Melodie und legt Progressive-Druck darunter. Armada, 2023.",
-"isrc": "NLF712306539"
+"isrc": "NLF712306539",
+"ch": "fbk4",
+"tc": 1
 },
 {
 "a": [
@@ -668,7 +1062,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/ace8a96a-92e9-4921-8f53-d3d6e412a0b0.jpg",
 "pv": "1ed25335-d23e-436d-87c7-2cf3d751e410",
 "x": "Harte Trance-Version mit 144 BPM, für den späten Höhepunkt.",
-"isrc": "NLF712501839"
+"isrc": "NLF712501839",
+"md": "0vzczng0",
+"ds": [
+[
+"Ambient",
+54
+],
+[
+"Hard Trance",
+26
+],
+[
+"Hands Up",
+20
+]
+],
+"dn": 62.3,
+"ch": "kd4",
+"tc": 3
 },
 {
 "a": [
@@ -694,7 +1106,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/085ddab6-b5d3-43cd-aca0-f90e7d666725.jpg",
 "pv": "7c1d995b-8593-4898-bcd8-0349906c0cb3",
 "x": "Aus dem offiziellen Remix-Paket von 2026, Sidney Samson mit Club-Energie.",
-"isrc": "FR2PA1000050"
+"isrc": "FR2PA1000050",
+"md": "zjgnvgjj",
+"ds": [
+[
+"House",
+40
+],
+[
+"Trance",
+32
+],
+[
+"Electro House",
+28
+]
+],
+"dn": 78.3,
+"ch": "nb6",
+"tc": 7
 },
 {
 "a": [
@@ -719,7 +1149,23 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/ecd95736-573b-4074-b08e-de47189b2083.jpg",
 "pv": "4674fbc2-2f01-4505-a319-ce8161084800",
 "x": "Morten Granau macht aus ATBs Klassiker energiegeladene Trance. Kontor Records.",
-"isrc": "DEN061801022"
+"isrc": "DEN061801022",
+"md": "4jz8cj04",
+"ds": [
+[
+"Psy-Trance",
+51
+],
+[
+"Progressive Trance",
+26
+],
+[
+"Goa Trance",
+24
+]
+],
+"dn": 100
 },
 {
 "a": [
@@ -745,7 +1191,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/2766e60f-630e-4623-bc9b-84b7a0f0d349.jpg",
 "pv": "dc4fe5c5-1a57-4ff7-9e84-1a6672e73691",
 "x": "Argy macht aus dem Swedish-House-Mafia-Track Melodic Techno, auf Beatport sehr gefragt.",
-"isrc": "USUG12405286"
+"isrc": "USUG12405286",
+"md": "4rggrvgc",
+"ds": [
+[
+"Tech Trance",
+39
+],
+[
+"Progressive House",
+35
+],
+[
+"Progressive Trance",
+26
+]
+],
+"dn": 65.6,
+"ch": "l9e0",
+"tc": -6
 },
 {
 "a": [
@@ -771,7 +1235,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/076f3a6c-ae40-4a05-87e6-9741d4f14765.jpg",
 "pv": "fe18d791-cea6-4e3c-9014-a5df88337843",
 "x": "Afro-House-Version von Francis Mercier, offiziell auf dem Label von Swedish House Mafia.",
-"isrc": "USUG12405283"
+"isrc": "USUG12405283",
+"md": "cnvnrr88",
+"ds": [
+[
+"House",
+38
+],
+[
+"Progressive House",
+34
+],
+[
+"Deep House",
+28
+]
+],
+"dn": 100,
+"ch": "4lg0",
+"tc": -3
 },
 {
 "a": [
@@ -796,7 +1278,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/cdbe7681-9736-42d7-8103-c67496d63bf2.jpg",
 "pv": "d397a6b7-e539-465c-86fc-99e9a1f7efdb",
 "x": "Four Tets fast zehnminütige Version, ein Kult-Remix für lange Übergänge.",
-"isrc": "GBUM71505853"
+"isrc": "GBUM71505853",
+"md": "484cvcgc",
+"ds": [
+[
+"Progressive House",
+40
+],
+[
+"Techno",
+38
+],
+[
+"Neo Trance",
+23
+]
+],
+"dn": 100,
+"ch": "l",
+"tc": -4
 },
 {
 "a": [
@@ -821,7 +1321,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/311e5e66-187e-4d1f-b529-4ee049144548.jpg",
 "pv": "c50ef207-8614-4a2a-bf9f-43bdcb587dfb",
 "x": "Villalobos’ minimale Lesart, ein Klassiker für sich.",
-"isrc": "DEL021140024"
+"isrc": "DEL021140024",
+"md": "cnc0vj88",
+"ds": [
+[
+"Techno",
+39
+],
+[
+"Minimal Techno",
+39
+],
+[
+"Minimal",
+21
+]
+],
+"dn": 100,
+"ch": "1kd",
+"tc": -17
 },
 {
 "a": [
@@ -847,7 +1365,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/642bd5dd-5518-416e-bfcd-b955c0ae5bcc.jpg",
 "pv": "bbeb1336-5c6e-4840-aa05-a291b0645631",
 "x": "Der Festival-Remix von W&W aus dem Jahr der Veröffentlichung.",
-"isrc": "NLF711303293"
+"isrc": "NLF711303293",
+"md": "zvvvzjg8",
+"ds": [
+[
+"Electro House",
+40
+],
+[
+"Hands Up",
+40
+],
+[
+"Trance",
+19
+]
+],
+"dn": 72.9,
+"ch": "bk4",
+"tc": 1
 },
 {
 "a": [
@@ -874,7 +1410,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/d17f6135-efef-4819-933a-4232d9a5ba2c.jpg",
 "pv": "4eb0a338-5e7b-41c3-bac2-602c1c1cf1af",
 "x": "Axwells Version machte den Song erst groß, Big-Room-Kult auf Axtone.",
-"isrc": "GBKCF1200198"
+"isrc": "GBKCF1200198",
+"md": "g8gcr48n",
+"ds": [
+[
+"Trance",
+40
+],
+[
+"Progressive House",
+30
+],
+[
+"Neo Trance",
+30
+]
+],
+"dn": 81.5,
+"ch": "m16",
+"tc": 2
 },
 {
 "a": [
@@ -899,7 +1453,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/e960f7b5-e24e-4e5b-bf44-c8e686926fc3.jpg",
 "pv": "47ed7115-7f68-4a19-9e40-b8f2fbe1122b",
 "x": "Tiëstos Remix von 2016, ein Dauerbrenner auf Mainstage.",
-"isrc": "SEBGA1600374"
+"isrc": "SEBGA1600374",
+"md": "gzz8zzj0",
+"ds": [
+[
+"Ambient",
+54
+],
+[
+"Downtempo",
+23
+],
+[
+"Synthwave",
+23
+]
+],
+"dn": 20.7,
+"ch": "9i2",
+"tc": 1
 },
 {
 "a": [
@@ -924,7 +1496,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/51318825-bc90-426a-b1ed-5be440577ab5.jpg",
 "pv": "246b2c00-1af1-4a48-bdeb-02ab85ef8c0e",
 "x": "EDX’ sonnige Club-Version, offiziell auf Universal.",
-"isrc": "CH3131340284"
+"isrc": "CH3131340284",
+"md": "gnjgggvr",
+"ds": [
+[
+"Techno",
+50
+],
+[
+"Synth-pop",
+26
+],
+[
+"House",
+24
+]
+],
+"dn": 93.3,
+"ch": "ea5",
+"tc": -8
 },
 {
 "a": [
@@ -950,7 +1540,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/60fa61a4-2820-4525-ad7c-d18720635e5f.jpg",
 "pv": "b7b0effc-f816-4e2e-a2c4-90e39082a029",
 "x": "Joris Voorn macht die Stadionhymne tief und clubbig.",
-"isrc": "GBAAA1200784"
+"isrc": "GBAAA1200784",
+"md": "gc88njjg",
+"ds": [
+[
+"House",
+42
+],
+[
+"Techno",
+41
+],
+[
+"Electro",
+17
+]
+],
+"dn": 100,
+"ch": "h",
+"tc": -9
 },
 {
 "a": [
@@ -975,7 +1583,24 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/26ecfedc-e5b0-4909-beaa-67914ac84631.jpg",
 "pv": "fd6c81b3-0715-4c5c-9107-02912c8bb96b",
 "x": "Der Remix, mit dem Alesso bekannt wurde.",
-"isrc": "GBAYE1100778"
+"isrc": "GBAYE1100778",
+"md": "0j0r888n",
+"ds": [
+[
+"Electro House",
+46
+],
+[
+"Progressive House",
+36
+],
+[
+"House",
+17
+]
+],
+"dn": 85.6,
+"tc": -5
 },
 {
 "a": [
@@ -1000,7 +1625,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/95d19559-a614-4bde-803a-2448a7208b6b.jpg",
 "pv": "32927c8d-ace9-4604-935b-b348bc42c17e",
 "x": "Guy J nimmt dem Piano-Hit die Euphorie und macht Progressive daraus.",
-"isrc": "GBCEN0800954"
+"isrc": "GBCEN0800954",
+"md": "cg4cr00c",
+"ds": [
+[
+"Progressive House",
+48
+],
+[
+"Progressive Breaks",
+31
+],
+[
+"Neo Trance",
+21
+]
+],
+"dn": 100,
+"ch": "1h8c",
+"tc": -4
 },
 {
 "a": [
@@ -1025,7 +1668,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/e84ca025-7420-4a67-b1c9-0e782298a612.jpg",
 "pv": "320a1702-1b49-4926-92f1-7861708a6bb1",
 "x": "Electro-House-Remix von Benny Benassi, Mainstage-Kult.",
-"isrc": "GBARL1100751"
+"isrc": "GBARL1100751",
+"md": "nv80n4z4",
+"ds": [
+[
+"Electro House",
+41
+],
+[
+"House",
+37
+],
+[
+"Experimental",
+21
+]
+],
+"dn": 14.2,
+"ch": "a3j",
+"tc": -4
 },
 {
 "a": [
@@ -1051,7 +1712,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/d7f0d915-f836-40fc-bf7d-d2642802c662.jpg",
 "pv": "e5289784-e13c-44ab-a848-7eab66ab572d",
 "x": "Alessos Titanium-Remix, auf Beatport bis heute gefragt.",
-"isrc": "GB28K1100170"
+"isrc": "GB28K1100170",
+"md": "gnv8zng4",
+"ds": [
+[
+"Progressive House",
+38
+],
+[
+"House",
+34
+],
+[
+"Synth-pop",
+28
+]
+],
+"dn": 52.8,
+"ch": "61bf",
+"tc": 2
 },
 {
 "a": [
@@ -1077,7 +1756,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/d51add5c-6afb-4430-9edd-4ef44da371e3.jpg",
 "pv": "74c171fa-a3c8-4af5-8cdb-1aab5342fdbe",
 "x": "Melodische House-Version aus dem offiziellen Remix-Paket.",
-"isrc": "DEUM71904852"
+"isrc": "DEUM71904852",
+"md": "8rn8gcng",
+"ds": [
+[
+"Progressive House",
+38
+],
+[
+"Neo Trance",
+33
+],
+[
+"Techno",
+29
+]
+],
+"dn": 88.1,
+"ch": "d1",
+"tc": -1
 },
 {
 "a": [
@@ -1102,7 +1799,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/0920e8b9-ddfa-4e9c-bf83-8ff17581581d.jpg",
 "pv": "cfe15b95-cd23-4a4b-a432-54d4e10608eb",
 "x": "Future-House-Version von Oliver Heldens auf STMPD RCRDS.",
-"isrc": "NLZ541300987"
+"isrc": "NLZ541300987",
+"md": "gjjnnc8c",
+"ds": [
+[
+"Bassline",
+46
+],
+[
+"Dubstep",
+36
+],
+[
+"House",
+18
+]
+],
+"dn": 86.7,
+"ch": "8",
+"tc": -16
 },
 {
 "a": [
@@ -1127,7 +1842,25 @@
 "cv": "https://geo-media.beatport.com/image_size/500x500/02dd256c-04f3-4831-97e0-b8737537131e.jpg",
 "pv": "81aabc94-6dfe-42fa-87a2-1e5784491060",
 "x": "Syn Coles Creamfields-Version, damals der Festival-Remix schlechthin.",
-"isrc": "SEUM71200858"
+"isrc": "SEUM71200858",
+"md": "rrvczj8g",
+"ds": [
+[
+"Progressive House",
+36
+],
+[
+"Progressive Breaks",
+36
+],
+[
+"Electro House",
+29
+]
+],
+"dn": 78.9,
+"ch": "kbf",
+"tc": 2
 },
 {
 "a": [
@@ -1151,7 +1884,24 @@
 "bp": "track/levels/29936498",
 "cv": "https://geo-media.beatport.com/image_size/500x500/e75adcbd-8baf-4254-baeb-743b9d9a3806.jpg",
 "pv": "c7a77b70-28d8-4d73-8818-3653237e97e5",
-"x": "Lizenzierter DJ-Edit aus Beatports DJ-Edits-Programm."
+"x": "Lizenzierter DJ-Edit aus Beatports DJ-Edits-Programm.",
+"md": "njgjgnjr",
+"ds": [
+[
+"Hands Up",
+38
+],
+[
+"Electro House",
+33
+],
+[
+"House",
+29
+]
+],
+"ch": "g0l7",
+"tc": -3
 },
 {
 "a": [
@@ -1175,7 +1925,23 @@
 "bp": "track/wake-me-up/31521610",
 "cv": "https://geo-media.beatport.com/image_size/500x500/d4d9ba72-6f70-406f-b4b2-2c11617d3178.jpg",
 "pv": "09ae9c83-a7d6-4aa4-a4f0-3114bea29765",
-"x": "Frischer DJ-Edit vom 30. November 2026."
+"x": "Frischer DJ-Edit vom 30. November 2026.",
+"md": "cncg8jzg",
+"ds": [
+[
+"House",
+51
+],
+[
+"Progressive House",
+27
+],
+[
+"Electro House",
+22
+]
+],
+"tc": -15
 },
 {
 "a": [
@@ -1199,7 +1965,24 @@
 "bp": "track/strobe/31380321",
 "cv": "https://geo-media.beatport.com/image_size/500x500/d4d9ba72-6f70-406f-b4b2-2c11617d3178.jpg",
 "pv": "86e2d3ce-aef3-4730-ab40-d3735c85235d",
-"x": "DJ-Edit vom November 2026, kürzer und direkter als das Original."
+"x": "DJ-Edit vom November 2026, kürzer und direkter als das Original.",
+"md": "rvgcz488",
+"ds": [
+[
+"Dance-pop",
+41
+],
+[
+"Chiptune",
+35
+],
+[
+"Synth-pop",
+24
+]
+],
+"ch": "n",
+"tc": -9
 },
 {
 "a": [
@@ -1223,7 +2006,24 @@
 "bp": "track/pjanoo/24383585",
 "cv": "https://geo-media.beatport.com/image_size/500x500/e1759698-dd30-4272-903f-15fc8e099ade.jpg",
 "pv": "e4003c7e-ed8a-421c-bf11-95b2a261f92b",
-"x": "Lizenzierter DJ-Edit von Freejak."
+"x": "Lizenzierter DJ-Edit von Freejak.",
+"md": "4vv0jrnj",
+"ds": [
+[
+"Electro House",
+34
+],
+[
+"House",
+33
+],
+[
+"Bassline",
+32
+]
+],
+"ch": "am",
+"tc": -2
 },
 {
 "a": [
@@ -1249,7 +2049,24 @@
 "bp": "track/sandstorm/27446908",
 "cv": "https://geo-media.beatport.com/image_size/500x500/35bcde00-71db-4098-a52f-75cff39c8a76.jpg",
 "pv": "b4bf8567-c37d-4a9a-b767-c23ce9920ab9",
-"x": "Kurzer Hype-Edit, gemacht für den Moment, in dem alle springen."
+"x": "Kurzer Hype-Edit, gemacht für den Moment, in dem alle springen.",
+"md": "80njg8jv",
+"ds": [
+[
+"House",
+39
+],
+[
+"Bassline",
+35
+],
+[
+"Electro House",
+26
+]
+],
+"ch": "j",
+"tc": -8
 },
 {
 "a": [
@@ -1273,7 +2090,24 @@
 "bp": "track/clarity/29683932",
 "cv": "https://geo-media.beatport.com/image_size/500x500/c6ce5120-f69f-4b5a-8244-8f6ac02a6ecb.jpg",
 "pv": "2685ba69-d36b-42bb-9423-b7e539403448",
-"x": "DJ-Edit mit Mashup-Charakter, kurz und schnell gemixt."
+"x": "DJ-Edit mit Mashup-Charakter, kurz und schnell gemixt.",
+"md": "rgcj4vrv",
+"ds": [
+[
+"House",
+46
+],
+[
+"Electro House",
+37
+],
+[
+"Bassline",
+17
+]
+],
+"ch": "k8",
+"tc": 0
 },
 {
 "a": [
@@ -1297,7 +2131,24 @@
 "bp": "track/summer/31380368",
 "cv": "https://geo-media.beatport.com/image_size/500x500/78b735e3-e7dc-461f-94fb-6122c922be8c.jpg",
 "pv": "f3e02ddd-0199-4301-a572-e0cfbfd3197c",
-"x": "Frischer DJ-Edit vom November 2026."
+"x": "Frischer DJ-Edit vom November 2026.",
+"md": "4rnczcjc",
+"ds": [
+[
+"Progressive House",
+46
+],
+[
+"House",
+31
+],
+[
+"Progressive Trance",
+24
+]
+],
+"ch": "3",
+"tc": -5
 },
 {
 "a": [
@@ -1322,7 +2173,23 @@
 "bp": "track/satisfaction/24383017",
 "cv": "https://geo-media.beatport.com/image_size/500x500/a2cb2e39-f1f1-43b2-ab23-d580d6376f9b.jpg",
 "pv": "0d76de8d-8c55-454a-9acd-2ba8e06fe67e",
-"x": "DJ-Edit mit Mashup, Dezember 2025."
+"x": "DJ-Edit mit Mashup, Dezember 2025.",
+"md": "c8jggjjn",
+"ds": [
+[
+"House",
+43
+],
+[
+"Techno",
+37
+],
+[
+"Bassline",
+20
+]
+],
+"tc": -5
 },
 {
 "a": [
@@ -1346,7 +2213,25 @@
 "bp": "track/music-sounds-better-with-you/24379862",
 "cv": "https://geo-media.beatport.com/image_size/500x500/5fd3d889-827d-4248-9186-14401a0865af.jpg",
 "pv": "4a01128f-1e99-4e11-a5cd-636b83b89dc2",
-"x": "James Hypes Edit des French-House-Klassikers."
+"x": "James Hypes Edit des French-House-Klassikers.",
+"md": "gn884gzv",
+"ds": [
+[
+"House",
+70
+],
+[
+"Progressive House",
+16
+],
+[
+"Ghetto House",
+14
+]
+],
+"dn": 100,
+"ch": "d41",
+"tc": -48
 },
 {
 "a": [
@@ -1370,7 +2255,24 @@
 "bp": "track/world-hold-on/24383569",
 "cv": "https://geo-media.beatport.com/image_size/500x500/e1759698-dd30-4272-903f-15fc8e099ade.jpg",
 "pv": "36e08e8a-6e62-433f-965c-6e3e23f8dd40",
-"x": "DJ-Edit mit „Shooting Stars“-Mashup."
+"x": "DJ-Edit mit „Shooting Stars“-Mashup.",
+"md": "rrc80rzj",
+"ds": [
+[
+"House",
+48
+],
+[
+"Electro House",
+28
+],
+[
+"Hands Up",
+24
+]
+],
+"ch": "n2",
+"tc": -1
 },
 {
 "a": [
@@ -1395,7 +2297,24 @@
 "bp": "track/hello/31133851",
 "cv": "https://geo-media.beatport.com/image_size/500x500/303be827-97c8-41de-8488-dd09c6793b97.jpg",
 "pv": "02073b84-c6b0-44ef-86dc-b18e2fb67405",
-"x": "Schneller DJ-Edit mit 135 BPM, Oktober 2026."
+"x": "Schneller DJ-Edit mit 135 BPM, Oktober 2026.",
+"md": "jnc4vng8",
+"ds": [
+[
+"Dubstep",
+39
+],
+[
+"Juke",
+36
+],
+[
+"Drum n Bass",
+24
+]
+],
+"ch": "6",
+"tc": 9
 },
 {
 "a": [
@@ -1419,7 +2338,24 @@
 "bp": "track/better-off-alone/27439943",
 "cv": "https://geo-media.beatport.com/image_size/500x500/35bcde00-71db-4098-a52f-75cff39c8a76.jpg",
 "pv": "e72bdfb0-3e68-4755-8fe1-3d4e36bdce38",
-"x": "Kurzer Hype-Edit des Eurodance-Klassikers."
+"x": "Kurzer Hype-Edit des Eurodance-Klassikers.",
+"md": "4c4j4cjr",
+"ds": [
+[
+"Bassline",
+40
+],
+[
+"Dubstep",
+32
+],
+[
+"UK Garage",
+27
+]
+],
+"ch": "ck",
+"tc": 0
 },
 {
 "a": [
@@ -1443,7 +2379,24 @@
 "bp": "track/waves/29479672",
 "cv": "https://geo-media.beatport.com/image_size/500x500/c6ce5120-f69f-4b5a-8244-8f6ac02a6ecb.jpg",
 "pv": "23e46597-c1c1-4146-94cd-a4124b3a80d7",
-"x": "Kurzer DJ-Edit mit Pfeif-Hook."
+"x": "Kurzer DJ-Edit mit Pfeif-Hook.",
+"md": "rncjgjvn",
+"ds": [
+[
+"House",
+67
+],
+[
+"Dance-pop",
+17
+],
+[
+"Electro",
+16
+]
+],
+"ch": "49kd",
+"tc": -9
 },
 {
 "a": [
@@ -1467,7 +2420,24 @@
 "bp": "track/losing-it/24381532",
 "cv": "https://geo-media.beatport.com/image_size/500x500/30281cea-8bb2-43e4-9b55-3c1b8ad9e117.jpg",
 "pv": "b4c7cd89-7198-4df3-b492-19543ebd68d1",
-"x": "DJ-Edit des FISHER-Hits mit 132 BPM."
+"x": "DJ-Edit des FISHER-Hits mit 132 BPM.",
+"md": "048g8jnz",
+"ds": [
+[
+"Hard Trance",
+39
+],
+[
+"Trance",
+31
+],
+[
+"Hands Up",
+30
+]
+],
+"ch": "a",
+"tc": -11
 }
 ]
 }

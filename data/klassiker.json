@@ -16,7 +16,29 @@
     "b": 128,
     "k": "6A",
     "dn": 100,
-    "cv": "https://cdn-images.dzcdn.net/images/cover/4e21d730dcebc8518e211d57229182da/600x600-000000-80-0-0.jpg"
+    "cv": "https://cdn-images.dzcdn.net/images/cover/4e21d730dcebc8518e211d57229182da/600x600-000000-80-0-0.jpg",
+    "kv": 4,
+    "kn": 4,
+    "ek": "6A",
+    "eb": 127.96,
+    "lf": -13.9,
+    "dz": 1.9,
+    "tv": "zdvzfeb79f976avn",
+    "md": "8rv84jjj",
+    "ds": [
+     [
+      "Progressive House",
+      52
+     ],
+     [
+      "Progressive Breaks",
+      24
+     ],
+     [
+      "Progressive Trance",
+      24
+     ]
+    ]
    },
    {
     "a": [
@@ -32,7 +54,31 @@
     "x": "Garrix’ Big-Room-Nachschlag zu „Animals“ auf Spinnin’, zusammen mit Jay Hardway, der diese Woche mit „Take Your Pills“ zurück ist.",
     "yt": "KnL2RJZTdA4",
     "b": 128,
-    "k": "9B"
+    "k": "9B",
+    "kv": 4,
+    "kn": 4,
+    "ek": "6A",
+    "eb": 127.98,
+    "lf": -9.97,
+    "dz": 0.9,
+    "tv": "h2a9dbcilppor5fb",
+    "md": "nrj8zjgc",
+    "ds": [
+     [
+      "Electro House",
+      34
+     ],
+     [
+      "Hardstyle",
+      34
+     ],
+     [
+      "Trance",
+      32
+     ]
+    ],
+    "dn": 48,
+    "cv": "https://cdn-images.dzcdn.net/images/cover/141cd4352070fe6a38de970019487ee2/600x600-000000-80-0-0.jpg"
    },
    {
     "a": [
@@ -46,7 +92,33 @@
     "sp": "t:5072hCBK3Z15qRnTEzd8fy",
     "x": "Guetta und MORTEN haben den Welthit mit Sia selbst in den Future-Rave-Sound übersetzt, den er diese Woche mit Seth Hills weiterführt.",
     "b": 126,
-    "k": "6B"
+    "k": "6B",
+    "kv": 4,
+    "kn": 4,
+    "ek": "5A",
+    "eb": 125.57,
+    "lf": -10.5,
+    "dz": 1.1,
+    "tv": "f9jiat7megnil38e",
+    "md": "8v8nzvj0",
+    "ds": [
+     [
+      "House",
+      39
+     ],
+     [
+      "Hardstyle",
+      32
+     ],
+     [
+      "Ambient",
+      29
+     ]
+    ],
+    "dn": 91.4,
+    "ch": "18fk",
+    "tc": -4,
+    "cv": "https://cdn-images.dzcdn.net/images/cover/b1da2dd795492946f90722f6fa871adb/600x600-000000-80-0-0.jpg"
    },
    {
     "a": [
@@ -62,7 +134,33 @@
     "yt": "zK1mLIeXwsQ",
     "sp": "t:7hVo1wreYd2zy2tcE5Pftj",
     "b": 128,
-    "k": "10A"
+    "k": "10A",
+    "kv": 2,
+    "kn": 4,
+    "ek": "10A",
+    "eb": 128.26,
+    "lf": -6.86,
+    "dz": 2.5,
+    "tv": "rrmseodmofhp7gdu",
+    "md": "cvz04znc",
+    "ds": [
+     [
+      "Tropical House",
+      38
+     ],
+     [
+      "Hands Up",
+      34
+     ],
+     [
+      "House",
+      28
+     ]
+    ],
+    "dn": 100,
+    "ch": "eal2",
+    "tc": -1,
+    "cv": "https://cdn-images.dzcdn.net/images/cover/16ef717ac4ace268f7bb6d346ad671df/600x600-000000-80-0-0.jpg"
    },
    {
     "a": [
@@ -76,7 +174,33 @@
     "x": "Die Mitsing-Hymne der drei Schweden mit der Stimme von John Martin.",
     "sp": "t:65hRZOQkVjmBdusz1N7aOv",
     "b": 127,
-    "k": "8B"
+    "k": "8B",
+    "kv": 3,
+    "kn": 4,
+    "ek": "8B",
+    "eb": 124.28,
+    "lf": -11.03,
+    "dz": 1,
+    "tv": "jdahdbijkhflg7dc",
+    "md": "8zc4rnz0",
+    "ds": [
+     [
+      "Electro House",
+      39
+     ],
+     [
+      "House",
+      33
+     ],
+     [
+      "Hands Up",
+      28
+     ]
+    ],
+    "dn": 41.3,
+    "ch": "3ch8",
+    "tc": -2,
+    "cv": "https://cdn-images.dzcdn.net/images/cover/2dffc54e9c1765a556deb5485c885d74/600x600-000000-80-0-0.jpg"
    }
   ],
   "2026-W50": [
@@ -118,7 +242,10 @@
      ]
     ],
     "cv": "d:5816cd8932abc188664a875de35687b1",
-    "yt": "PDboaDrHGbA"
+    "yt": "PDboaDrHGbA",
+    "dn": 100,
+    "ch": "a",
+    "tc": -15
    },
    {
     "a": [
@@ -157,7 +284,10 @@
      ]
     ],
     "cv": "d:6557d669736063b655fab4d69594062f",
-    "sp": "t:358tT9YupJrZRsMNjePpDn"
+    "sp": "t:358tT9YupJrZRsMNjePpDn",
+    "dn": 100,
+    "ch": "6",
+    "tc": -3
    },
    {
     "a": [
@@ -196,7 +326,9 @@
       26
      ]
     ],
-    "cv": "d:215ce468f012e22bc7694996e617839a"
+    "cv": "d:215ce468f012e22bc7694996e617839a",
+    "dn": 100,
+    "tc": -5
    },
    {
     "a": [
@@ -236,7 +368,10 @@
     ],
     "ek": "6A",
     "cv": "d:0bcc31c59c4b9c93720469db335a68f1",
-    "k": "6A"
+    "k": "6A",
+    "dn": 100,
+    "ch": "1k8",
+    "tc": -5
    },
    {
     "a": [
@@ -278,7 +413,10 @@
       29
      ]
     ],
-    "cv": "d:9dbc31a68d6db9fe90f31ffc9f93c0b6"
+    "cv": "d:9dbc31a68d6db9fe90f31ffc9f93c0b6",
+    "dn": 52.5,
+    "ch": "c0h",
+    "tc": -3
    }
   ]
  }
