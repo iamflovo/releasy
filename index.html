@@ -1362,7 +1362,8 @@ const probe=async t=>{if(pc[t.id])return pc[t.id];if(t.pv){const z={src:'https:/
 // ---------- Messen: Tempo, Tonart und Energie aus der Hörprobe, läuft nur auf dem Gerät ----------
 let MS={};try{MS=JSON.parse(localStorage.flodropms||'{}')}catch(e){}
 // Beatport nennt bei Hardstyle, Drum & Bass und Dubstep oft das halbe Tempo: fürs Mixen verdoppeln
-// Tempo unter 100 von Beatport ist oft das halbe Tempo: verdoppeln, wenn die Messung das bestätigt. Bestätigt sie weder das eine noch das andere, gilt das Tempo als unsicher (bu) und der Track kommt in kein Set.
+// Beatport schreibt schnelle Tracks oft im halben Tempo (87 statt 174). Am 22.12.2026 an 59 Beatport-Seiten geprüft: die Werte in den Daten stimmen mit Beatport überein.
+// Verdoppelt wird nur, wenn die Messung das doppelte Tempo bestätigt (ohne Messung nach Genre). Bestätigt sie weder das einfache noch das doppelte, gilt das Tempo als unsicher (bu): Fragezeichen in der Anzeige, kein Set. Eine dritte Quelle (Deezer) hatte am 22.12.2026 für diese Tracks kein Tempo.
 const hb=t=>{if(t.b&&t.b<100&&(t.eb?Math.abs(t.eb-2*t.b)<.16*t.b:/^(hard|hardt|bass|main)$/.test(t.g))){t.b0=t.b;t.b*=2}else if(t.b&&t.b<100&&t.eb&&Math.abs(t.eb/t.b-1)>.03)t.bu=1};
 const put=(t,r)=>{let m=t.m||'';if(!t.b&&r.b){t.b=r.b;m+='b'}if(!t.k&&r.k){t.k=r.k;m+='k'}if(!t.e&&r.e)t.e=r.e;if(m)t.m=m};
 const fft=(re,im)=>{const n=re.length;for(let i=1,j=0;i<n;i++){let b=n>>1;for(;j&b;b>>=1)j^=b;j^=b;if(i<j){let t=re[i];re[i]=re[j];re[j]=t;t=im[i];im[i]=im[j];im[j]=t}}for(let l=2;l<=n;l<<=1){const a=-2*Math.PI/l,h=l>>1,c=new Float64Array(h),s=new Float64Array(h);for(let k=0;k<h;k++){c[k]=Math.cos(a*k);s[k]=Math.sin(a*k)}for(let i=0;i<n;i+=l)for(let k=0;k<h;k++){const x=i+k+h,y=i+k,r=re[x]*c[k]-im[x]*s[k],q=re[x]*s[k]+im[x]*c[k];re[x]=re[y]-r;im[x]=im[y]-q;re[y]+=r;im[y]+=q}}};
