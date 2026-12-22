@@ -1566,7 +1566,7 @@ const drSet=(id,o)=>{DR[id]=o;const ks=Object.keys(DR);if(ks.length>1500)delete 
 const srcK=u=>/beatport/i.test(u||'')?'b':/dzcdn|deezer/i.test(u||'')?'d':'a';
 const drGet=(t,src)=>{const k=t.id+'|'+srcK(src);if(k in DR)return DR[k];if(typeof t.do=='string'&&t.do[0]==srcK(src)&&isFinite(+t.do.slice(1)))return +t.do.slice(1);return undefined};
 const dropAt=async(t,src)=>{const v=drGet(t,src);if(v!==undefined)return v;const r=await dprof(src);return r?drSet(t.id+'|'+srcK(src),r.o):0};
-const seekAt=(o,k)=>{const go=()=>{if(k!=tok||mode!='au')return;try{if(Math.abs(au.currentTime-o)>.4)au.currentTime=o}catch(e){}};if(au.readyState>=1)go();au.addEventListener('loadedmetadata',go,{once:true});au.addEventListener('canplay',go,{once:true})};
+const seekAt=(o,k)=>{const go=()=>{if(k!=tok||mode!='au')return;if(au.duration>1&&o>au.duration-8)return;try{if(Math.abs(au.currentTime-o)>.4)au.currentTime=o}catch(e){}};if(au.readyState>=1)go();au.addEventListener('loadedmetadata',go,{once:true});au.addEventListener('canplay',go,{once:true})};
 const prev30=async(t,k,why='')=>{try{yp?.destroy?.()}catch(e){}yp=null;mode='au';D.className=qu===sw&&$('#sw')?'cp':'';D.innerHTML=info(t,why||'Hörprobe wird gesucht',lk(url(t,'sp'),'Spotify')+lk(url(t,'yt'),'YouTube'))+'<progress max="30" value="0" aria-label="Fortschritt"></progress>';size();
  const x=await probe(t);if(k!=tok)return;
  if(!x&&s0(t)&&!why){start(qi,au.auto,1);return}
