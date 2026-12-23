@@ -58,8 +58,10 @@
  ],
  "dj": [
   "1605",
+  "33-degrees",
   "44-label-group",
   "a-state-of-trance",
+  "acid-reign",
   "actuation",
   "aeterna",
   "affairs",
@@ -67,6 +69,7 @@
   "anjunabeats",
   "anjunadeep",
   "arcane-music",
+  "argento",
   "arkade",
   "armada-music",
   "armind",
@@ -79,11 +82,13 @@
   "black-book-records",
   "black-hole-recordings",
   "black-lizard-records",
+  "black-reaper-records",
   "bonkers",
   "buce-records",
   "captive-soul",
   "catch-release",
   "cecille",
+  "club-level-records",
   "clubwrk",
   "cr2-records",
   "crosstown-rebels",
@@ -97,6 +102,7 @@
   "diynamic",
   "dream-until",
   "drumcode",
+  "dub-or-die",
   "eatbrain",
   "ed-banger-records",
   "elevator-prod",
@@ -129,7 +135,9 @@
   "kntxt",
   "ko-sign",
   "koltrax",
+  "lelantus-records",
   "liftoff-recordings",
+  "lip-service",
   "liquid-lab",
   "ltf-records",
   "madminds",
@@ -137,7 +145,9 @@
   "magik-muzik",
   "make-the-girls-dance-records",
   "maxximize",
+  "memory-palace",
   "metamorfosi",
+  "mirror-society",
   "moblack-records",
   "monday-morning-records",
   "monta",
@@ -155,6 +165,7 @@
   "owsla",
   "ozrecords",
   "pawz",
+  "pentaphonia",
   "phantasy-sound",
   "protocol-recordings",
   "pure-progressive",
@@ -165,6 +176,7 @@
   "realm-records",
   "regenerate-records",
   "revealed-recordings",
+  "revive-label",
   "rnm",
   "rose-avenue",
   "rslvd-recordings",
@@ -196,6 +208,7 @@
   "the-purge-universe",
   "this-never-happened",
   "toolroom",
+  "trace-amounts",
   "tribe-rec",
   "united-identities",
   "vandit-alternative",
@@ -205,12 +218,16 @@
   "welvrave",
   "wh0-plays",
   "when-stars-align",
+  "x-recordings",
   "yellow-productions",
   "yes-yes-yes"
  ],
  "who": {
   "1605": {
    "f": "UMEK"
+  },
+  "33-degrees": {
+   "f": "GoldFish"
   },
   "44-label-group": {
    "b": "Kobosil"
@@ -219,13 +236,15 @@
    "b": "Armin van Buuren",
    "o": "Armada Music"
   },
+  "acid-reign": {
+   "f": "Rebelion"
+  },
   "actuation": {
    "b": "Yves V",
    "u": 1
   },
   "aeterna": {
-   "b": "MEDUZA",
-   "u": 1
+   "b": "MEDUZA"
   },
   "affairs": {
    "f": "Vintage Culture"
@@ -243,6 +262,10 @@
   },
   "arcane-music": {
    "f": "Eli Brown"
+  },
+  "argento": {
+   "b": "Dan Stone",
+   "o": "Future Sound of Egypt"
   },
   "arkade": {
    "b": "Kaskade",
@@ -303,6 +326,9 @@
   "black-lizard-records": {
    "f": "Leandro Da Silva"
   },
+  "black-reaper-records": {
+   "f": "Deadly Guns"
+  },
   "bonkers": {
    "b": "Sharkey und Al Twisted"
   },
@@ -311,8 +337,7 @@
    "o": "Create Music Group"
   },
   "buce-records": {
-   "b": "Dimitri Vangelis & Wyman",
-   "u": 1
+   "b": "Dimitri Vangelis & Wyman"
   },
   "capitol-records": {
    "f": "Johnny Mercer und Buddy DeSylva",
@@ -330,6 +355,9 @@
   },
   "cecille": {
    "b": "Nick Curly und Marc Scholl"
+  },
+  "club-level-records": {
+   "f": "Austin Diduch, Markus Braun und HAWD HITTA"
   },
   "clubwrk": {
    "f": "Will Sparks",
@@ -389,6 +417,9 @@
   "drumcode": {
    "f": "Adam Beyer"
   },
+  "dub-or-die": {
+   "b": "Kyle Walker"
+  },
   "dwx-covers": {
    "o": "Dirty Workz",
    "u": 1
@@ -421,8 +452,7 @@
    "f": "Rebūke"
   },
   "etruria-beat": {
-   "b": "Luca Agnelli",
-   "u": 1
+   "f": "Luca Agnelli"
   },
   "experts-only": {
    "f": "John Summit"
@@ -457,11 +487,13 @@
    "f": "Aart van den Dool und Gino van Eijk"
   },
   "future-rave": {
-   "b": "David Guetta und MORTEN",
-   "u": 1
+   "b": "David Guetta und MORTEN"
   },
   "future-sound-of-egypt": {
    "f": "Aly & Fila"
+  },
+  "gameroom-records": {
+   "o": "Black Hole Recordings"
   },
   "glasgow-underground": {
    "b": "Kevin McKay"
@@ -483,6 +515,9 @@
   "hekate": {
    "b": "Sara Landry"
   },
+  "helix-records": {
+   "f": "Patrick Moxey"
+  },
   "hellbent-records": {
    "f": "Cloonee"
   },
@@ -491,6 +526,9 @@
   },
   "hidden-empire-records": {
    "b": "Hidden Empire"
+  },
+  "high-contrast-recordings": {
+   "o": "Be Yourself Music"
   },
   "high-vaultage": {
    "f": "Space Laces"
@@ -532,8 +570,18 @@
   "koltrax": {
    "b": "Kolter"
   },
+  "kontor-records": {
+   "f": "Jens Thele",
+   "o": "Edel"
+  },
+  "lelantus-records": {
+   "f": "Unseen., Sesli und Black Box"
+  },
   "liftoff-recordings": {
    "f": "Disco Fries"
+  },
+  "lip-service": {
+   "f": "SIDEPIECE"
   },
   "liquid-lab": {
    "b": "KREAM",
@@ -556,6 +604,9 @@
    "f": "Tiësto",
    "o": "Black Hole Recordings"
   },
+  "maison-arts": {
+   "f": "Simon Kessler, John Scholz und Tyler Goldberg"
+  },
   "make-the-girls-dance-records": {
    "f": "HUGEL"
   },
@@ -569,8 +620,15 @@
    "f": "Blasterjaxx",
    "o": "Spinnin' Records (Warner Music)"
   },
+  "memory-palace": {
+   "b": "Of The Trees"
+  },
   "metamorfosi": {
    "f": "Joseph Capriati"
+  },
+  "mirror-society": {
+   "b": "Phuture Noize",
+   "u": 1
   },
   "moblack-records": {
    "b": "MoBlack"
@@ -593,8 +651,7 @@
    "o": "Future House Music"
   },
   "neo-records": {
-   "b": "Mathame",
-   "u": 1
+   "b": "Mathame"
   },
   "neophyte": {
    "f": "Neophyte"
@@ -635,10 +692,13 @@
   },
   "ozrecords": {
    "b": "Ummet Ozcan",
-   "u": 1
+   "p": "Spinnin' Records"
   },
   "pawz": {
    "f": "PAWSA"
+  },
+  "pentaphonia": {
+   "b": "Gabry Ponte und Sisko Electrofanatik"
   },
   "phantasy-sound": {
    "f": "Erol Alkan"
@@ -661,8 +721,7 @@
    "p": "Black Hole Recordings"
   },
   "purified-records": {
-   "b": "Nora En Pure",
-   "u": 1
+   "f": "Nora En Pure"
   },
   "pvclb": {
    "o": "PIV Records"
@@ -701,12 +760,18 @@
   "revealed-recordings": {
    "f": "Hardwell"
   },
+  "revive-label": {
+   "f": "Restricted"
+  },
   "ridmic": {
    "o": "Liquicity"
   },
   "rnm": {
    "b": "Raz Nitzan",
    "u": 1
+  },
+  "room-two-recordings": {
+   "o": "Columbia (Sony Music)"
   },
   "rose-avenue": {
    "b": "RÜFÜS DU SOL"
@@ -724,20 +789,16 @@
    "b": "Pan-Pot"
   },
   "secondhand-happiness-inc": {
-   "b": "The Chainsmokers",
-   "u": 1
+   "f": "The Chainsmokers"
   },
   "seeking-blue": {
-   "b": "MrSuicideSheep",
-   "u": 1
+   "b": "MrSuicideSheep"
   },
   "senso-sounds": {
-   "b": "Oliver Huntemann",
-   "u": 1
+   "b": "Oliver Huntemann"
   },
   "seven-records": {
-   "b": "E-Force",
-   "u": 1
+   "f": "E-Force"
   },
   "short-circuit": {
    "b": "Jeff Sorkowitz"
@@ -786,8 +847,7 @@
    "f": "Martin Garrix"
   },
   "storylines": {
-   "b": "Mike Williams",
-   "u": 1
+   "b": "Mike Williams"
   },
   "sub-zero-project-music": {
    "b": "Sub Zero Project",
@@ -830,6 +890,9 @@
   "toolroom": {
    "f": "Mark Knight"
   },
+  "trace-amounts": {
+   "b": "Westend"
+  },
   "tribe-rec": {
    "f": "Funk Tribu"
   },
@@ -852,6 +915,9 @@
   },
   "vandit-records": {
    "f": "Paul van Dyk"
+  },
+  "vod": {
+   "o": "Keinemusik"
   },
   "wall-recordings": {
    "f": "Afrojack",
@@ -879,6 +945,9 @@
   "when-stars-align": {
    "f": "CAMELPHAT"
   },
+  "x-recordings": {
+   "f": "Adriatique"
+  },
   "yellow-productions": {
    "b": "Bob Sinclar"
   },
@@ -887,8 +956,7 @@
    "p": "Defected Records"
   },
   "zeitgeist": {
-   "o": "Universal Music",
-   "u": 1
+   "o": "Intercord Records (Universal Music)"
   }
  }
 }
