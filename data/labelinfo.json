@@ -50,10 +50,12 @@
   "rca-records-label",
   "reprise-records",
   "republic-records",
+  "room-two-recordings",
   "spinnin-records",
   "ultra-records",
   "universal-music-italia",
   "virgin-records",
+  "wall-recordings",
   "warner-records",
   "zeitgeist"
  ],
@@ -226,7 +228,6 @@
   "vandit-alternative",
   "vandit-records",
   "vol-gas-records",
-  "wall-recordings",
   "welcome-records",
   "welvrave",
   "wh0-plays",
@@ -403,7 +404,8 @@
    "o": "Interscope Records (Universal Music)"
   },
   "days-like-nights": {
-   "f": "Eelke Kleijn"
+   "f": "Eelke Kleijn",
+   "o": "Armada Music"
   },
   "deadbeats": {
    "f": "Zeds Dead"
@@ -582,7 +584,8 @@
    "f": "Jamie Jones und Lee Foss"
   },
   "hysteria-records": {
-   "b": "Bingo Players"
+   "b": "Bingo Players",
+   "o": "Spinnin' Records"
   },
   "i-love-beatz-records": {
    "f": "DJ Paul Elstak"
@@ -665,7 +668,7 @@
    "f": "Alex Golovanov"
   },
   "masters-of-hardcore": {
-   "o": "Masters of Hardcore"
+   "b": "der gleichnamigen Eventreihe"
   },
   "maxximize": {
    "f": "Blasterjaxx",
@@ -742,7 +745,7 @@
   },
   "ozrecords": {
    "b": "Ummet Ozcan",
-   "p": "Spinnin' Records"
+   "o": "Spinnin' Records"
   },
   "pawz": {
    "f": "PAWSA"
@@ -850,7 +853,8 @@
    "b": "Oliver Huntemann"
   },
   "seven-records": {
-   "f": "E-Force"
+   "f": "E-Force",
+   "o": "Scantraxx"
   },
   "short-circuit": {
    "b": "Jeff Sorkowitz"
@@ -986,7 +990,7 @@
   },
   "wall-recordings": {
    "f": "Afrojack",
-   "o": "Spinnin' Records (Warner Music)"
+   "o": "Universal Music"
   },
   "warner-records": {
    "o": "Warner Music"
@@ -1026,5 +1030,65 @@
   "zeitgeist": {
    "o": "Intercord Records (Universal Music)"
   }
- }
+ },
+ "up": {
+  "a-state-of-trance": "armada-music",
+  "anjunadeep": "anjunabeats",
+  "argento": "future-sound-of-egypt",
+  "armada-subjekt": "armada-music",
+  "armind": "armada-music",
+  "atlantic-records": "warner-music",
+  "atlantic-records-uk": "warner-music",
+  "b1-recordings": "sony-music",
+  "bounce": "dirty-workz",
+  "capitol-records": "universal-music",
+  "casablanca-records": "universal-music",
+  "columbia": "sony-music",
+  "counter-records": "ninja-tune",
+  "darkroom-records": "universal-music",
+  "days-like-nights": "armada-music",
+  "dharma-worldwide": "spinnin-records",
+  "disorder": "universal-music",
+  "dreamstate": "insomniac-records",
+  "dwx-covers": "dirty-workz",
+  "epic-amsterdam": "sony-music",
+  "factory-93-records": "insomniac-records",
+  "future-sequence": "planet-punk-music",
+  "gameroom-records": "black-hole-recordings",
+  "hard-recs": "insomniac-records",
+  "high-contrast-recordings": "be-yourself-music",
+  "hysteria-records": "spinnin-records",
+  "in-rotation-insomniac-records": "insomniac-records",
+  "in-trance-we-trust": "black-hole-recordings",
+  "island-records": "universal-music",
+  "lost-in-dreams-records": "insomniac-records",
+  "magik-muzik": "black-hole-recordings",
+  "maxximize": "spinnin-records",
+  "musical-freedom": "spinnin-records",
+  "myth-of-nyx": "future-house-music",
+  "ozrecords": "spinnin-records",
+  "positiva": "universal-music",
+  "rca-records-label": "sony-music",
+  "reprise-records": "warner-music",
+  "republic-records": "universal-music",
+  "room-two-recordings": "sony-music",
+  "scantraxx-special": "scantraxx",
+  "seven-records": "scantraxx",
+  "spinnin-records": "warner-music",
+  "ultra-records": "sony-music",
+  "universal-music-italia": "universal-music",
+  "vandit-alternative": "vandit-records",
+  "wall-recordings": "universal-music",
+  "warner-records": "warner-music",
+  "you-love-dance": "planet-punk-music",
+  "zeitgeist": "universal-music"
+ },
+ "dach": {
+  "universal-music": "Universal Music",
+  "sony-music": "Sony Music",
+  "warner-music": "Warner Music"
+ },
+ "eigen": [
+  "spinnin-records"
+ ]
 }
