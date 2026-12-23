@@ -41,7 +41,9 @@
     ],
     "am": "1790537459",
     "ai": 1790537478,
-    "do": "d14"
+    "do": "d14",
+    "l": "SIZE Records",
+    "e": 2
    },
    {
     "a": [
@@ -84,7 +86,9 @@
     "cv": "https://cdn-images.dzcdn.net/images/cover/141cd4352070fe6a38de970019487ee2/600x600-000000-80-0-0.jpg",
     "am": "1337373633",
     "ai": 1337373636,
-    "do": "d7.3"
+    "do": "d7.3",
+    "l": "Spinnin' Records",
+    "e": 6
    },
    {
     "a": [
@@ -126,7 +130,8 @@
     "tc": -4,
     "cv": "https://cdn-images.dzcdn.net/images/cover/b1da2dd795492946f90722f6fa871adb/600x600-000000-80-0-0.jpg",
     "yt": "S69w0zMW-A0",
-    "do": "a6"
+    "do": "a6",
+    "e": 5
    },
    {
     "a": [
@@ -171,7 +176,8 @@
     "cv": "https://cdn-images.dzcdn.net/images/cover/16ef717ac4ace268f7bb6d346ad671df/600x600-000000-80-0-0.jpg",
     "am": "715468664",
     "ai": 715468781,
-    "do": "d0"
+    "do": "d0",
+    "e": 6
    },
    {
     "a": [
@@ -215,7 +221,9 @@
     "yt": "9Ywx-rrtCog",
     "am": "6798741948",
     "ai": 6798741949,
-    "do": "a6.5"
+    "do": "a6.5",
+    "l": "Virgin Records",
+    "e": 5
    }
   ],
   "2026-W50": [
@@ -309,7 +317,8 @@
     "yt": "bRzkNRbqyuk",
     "am": "1681050789",
     "ai": 1681050792,
-    "do": "a0"
+    "do": "a0",
+    "l": "Revealed Recordings"
    },
    {
     "a": [
@@ -353,7 +362,8 @@
     "tc": -5,
     "am": "888117840",
     "ai": 888117849,
-    "do": "a6.5"
+    "do": "a6.5",
+    "l": "Musical Freedom"
    },
    {
     "a": [
@@ -399,7 +409,8 @@
     "tc": -5,
     "am": "1336550422",
     "ai": 1336550428,
-    "do": "d14.8"
+    "do": "d14.8",
+    "l": "Spinnin' Records"
    },
    {
     "a": [
