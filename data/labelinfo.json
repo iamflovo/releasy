@@ -31,7 +31,8 @@
   "rockstar-games",
   "create-music-group",
   "tunecore",
-  "distrokid"
+  "distrokid",
+  "co-brand"
  ],
  "major": [
   "atlantic-records",
@@ -92,6 +93,7 @@
   "clubwrk",
   "cr2-records",
   "crosstown-rebels",
+  "crucast",
   "cyclops-recordings",
   "days-like-nights",
   "deadbeats",
@@ -100,12 +102,15 @@
   "dim-mak-records",
   "dirty-workz",
   "diynamic",
+  "dogghauz-records",
   "dream-until",
   "drumcode",
   "dub-or-die",
+  "earths-only-paradise",
   "eatbrain",
   "ed-banger-records",
   "elevator-prod",
+  "end-of-line-recordings",
   "era",
   "etruria-beat",
   "experts-only",
@@ -118,6 +123,8 @@
   "frenchcore-worldwide",
   "future-rave",
   "future-sound-of-egypt",
+  "fxck",
+  "ghost-town",
   "glasgow-underground",
   "griz-llc",
   "hardway-music",
@@ -130,8 +137,10 @@
   "hilomatik",
   "hot-creations",
   "hysteria-records",
+  "i-love-beatz-records",
   "in-trance-we-trust",
   "kalut-music",
+  "kashatskikh",
   "kntxt",
   "ko-sign",
   "koltrax",
@@ -180,6 +189,7 @@
   "rnm",
   "rose-avenue",
   "rslvd-recordings",
+  "sanguina-digital",
   "scantraxx",
   "second-state-audio",
   "secondhand-happiness-inc",
@@ -208,11 +218,14 @@
   "the-purge-universe",
   "this-never-happened",
   "toolroom",
+  "tormento-recordings",
   "trace-amounts",
   "tribe-rec",
+  "unit-13-industries",
   "united-identities",
   "vandit-alternative",
   "vandit-records",
+  "vol-gas-records",
   "wall-recordings",
   "welcome-records",
   "welvrave",
@@ -252,6 +265,9 @@
   "alefune": {
    "b": "Alesso",
    "u": 1
+  },
+  "all-night-long": {
+   "f": "Believe und Kidding Aside"
   },
   "anjunabeats": {
    "f": "Above & Beyond"
@@ -295,8 +311,7 @@
    "b": "T78"
   },
   "b1-recordings": {
-   "o": "Sony Music",
-   "u": 1
+   "o": "Sony Music"
   },
   "baddest-behaviour-records": {
    "f": "Mau P"
@@ -331,6 +346,9 @@
   },
   "bonkers": {
    "b": "Sharkey und Al Twisted"
+  },
+  "bounce": {
+   "o": "Dirty Workz"
   },
   "broke": {
    "f": "Andre Benz und Brandon De Oliveira",
@@ -375,6 +393,9 @@
   "crosstown-rebels": {
    "f": "Damian Lazarus"
   },
+  "crucast": {
+   "f": "Lazcru"
+  },
   "cyclops-recordings": {
    "f": "Subtronics"
   },
@@ -407,6 +428,9 @@
   "diynamic": {
    "f": "Solomun"
   },
+  "dogghauz-records": {
+   "f": "Cesar Nardini und Partnern"
+  },
   "dream-until": {
    "b": "Jasper Tygner",
    "u": 1
@@ -421,7 +445,10 @@
    "b": "Kyle Walker"
   },
   "dwx-covers": {
-   "o": "Dirty Workz",
+   "o": "Dirty Workz"
+  },
+  "earths-only-paradise": {
+   "b": "Barry Can't Swim",
    "u": 1
   },
   "eatbrain": {
@@ -441,6 +468,9 @@
   },
   "encore-recordings": {
    "f": "Joie Manda"
+  },
+  "end-of-line-recordings": {
+   "f": "Warface"
   },
   "enormous-tunes": {
    "b": "Christian Hirt"
@@ -467,6 +497,9 @@
   "factory-93-records": {
    "o": "Insomniac"
   },
+  "faouzia-music": {
+   "b": "Faouzia"
+  },
   "filth-on-acid": {
    "f": "Reinier Zonneveld"
   },
@@ -489,11 +522,20 @@
   "future-rave": {
    "b": "David Guetta und MORTEN"
   },
+  "future-sequence": {
+   "o": "Planet Punk Music"
+  },
   "future-sound-of-egypt": {
    "f": "Aly & Fila"
   },
+  "fxck": {
+   "b": "Holy Priest"
+  },
   "gameroom-records": {
    "o": "Black Hole Recordings"
+  },
+  "ghost-town": {
+   "f": "Caspa"
   },
   "glasgow-underground": {
    "b": "Kevin McKay"
@@ -542,6 +584,9 @@
   "hysteria-records": {
    "b": "Bingo Players"
   },
+  "i-love-beatz-records": {
+   "f": "DJ Paul Elstak"
+  },
   "in-rotation-insomniac-records": {
    "o": "Insomniac"
   },
@@ -556,9 +601,15 @@
    "f": "Chris Blackwell, Graeme Goodall und Leslie Kong",
    "o": "Universal Music"
   },
+  "juicy-fresh-music": {
+   "o": "Tough Stuff! Music"
+  },
   "kalut-music": {
    "b": "Vessbroz",
    "u": 1
+  },
+  "kashatskikh": {
+   "b": "Ki.Mi."
   },
   "kntxt": {
    "f": "Charlotte de Witte"
@@ -627,8 +678,7 @@
    "f": "Joseph Capriati"
   },
   "mirror-society": {
-   "b": "Phuture Noize",
-   "u": 1
+   "f": "Phuture Noize"
   },
   "moblack-records": {
    "b": "MoBlack"
@@ -767,8 +817,7 @@
    "o": "Liquicity"
   },
   "rnm": {
-   "b": "Raz Nitzan",
-   "u": 1
+   "b": "Raz Nitzan"
   },
   "room-two-recordings": {
    "o": "Columbia (Sony Music)"
@@ -778,6 +827,9 @@
   },
   "rslvd-recordings": {
    "f": "Unresolved"
+  },
+  "sanguina-digital": {
+   "b": "Michel Degen"
   },
   "scantraxx": {
    "f": "The Prophet"
@@ -866,6 +918,9 @@
   "sweat-it-out": {
    "f": "Ajax"
   },
+  "tc-records": {
+   "o": "Theracords"
+  },
   "techno-germany-records": {
    "o": "Techno Germany"
   },
@@ -890,6 +945,9 @@
   "toolroom": {
    "f": "Mark Knight"
   },
+  "tormento-recordings": {
+   "f": "Andy The Core und The Sickest Squad"
+  },
   "trace-amounts": {
    "b": "Westend"
   },
@@ -901,6 +959,9 @@
   },
   "ultra-records": {
    "o": "Sony Music"
+  },
+  "unit-13-industries": {
+   "f": "Kruelty"
   },
   "united-identities": {
    "b": "CARISTA",
@@ -918,6 +979,10 @@
   },
   "vod": {
    "o": "Keinemusik"
+  },
+  "vol-gas-records": {
+   "b": "Major Conspiracy",
+   "u": 1
   },
   "wall-recordings": {
    "f": "Afrojack",
@@ -954,6 +1019,9 @@
   "yes-yes-yes": {
    "b": "LP Giobbi",
    "p": "Defected Records"
+  },
+  "you-love-dance": {
+   "o": "Planet Punk Music"
   },
   "zeitgeist": {
    "o": "Intercord Records (Universal Music)"
