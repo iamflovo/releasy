@@ -40,6 +40,7 @@
   "capitol-records",
   "casablanca-records",
   "columbia",
+  "darkroom-records",
   "disorder",
   "epic-amsterdam",
   "interscope-records",
@@ -55,117 +56,839 @@
   "warner-records",
   "zeitgeist"
  ],
- "by": {
-  "drumcode": "Adam Beyer",
-  "kntxt": "Charlotte de Witte",
-  "stmpd-rcrds": "Martin Garrix",
-  "musical-freedom": "Tiësto",
-  "protocol-recordings": "Nicky Romero",
-  "revealed-recordings": "Hardwell",
-  "smash-the-house": "Dimitri Vegas & Like Mike",
-  "hexagon": "Don Diablo",
-  "wall-recordings": "Afrojack",
-  "maxximize": "Blasterjaxx",
-  "filth-on-acid": "Reinier Zonneveld",
-  "diynamic": "Solomun",
-  "siona-records": "Miss Monique",
-  "siamese": "Adriatique",
-  "dim-mak-records": "Steve Aoki",
-  "size-records": "Steve Angello",
-  "armind": "Armin van Buuren",
-  "armada-music": "Armin van Buuren",
-  "a-state-of-trance": "Armin van Buuren",
-  "anjunabeats": "Above & Beyond",
-  "anjunadeep": "Above & Beyond",
-  "black-hole-recordings": "Tiësto",
-  "magik-muzik": "Tiësto",
-  "in-trance-we-trust": "Menno de Jong",
-  "future-sound-of-egypt": "Aly & Fila",
-  "vandit-records": "Paul van Dyk",
-  "vandit-alternative": "Paul van Dyk",
-  "subculture": "John O'Callaghan",
-  "pure-trance": "Solarstone",
-  "pure-progressive": "Solarstone",
-  "magic-island-records": "Roger Shah",
-  "that-s-trance": "Talla 2XLC",
-  "arkade": "Kaskade",
-  "ophelia": "Seven Lions",
-  "night-bass": "AC Slater",
-  "deadbeats": "Zeds Dead",
-  "cyclops-recordings": "Subtronics",
-  "bitbird": "San Holo",
-  "eatbrain": "Jade",
-  "hot-creations": "Jamie Jones",
-  "crosstown-rebels": "Damian Lazarus",
-  "experts-only": "John Summit",
-  "black-book-records": "Chris Lake",
-  "catch-release": "FISHER",
-  "rose-avenue": "RÜFÜS DU SOL",
-  "this-never-happened": "Lane 8",
-  "days-like-nights": "Eelke Kleijn",
-  "spectrum": "Joris Voorn",
-  "senso-sounds": "Oliver Huntemann",
-  "second-state-audio": "Pan-Pot",
-  "etruria-beat": "Luca Agnelli",
-  "autektone-records": "T78",
-  "octopus-recordings": "Sian",
-  "purified-records": "Nora En Pure",
-  "captive-soul": "Korolova",
-  "artcore": "Indira Paganotto",
-  "hilomatik": "HI-LO",
-  "metamorfosi": "Joseph Capriati",
-  "space-motion-records": "Space Motion",
-  "yellow-productions": "Bob Sinclar",
-  "sola": "Solardo",
-  "pawz": "PAWSA",
-  "toolroom": "Mark Knight",
-  "glasgow-underground": "Kevin McKay",
-  "moblack-records": "MoBlack",
-  "soley": "Francis Mercier",
-  "neo-records": "Mathame",
-  "neworld": "Argy",
-  "koltrax": "Kolter",
-  "future-rave": "David Guetta & MORTEN",
-  "ozrecords": "Ummet Ozcan",
-  "dharma-worldwide": "KSHMR",
-  "actuation": "Yves V",
-  "dirty-workz": "Coone",
-  "scantraxx": "The Prophet",
-  "neophyte": "Neophyte",
-  "frenchcore-worldwide": "Dr. Peacock",
-  "hardway-music": "Jay Hardway",
-  "seven-records": "E-Force",
-  "offgrid": "MAD DOG",
-  "sub-zero-project-music": "Sub Zero Project",
-  "the-purge-universe": "The Purge",
-  "rslvd-recordings": "Unresolved",
-  "steel-city-dance-discs": "Mall Grab",
-  "slash-label": "KI/KI",
-  "phantasy-sound": "Erol Alkan",
-  "owsla": "Skrillex",
-  "griz-llc": "GRiZ",
-  "onhell": "ONHELL",
-  "ltf-records": "Franky Rizardo",
-  "welcome-records": "Kayzo",
-  "summoning-circle": "LEVEL UP",
-  "realm-records": "Gorgon City",
-  "alefune": "Alesso",
-  "buce-records": "Dimitri Vangelis & Wyman",
-  "era": "Rebūke",
-  "monta": "Boombox Cartel",
-  "ninja-tune": "Coldcut",
-  "ed-banger-records": "Busy P",
-  "storylines": "Mike Williams",
-  "aeterna": "MEDUZA",
-  "hidden-empire-records": "Hidden Empire",
-  "secondhand-happiness-inc": "The Chainsmokers",
-  "beltools-records": "Beltran",
-  "kalut-music": "Vessbroz",
-  "dialogxe": "J. Worra",
-  "dream-until": "Jasper Tygner",
-  "for-your-entertainment": "VTSS",
-  "high-vaultage": "Space Laces",
-  "elevator-prod": "Creeds",
-  "wh0-plays": "Wh0"
+ "dj": [
+  "1605",
+  "44-label-group",
+  "a-state-of-trance",
+  "actuation",
+  "aeterna",
+  "affairs",
+  "alefune",
+  "anjunabeats",
+  "anjunadeep",
+  "arcane-music",
+  "arkade",
+  "armada-music",
+  "armind",
+  "artcore",
+  "autektone-records",
+  "baddest-behaviour-records",
+  "beltools-records",
+  "bichota-records",
+  "bitbird",
+  "black-book-records",
+  "black-hole-recordings",
+  "black-lizard-records",
+  "bonkers",
+  "buce-records",
+  "captive-soul",
+  "catch-release",
+  "cecille",
+  "clubwrk",
+  "cr2-records",
+  "crosstown-rebels",
+  "cyclops-recordings",
+  "days-like-nights",
+  "deadbeats",
+  "dharma-worldwide",
+  "dialogxe",
+  "dim-mak-records",
+  "dirty-workz",
+  "diynamic",
+  "dream-until",
+  "drumcode",
+  "eatbrain",
+  "ed-banger-records",
+  "elevator-prod",
+  "era",
+  "etruria-beat",
+  "experts-only",
+  "extatic-records",
+  "f-ck-the-system",
+  "filth-on-acid",
+  "flyance-records",
+  "for-your-entertainment",
+  "fourmation-records",
+  "frenchcore-worldwide",
+  "future-rave",
+  "future-sound-of-egypt",
+  "glasgow-underground",
+  "griz-llc",
+  "hardway-music",
+  "heavy-house-society",
+  "hekate",
+  "hellbent-records",
+  "hexagon",
+  "hidden-empire-records",
+  "high-vaultage",
+  "hilomatik",
+  "hot-creations",
+  "hysteria-records",
+  "in-trance-we-trust",
+  "kalut-music",
+  "kntxt",
+  "ko-sign",
+  "koltrax",
+  "liftoff-recordings",
+  "liquid-lab",
+  "ltf-records",
+  "madminds",
+  "magic-island-records",
+  "magik-muzik",
+  "make-the-girls-dance-records",
+  "maxximize",
+  "metamorfosi",
+  "moblack-records",
+  "monday-morning-records",
+  "monta",
+  "musical-freedom",
+  "neo-records",
+  "neophyte",
+  "neworld",
+  "night-bass",
+  "ninja-tune",
+  "nu-moda",
+  "octopus-recordings",
+  "offgrid",
+  "onhell",
+  "ophelia",
+  "owsla",
+  "ozrecords",
+  "pawz",
+  "phantasy-sound",
+  "protocol-recordings",
+  "pure-progressive",
+  "pure-trance",
+  "purified-records",
+  "range",
+  "rave-the-world",
+  "realm-records",
+  "regenerate-records",
+  "revealed-recordings",
+  "rnm",
+  "rose-avenue",
+  "rslvd-recordings",
+  "scantraxx",
+  "second-state-audio",
+  "secondhand-happiness-inc",
+  "senso-sounds",
+  "seven-records",
+  "short-circuit",
+  "siamese",
+  "siona-records",
+  "size-records",
+  "slash-label",
+  "smash-the-house",
+  "sola",
+  "soley",
+  "space-motion-records",
+  "spectrum",
+  "statement",
+  "steel-city-dance-discs",
+  "stmpd-rcrds",
+  "storylines",
+  "sub-zero-project-music",
+  "subculture",
+  "summoning-circle",
+  "superclose-music",
+  "sweat-it-out",
+  "that-s-trance",
+  "the-purge-universe",
+  "this-never-happened",
+  "toolroom",
+  "tribe-rec",
+  "united-identities",
+  "vandit-alternative",
+  "vandit-records",
+  "wall-recordings",
+  "welcome-records",
+  "welvrave",
+  "wh0-plays",
+  "when-stars-align",
+  "yellow-productions",
+  "yes-yes-yes"
+ ],
+ "who": {
+  "1605": {
+   "f": "UMEK"
+  },
+  "44-label-group": {
+   "b": "Kobosil"
+  },
+  "a-state-of-trance": {
+   "b": "Armin van Buuren",
+   "o": "Armada Music"
+  },
+  "actuation": {
+   "b": "Yves V",
+   "u": 1
+  },
+  "aeterna": {
+   "b": "MEDUZA",
+   "u": 1
+  },
+  "affairs": {
+   "f": "Vintage Culture"
+  },
+  "alefune": {
+   "b": "Alesso",
+   "u": 1
+  },
+  "anjunabeats": {
+   "f": "Above & Beyond"
+  },
+  "anjunadeep": {
+   "f": "Above & Beyond",
+   "o": "Anjunabeats"
+  },
+  "arcane-music": {
+   "f": "Eli Brown"
+  },
+  "arkade": {
+   "b": "Kaskade",
+   "u": 1
+  },
+  "armada-music": {
+   "f": "Armin van Buuren, Maykel Piron und David Lewis"
+  },
+  "armada-subjekt": {
+   "o": "Armada Music"
+  },
+  "armind": {
+   "b": "Armin van Buuren",
+   "o": "Armada Music"
+  },
+  "artcore": {
+   "f": "Indira Paganotto"
+  },
+  "atlantic-records": {
+   "f": "Ahmet Ertegün und Herb Abramson",
+   "o": "Warner Music"
+  },
+  "atlantic-records-uk": {
+   "o": "Warner Music"
+  },
+  "autektone-records": {
+   "b": "T78"
+  },
+  "b1-recordings": {
+   "o": "Sony Music",
+   "u": 1
+  },
+  "baddest-behaviour-records": {
+   "f": "Mau P"
+  },
+  "be-yourself-music": {
+   "f": "Dick de Groot"
+  },
+  "because-music": {
+   "f": "Emmanuel de Buretel"
+  },
+  "beltools-records": {
+   "f": "Beltran"
+  },
+  "bichota-records": {
+   "b": "KAROL G",
+   "u": 1
+  },
+  "bitbird": {
+   "f": "San Holo"
+  },
+  "black-book-records": {
+   "f": "Chris Lake"
+  },
+  "black-hole-recordings": {
+   "f": "Tiësto und Arny Bink"
+  },
+  "black-lizard-records": {
+   "f": "Leandro Da Silva"
+  },
+  "bonkers": {
+   "b": "Sharkey und Al Twisted"
+  },
+  "broke": {
+   "f": "Andre Benz und Brandon De Oliveira",
+   "o": "Create Music Group"
+  },
+  "buce-records": {
+   "b": "Dimitri Vangelis & Wyman",
+   "u": 1
+  },
+  "capitol-records": {
+   "f": "Johnny Mercer und Buddy DeSylva",
+   "o": "Universal Music"
+  },
+  "captive-soul": {
+   "b": "Korolova"
+  },
+  "casablanca-records": {
+   "f": "Neil Bogart",
+   "o": "Universal Music"
+  },
+  "catch-release": {
+   "f": "FISHER"
+  },
+  "cecille": {
+   "b": "Nick Curly und Marc Scholl"
+  },
+  "clubwrk": {
+   "f": "Will Sparks",
+   "p": "Teamwrk Records"
+  },
+  "columbia": {
+   "o": "Sony Music"
+  },
+  "counter-records": {
+   "o": "Ninja Tune"
+  },
+  "cr2-records": {
+   "b": "Mark Brown"
+  },
+  "crosstown-rebels": {
+   "f": "Damian Lazarus"
+  },
+  "cyclops-recordings": {
+   "f": "Subtronics"
+  },
+  "darkroom-records": {
+   "o": "Interscope Records (Universal Music)"
+  },
+  "days-like-nights": {
+   "f": "Eelke Kleijn"
+  },
+  "deadbeats": {
+   "f": "Zeds Dead"
+  },
+  "dharma-worldwide": {
+   "f": "KSHMR",
+   "o": "Spinnin' Records (Warner Music)"
+  },
+  "dialogxe": {
+   "b": "J. Worra",
+   "u": 1
+  },
+  "dim-mak-records": {
+   "f": "Steve Aoki"
+  },
+  "dirty-workz": {
+   "f": "Coone"
+  },
+  "disorder": {
+   "p": "Capitol Records"
+  },
+  "diynamic": {
+   "f": "Solomun"
+  },
+  "dream-until": {
+   "b": "Jasper Tygner",
+   "u": 1
+  },
+  "dreamstate": {
+   "o": "Insomniac"
+  },
+  "drumcode": {
+   "f": "Adam Beyer"
+  },
+  "dwx-covers": {
+   "o": "Dirty Workz",
+   "u": 1
+  },
+  "eatbrain": {
+   "b": "Jade",
+   "u": 1
+  },
+  "ed-banger-records": {
+   "f": "Busy P (Pedro Winter)"
+  },
+  "elevator-prod": {
+   "b": "Creeds",
+   "u": 1
+  },
+  "empire": {
+   "b": "Ghazi Shami",
+   "u": 1
+  },
+  "encore-recordings": {
+   "f": "Joie Manda"
+  },
+  "enormous-tunes": {
+   "b": "Christian Hirt"
+  },
+  "epic-amsterdam": {
+   "o": "Sony Music"
+  },
+  "era": {
+   "f": "Rebūke"
+  },
+  "etruria-beat": {
+   "b": "Luca Agnelli",
+   "u": 1
+  },
+  "experts-only": {
+   "f": "John Summit"
+  },
+  "extatic-records": {
+   "b": "Maddix"
+  },
+  "f-ck-the-system": {
+   "f": "Showtek",
+   "p": "Be Yourself Music"
+  },
+  "factory-93-records": {
+   "o": "Insomniac"
+  },
+  "filth-on-acid": {
+   "f": "Reinier Zonneveld"
+  },
+  "flyance-records": {
+   "b": "KAS:ST"
+  },
+  "for-your-entertainment": {
+   "b": "VTSS",
+   "u": 1
+  },
+  "fourmation-records": {
+   "b": "Girls Don't Sync"
+  },
+  "frenchcore-worldwide": {
+   "f": "Dr. Peacock"
+  },
+  "future-house-music": {
+   "f": "Aart van den Dool und Gino van Eijk"
+  },
+  "future-rave": {
+   "b": "David Guetta und MORTEN",
+   "u": 1
+  },
+  "future-sound-of-egypt": {
+   "f": "Aly & Fila"
+  },
+  "glasgow-underground": {
+   "b": "Kevin McKay"
+  },
+  "griz-llc": {
+   "b": "GRiZ",
+   "u": 1
+  },
+  "hard-recs": {
+   "o": "Insomniac"
+  },
+  "hardway-music": {
+   "b": "Jay Hardway",
+   "u": 1
+  },
+  "heavy-house-society": {
+   "f": "Sidney Charles"
+  },
+  "hekate": {
+   "b": "Sara Landry"
+  },
+  "hellbent-records": {
+   "f": "Cloonee"
+  },
+  "hexagon": {
+   "f": "Don Diablo"
+  },
+  "hidden-empire-records": {
+   "b": "Hidden Empire"
+  },
+  "high-vaultage": {
+   "f": "Space Laces"
+  },
+  "hilomatik": {
+   "f": "Oliver Heldens (HI-LO)"
+  },
+  "hot-creations": {
+   "f": "Jamie Jones und Lee Foss"
+  },
+  "hysteria-records": {
+   "b": "Bingo Players"
+  },
+  "in-rotation-insomniac-records": {
+   "o": "Insomniac"
+  },
+  "in-trance-we-trust": {
+   "f": "Tiësto und Arny Bink",
+   "o": "Black Hole Recordings"
+  },
+  "insomniac-records": {
+   "o": "Insomniac"
+  },
+  "island-records": {
+   "f": "Chris Blackwell, Graeme Goodall und Leslie Kong",
+   "o": "Universal Music"
+  },
+  "kalut-music": {
+   "b": "Vessbroz",
+   "u": 1
+  },
+  "kntxt": {
+   "f": "Charlotte de Witte"
+  },
+  "ko-sign": {
+   "b": "Uncle Waffles",
+   "u": 1
+  },
+  "koltrax": {
+   "b": "Kolter"
+  },
+  "liftoff-recordings": {
+   "f": "Disco Fries"
+  },
+  "liquid-lab": {
+   "b": "KREAM",
+   "u": 1
+  },
+  "lost-in-dreams-records": {
+   "o": "Insomniac"
+  },
+  "ltf-records": {
+   "b": "Franky Rizardo"
+  },
+  "madminds": {
+   "f": "Layton Giordani",
+   "p": "Armada Music"
+  },
+  "magic-island-records": {
+   "b": "Roger Shah"
+  },
+  "magik-muzik": {
+   "f": "Tiësto",
+   "o": "Black Hole Recordings"
+  },
+  "make-the-girls-dance-records": {
+   "f": "HUGEL"
+  },
+  "mango-alley": {
+   "f": "Alex Golovanov"
+  },
+  "masters-of-hardcore": {
+   "o": "Masters of Hardcore"
+  },
+  "maxximize": {
+   "f": "Blasterjaxx",
+   "o": "Spinnin' Records (Warner Music)"
+  },
+  "metamorfosi": {
+   "f": "Joseph Capriati"
+  },
+  "moblack-records": {
+   "b": "MoBlack"
+  },
+  "monday-morning-records": {
+   "f": "Manuel De Lorenzi, Paul DC und Samuele Pirani"
+  },
+  "monstercat": {
+   "f": "Mike Darlington und Ari Paunonen",
+   "o": "Create Music Group"
+  },
+  "monta": {
+   "b": "Boombox Cartel"
+  },
+  "musical-freedom": {
+   "f": "Tiësto",
+   "o": "Spinnin' Records (Warner Music)"
+  },
+  "myth-of-nyx": {
+   "o": "Future House Music"
+  },
+  "neo-records": {
+   "b": "Mathame",
+   "u": 1
+  },
+  "neophyte": {
+   "f": "Neophyte"
+  },
+  "nervous-records": {
+   "f": "Mike Weiss und seinem Vater"
+  },
+  "neworld": {
+   "b": "Argy",
+   "u": 1
+  },
+  "night-bass": {
+   "f": "AC Slater"
+  },
+  "ninja-tune": {
+   "f": "Coldcut",
+   "o": "Concord"
+  },
+  "nu-moda": {
+   "f": "Max Styler"
+  },
+  "octopus-recordings": {
+   "f": "Sian"
+  },
+  "offgrid": {
+   "b": "MAD DOG",
+   "u": 1
+  },
+  "onhell": {
+   "b": "ONHELL",
+   "u": 1
+  },
+  "ophelia": {
+   "f": "Seven Lions"
+  },
+  "owsla": {
+   "f": "Skrillex, Tim Smith und Kathryn Frazier"
+  },
+  "ozrecords": {
+   "b": "Ummet Ozcan",
+   "u": 1
+  },
+  "pawz": {
+   "f": "PAWSA"
+  },
+  "phantasy-sound": {
+   "f": "Erol Alkan"
+  },
+  "physical-presents": {
+   "o": "MapleCore"
+  },
+  "positiva": {
+   "f": "Nick Halkes",
+   "o": "Universal Music"
+  },
+  "protocol-recordings": {
+   "f": "Nicky Romero"
+  },
+  "pure-progressive": {
+   "b": "Solarstone"
+  },
+  "pure-trance": {
+   "f": "Solarstone",
+   "p": "Black Hole Recordings"
+  },
+  "purified-records": {
+   "b": "Nora En Pure",
+   "u": 1
+  },
+  "pvclb": {
+   "o": "PIV Records"
+  },
+  "q-dance-records": {
+   "o": "Q-dance"
+  },
+  "range": {
+   "b": "Ranger Trucco",
+   "u": 1
+  },
+  "rave-the-world": {
+   "f": "Alok"
+  },
+  "rca-records-label": {
+   "o": "Sony Music"
+  },
+  "realm-records": {
+   "f": "Gorgon City"
+  },
+  "regenerate-records": {
+   "f": "Sean Tyas und Activa"
+  },
+  "rendezvous-sound": {
+   "f": "Alexander Bonavia",
+   "p": "Broke Records"
+  },
+  "reprise-records": {
+   "f": "Frank Sinatra",
+   "o": "Warner Music"
+  },
+  "republic-records": {
+   "f": "Monte und Avery Lipman",
+   "o": "Universal Music"
+  },
+  "revealed-recordings": {
+   "f": "Hardwell"
+  },
+  "ridmic": {
+   "o": "Liquicity"
+  },
+  "rnm": {
+   "b": "Raz Nitzan",
+   "u": 1
+  },
+  "rose-avenue": {
+   "b": "RÜFÜS DU SOL"
+  },
+  "rslvd-recordings": {
+   "f": "Unresolved"
+  },
+  "scantraxx": {
+   "f": "The Prophet"
+  },
+  "scantraxx-special": {
+   "o": "Scantraxx"
+  },
+  "second-state-audio": {
+   "b": "Pan-Pot"
+  },
+  "secondhand-happiness-inc": {
+   "b": "The Chainsmokers",
+   "u": 1
+  },
+  "seeking-blue": {
+   "b": "MrSuicideSheep",
+   "u": 1
+  },
+  "senso-sounds": {
+   "b": "Oliver Huntemann",
+   "u": 1
+  },
+  "seven-records": {
+   "b": "E-Force",
+   "u": 1
+  },
+  "short-circuit": {
+   "b": "Jeff Sorkowitz"
+  },
+  "siamese": {
+   "f": "Adriatique"
+  },
+  "siona-records": {
+   "f": "Miss Monique"
+  },
+  "size-records": {
+   "f": "Steve Angello"
+  },
+  "slash-label": {
+   "f": "KI/KI"
+  },
+  "smash-the-house": {
+   "f": "Dimitri Vegas & Like Mike"
+  },
+  "soave-dusk": {
+   "o": "Soave Records"
+  },
+  "sola": {
+   "f": "Solardo"
+  },
+  "soley": {
+   "f": "Francis Mercier"
+  },
+  "space-motion-records": {
+   "b": "Space Motion"
+  },
+  "spectrum": {
+   "b": "Joris Voorn",
+   "u": 1
+  },
+  "spinnin-records": {
+   "o": "Warner Music"
+  },
+  "statement": {
+   "f": "Ruben de Ronde"
+  },
+  "steel-city-dance-discs": {
+   "f": "Mall Grab und Freunden"
+  },
+  "stmpd-rcrds": {
+   "f": "Martin Garrix"
+  },
+  "storylines": {
+   "b": "Mike Williams",
+   "u": 1
+  },
+  "sub-zero-project-music": {
+   "b": "Sub Zero Project",
+   "u": 1
+  },
+  "subculture": {
+   "f": "John O'Callaghan"
+  },
+  "summoning-circle": {
+   "b": "LEVEL UP"
+  },
+  "superclose-music": {
+   "b": "Tegan and Sara",
+   "u": 1
+  },
+  "sweat-it-out": {
+   "f": "Ajax"
+  },
+  "techno-germany-records": {
+   "o": "Techno Germany"
+  },
+  "that-s-trance": {
+   "b": "Talla 2XLC"
+  },
+  "the-purge-universe": {
+   "b": "The Purge",
+   "u": 1
+  },
+  "this-never-happened": {
+   "f": "Lane 8"
+  },
+  "three-six-zero-recordings": {
+   "f": "Mark Gillespie",
+   "o": "Three Six Zero"
+  },
+  "tomorrowland-music": {
+   "o": "Tomorrowland",
+   "p": "Universal Music"
+  },
+  "toolroom": {
+   "f": "Mark Knight"
+  },
+  "tribe-rec": {
+   "f": "Funk Tribu"
+  },
+  "ukf": {
+   "o": "AEI Media"
+  },
+  "ultra-records": {
+   "o": "Sony Music"
+  },
+  "united-identities": {
+   "b": "CARISTA",
+   "u": 1
+  },
+  "universal-music-italia": {
+   "o": "Universal Music"
+  },
+  "vandit-alternative": {
+   "f": "Paul van Dyk",
+   "o": "VANDIT Records"
+  },
+  "vandit-records": {
+   "f": "Paul van Dyk"
+  },
+  "wall-recordings": {
+   "f": "Afrojack",
+   "o": "Spinnin' Records (Warner Music)"
+  },
+  "warner-records": {
+   "o": "Warner Music"
+  },
+  "warung-recordings": {
+   "o": "Warung Beach Club"
+  },
+  "watergate-records": {
+   "o": "Club Watergate in Berlin",
+   "u": 1
+  },
+  "welcome-records": {
+   "f": "Kayzo"
+  },
+  "welvrave": {
+   "f": "Blastoyz"
+  },
+  "wh0-plays": {
+   "b": "Wh0"
+  },
+  "when-stars-align": {
+   "f": "CAMELPHAT"
+  },
+  "yellow-productions": {
+   "b": "Bob Sinclar"
+  },
+  "yes-yes-yes": {
+   "b": "LP Giobbi",
+   "p": "Defected Records"
+  },
+  "zeitgeist": {
+   "o": "Universal Music",
+   "u": 1
+  }
  }
 }
