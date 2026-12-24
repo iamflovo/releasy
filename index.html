@@ -640,7 +640,7 @@ const tile=t=>cam(t.k)?`<svg viewBox="0 0 56 56" aria-hidden="true"><rect x=".5"
 const kmod=(n,d)=>((n-1+d)%12+12)%12+1,kname=k=>{const c=cam(k);return c?KN[c[1]][c[0]-1]:''};
 const chShared=(a,b)=>{if(typeof a.ch!='string'||typeof b.ch!='string')return 0;return [...new Set(a.ch)].filter(c=>b.ch.includes(c)).length};
 const partners=k=>{const c=cam(k);if(!c)return [];const o=c[1]=='A'?'B':'A';return [[k,'Gleiche Tonart','perfekt'],[kmod(c[0],1)+c[1],'Eins hoch','hebt die Stimmung'],[kmod(c[0],-1)+c[1],'Eins runter','ruhiger'],[c[0]+o,c[1]=='A'?'Nach Dur':'Nach Moll','Stimmungswechsel'],[kmod(c[0],2)+c[1],'Energy Boost','zwei hoch, mehr Druck'],[kmod(c[0],7)+c[1],'Halbton hoch','starker Push']]};
-const src=(t,f)=>{const ms=(t.m||'').includes(f);if(f=='k'&&t.q==3)return ms?'gemessen und gegengeprüft':'Beatport, gegengeprüft';if(f=='k'&&t.q==1)return 'gemessen, noch unsicher';return ms?(t.q>=2?'gemessen und gegengeprüft':'aus der Hörprobe gemessen'):/^track/.test(t.bp||'')?'Beatport':t.sc?S.fv&&S.fv[t.id]?'von dir eingetragen':'Beatport':'laut Quelle'};
+const src=(t,f)=>{const ms=(t.m||'').includes(f);if(f=='k'&&t.q==3)return ms?'gemessen und gegengeprüft':'Beatport, gegengeprüft';if(f=='k'&&t.q==1)return 'gemessen, noch unsicher';return ms?(t.q>=2?'gemessen und gegengeprüft':'aus der Hörprobe gemessen'):/^track/.test(t.bp||'')?'Beatport':t.sc&&S.fv&&S.fv[t.id]?'von dir eingetragen':'laut Quelle'};
 const grv=t=>t.dz==null?'':t.dz>=2?'stark':t.dz>=1.3?'mittel':'gerade';
 const fdr=(l,v,c)=>v==null?'':`<div class="fdx" style="--v:${v};--c:${c||ec(v)}"><b>${v}</b><i></i><span>${l}</span></div>`;
 const gv=t=>t.dz==null?null:Math.max(1,Math.min(10,Math.round(t.dz*4)));
