@@ -21,7 +21,9 @@
   "virgin": "Virgin Records",
   "virgin-records-ltd": "Virgin Records",
   "atlantic": "Atlantic Records",
-  "universal-music-italia-srl": "Universal Music Italia"
+  "universal-music-italia-srl": "Universal Music Italia",
+  "in-rotation-insomniac-records": "IN / ROTATION",
+  "rca-records-label": "RCA Records"
  },
  "ohne": [
   "sony",
@@ -44,18 +46,15 @@
   "darkroom-records",
   "disorder",
   "epic-amsterdam",
-  "interscope-records",
   "island-records",
   "positiva",
-  "rca-records-label",
+  "rca-records",
   "reprise-records",
   "republic-records",
   "room-two-recordings",
   "spinnin-records",
   "ultra-records",
   "universal-music-italia",
-  "virgin-records",
-  "wall-recordings",
   "warner-records",
   "zeitgeist"
  ],
@@ -68,6 +67,7 @@
   "actuation",
   "aeterna",
   "affairs",
+  "afterdark",
   "alefune",
   "anjunabeats",
   "anjunadeep",
@@ -78,7 +78,9 @@
   "armind",
   "artcore",
   "autektone-records",
+  "ava-white",
   "baddest-behaviour-records",
+  "bang-jango-records",
   "beltools-records",
   "bichota-records",
   "bitbird",
@@ -94,6 +96,7 @@
   "club-level-records",
   "clubwrk",
   "cr2-records",
+  "crossover-label-group",
   "crosstown-rebels",
   "crucast",
   "cyclops-recordings",
@@ -105,6 +108,7 @@
   "dirty-workz",
   "diynamic",
   "dogghauz-records",
+  "doma",
   "dream-until",
   "drumcode",
   "dub-or-die",
@@ -118,7 +122,9 @@
   "experts-only",
   "extatic-records",
   "f-ck-the-system",
+  "fat-ball",
   "filth-on-acid",
+  "fluentia-music",
   "flyance-records",
   "for-your-entertainment",
   "fourmation-records",
@@ -134,6 +140,7 @@
   "hekate",
   "hellbent-records",
   "hexagon",
+  "heyz-music",
   "hidden-empire-records",
   "high-vaultage",
   "hilomatik",
@@ -141,8 +148,11 @@
   "hysteria-records",
   "i-love-beatz-records",
   "in-trance-we-trust",
+  "japsa-music",
   "kalut-music",
   "kashatskikh",
+  "kick-out-records",
+  "kmvmusic",
   "kntxt",
   "ko-sign",
   "koltrax",
@@ -150,8 +160,11 @@
   "liftoff-recordings",
   "lip-service",
   "liquid-lab",
+  "loosid-records",
   "ltf-records",
+  "maca-records",
   "madminds",
+  "magic-island-elevate",
   "magic-island-records",
   "magik-muzik",
   "make-the-girls-dance-records",
@@ -168,13 +181,18 @@
   "neworld",
   "night-bass",
   "ninja-tune",
+  "nocturnal-knights-fusion",
+  "nocturnal-knights-music",
+  "nocturnal-rave",
   "nu-moda",
   "octopus-recordings",
   "offgrid",
+  "one-thousand-suns",
   "onhell",
   "ophelia",
   "owsla",
   "ozrecords",
+  "p91-recordings",
   "pawz",
   "pentaphonia",
   "phantasy-sound",
@@ -184,6 +202,7 @@
   "purified-records",
   "range",
   "rave-the-world",
+  "rave-to-the-grave",
   "realm-records",
   "regenerate-records",
   "revealed-recordings",
@@ -196,6 +215,7 @@
   "second-state-audio",
   "secondhand-happiness-inc",
   "senso-sounds",
+  "seven-harmonies",
   "seven-records",
   "short-circuit",
   "siamese",
@@ -228,10 +248,12 @@
   "vandit-alternative",
   "vandit-records",
   "vol-gas-records",
+  "wall-recordings",
   "welcome-records",
   "welvrave",
   "wh0-plays",
   "when-stars-align",
+  "world-of-walker-music",
   "x-recordings",
   "yellow-productions",
   "yes-yes-yes"
@@ -251,7 +273,8 @@
    "o": "Armada Music"
   },
   "acid-reign": {
-   "f": "Rebelion"
+   "f": "Rebelion",
+   "p": "Dirty Workz"
   },
   "actuation": {
    "b": "Yves V",
@@ -263,8 +286,13 @@
   "affairs": {
    "f": "Vintage Culture"
   },
+  "afterdark": {
+   "f": "Sneijder",
+   "o": "Black Hole Recordings"
+  },
   "alefune": {
    "b": "Alesso",
+   "v": "Universal Music",
    "u": 1
   },
   "all-night-long": {
@@ -311,11 +339,19 @@
   "autektone-records": {
    "b": "T78"
   },
+  "ava-white": {
+   "b": "Andy Moor und Somna",
+   "v": "Black Hole Recordings"
+  },
   "b1-recordings": {
    "o": "Sony Music"
   },
   "baddest-behaviour-records": {
    "f": "Mau P"
+  },
+  "bang-jango-records": {
+   "b": "bad tuner",
+   "u": 1
   },
   "be-yourself-music": {
    "f": "Dick de Groot"
@@ -391,6 +427,10 @@
   "cr2-records": {
    "b": "Mark Brown"
   },
+  "crossover-label-group": {
+   "b": "Omiki",
+   "u": 1
+  },
   "crosstown-rebels": {
    "f": "Damian Lazarus"
   },
@@ -405,7 +445,7 @@
   },
   "days-like-nights": {
    "f": "Eelke Kleijn",
-   "o": "Armada Music"
+   "v": "Armada Music"
   },
   "deadbeats": {
    "f": "Zeds Dead"
@@ -425,13 +465,18 @@
    "f": "Coone"
   },
   "disorder": {
-   "p": "Capitol Records"
+   "p": "Capitol Records (Universal Music)"
   },
   "diynamic": {
    "f": "Solomun"
   },
   "dogghauz-records": {
    "f": "Cesar Nardini und Partnern"
+  },
+  "doma": {
+   "b": "Rikhter",
+   "v": "KRACH",
+   "u": 1
   },
   "dream-until": {
    "b": "Jasper Tygner",
@@ -451,6 +496,7 @@
   },
   "earths-only-paradise": {
    "b": "Barry Can't Swim",
+   "v": "Atlantic Records UK (Warner Music)",
    "u": 1
   },
   "eatbrain": {
@@ -462,6 +508,7 @@
   },
   "elevator-prod": {
    "b": "Creeds",
+   "v": "Sony Music",
    "u": 1
   },
   "empire": {
@@ -475,7 +522,8 @@
    "f": "Warface"
   },
   "enormous-tunes": {
-   "b": "Christian Hirt"
+   "b": "Christian Hirt",
+   "o": "Goodnight Kiss Productions"
   },
   "epic-amsterdam": {
    "o": "Sony Music"
@@ -490,7 +538,8 @@
    "f": "John Summit"
   },
   "extatic-records": {
-   "b": "Maddix"
+   "b": "Maddix",
+   "v": "Revealed Recordings"
   },
   "f-ck-the-system": {
    "f": "Showtek",
@@ -502,8 +551,17 @@
   "faouzia-music": {
    "b": "Faouzia"
   },
+  "fat-ball": {
+   "b": "Mat Weasel Busters",
+   "u": 1
+  },
   "filth-on-acid": {
    "f": "Reinier Zonneveld"
+  },
+  "fluentia-music": {
+   "b": "Kris O'Neil",
+   "v": "Black Hole Recordings",
+   "u": 1
   },
   "flyance-records": {
    "b": "KAS:ST"
@@ -516,13 +574,15 @@
    "b": "Girls Don't Sync"
   },
   "frenchcore-worldwide": {
-   "f": "Dr. Peacock"
+   "f": "Dr. Peacock",
+   "v": "Scantraxx"
   },
   "future-house-music": {
    "f": "Aart van den Dool und Gino van Eijk"
   },
   "future-rave": {
-   "b": "David Guetta und MORTEN"
+   "b": "David Guetta und MORTEN",
+   "v": "Spinnin' Records"
   },
   "future-sequence": {
    "o": "Planet Punk Music"
@@ -560,13 +620,17 @@
    "b": "Sara Landry"
   },
   "helix-records": {
-   "f": "Patrick Moxey"
+   "f": "Patrick Moxey",
+   "o": "Payday Records"
   },
   "hellbent-records": {
    "f": "Cloonee"
   },
   "hexagon": {
    "f": "Don Diablo"
+  },
+  "heyz-music": {
+   "b": "HEYZ"
   },
   "hidden-empire-records": {
    "b": "Hidden Empire"
@@ -580,6 +644,9 @@
   "hilomatik": {
    "f": "Oliver Heldens (HI-LO)"
   },
+  "horcore": {
+   "b": "HÖR aus Berlin"
+  },
   "hot-creations": {
    "f": "Jamie Jones und Lee Foss"
   },
@@ -590,7 +657,7 @@
   "i-love-beatz-records": {
    "f": "DJ Paul Elstak"
   },
-  "in-rotation-insomniac-records": {
+  "in-rotation": {
    "o": "Insomniac"
   },
   "in-trance-we-trust": {
@@ -604,6 +671,9 @@
    "f": "Chris Blackwell, Graeme Goodall und Leslie Kong",
    "o": "Universal Music"
   },
+  "japsa-music": {
+   "b": "Japsa"
+  },
   "juicy-fresh-music": {
    "o": "Tough Stuff! Music"
   },
@@ -614,6 +684,13 @@
   "kashatskikh": {
    "b": "Ki.Mi."
   },
+  "kick-out-records": {
+   "f": "DJ Furax"
+  },
+  "kmvmusic": {
+   "b": "VASSY",
+   "u": 1
+  },
   "kntxt": {
    "f": "Charlotte de Witte"
   },
@@ -622,7 +699,8 @@
    "u": 1
   },
   "koltrax": {
-   "b": "Kolter"
+   "b": "Kolter",
+   "v": "Isekai Records"
   },
   "kontor-records": {
    "f": "Jens Thele",
@@ -641,15 +719,25 @@
    "b": "KREAM",
    "u": 1
   },
+  "loosid-records": {
+   "b": "Loosid"
+  },
   "lost-in-dreams-records": {
    "o": "Insomniac"
   },
   "ltf-records": {
    "b": "Franky Rizardo"
   },
+  "maca-records": {
+   "f": "4B"
+  },
   "madminds": {
    "f": "Layton Giordani",
    "p": "Armada Music"
+  },
+  "magic-island-elevate": {
+   "b": "Roger Shah",
+   "o": "Magic Island Records"
   },
   "magic-island-records": {
    "b": "Roger Shah"
@@ -723,6 +811,19 @@
    "f": "Coldcut",
    "o": "Concord"
   },
+  "nocturnal-knights-fusion": {
+   "b": "RAM",
+   "o": "Black Hole Recordings"
+  },
+  "nocturnal-knights-music": {
+   "f": "RAM",
+   "o": "Black Hole Recordings"
+  },
+  "nocturnal-rave": {
+   "b": "RAM",
+   "v": "Black Hole Recordings",
+   "u": 1
+  },
   "nu-moda": {
    "f": "Max Styler"
   },
@@ -731,6 +832,10 @@
   },
   "offgrid": {
    "b": "MAD DOG",
+   "u": 1
+  },
+  "one-thousand-suns": {
+   "b": "burnsun",
    "u": 1
   },
   "onhell": {
@@ -747,6 +852,10 @@
    "b": "Ummet Ozcan",
    "o": "Spinnin' Records"
   },
+  "p91-recordings": {
+   "b": "Bhaskar",
+   "u": 1
+  },
   "pawz": {
    "f": "PAWSA"
   },
@@ -758,6 +867,10 @@
   },
   "physical-presents": {
    "o": "MapleCore"
+  },
+  "planet-punk-music": {
+   "o": "Kontor Records",
+   "u": 1
   },
   "positiva": {
    "f": "Nick Halkes",
@@ -789,7 +902,10 @@
   "rave-the-world": {
    "f": "Alok"
   },
-  "rca-records-label": {
+  "rave-to-the-grave": {
+   "f": "Warp Brothers und Goldroom"
+  },
+  "rca-records": {
    "o": "Sony Music"
   },
   "realm-records": {
@@ -826,13 +942,15 @@
    "o": "Columbia (Sony Music)"
   },
   "rose-avenue": {
-   "b": "RÜFÜS DU SOL"
+   "b": "RÜFÜS DU SOL",
+   "v": "Reprise Records (Warner Music)"
   },
   "rslvd-recordings": {
    "f": "Unresolved"
   },
   "sanguina-digital": {
-   "b": "Michel Degen"
+   "b": "Michel Degen",
+   "o": "Sanguina Records"
   },
   "scantraxx": {
    "f": "The Prophet"
@@ -852,6 +970,9 @@
   "senso-sounds": {
    "b": "Oliver Huntemann"
   },
+  "seven-harmonies": {
+   "f": "WHITENO1SE und JUNAM"
+  },
   "seven-records": {
    "f": "E-Force",
    "o": "Scantraxx"
@@ -869,7 +990,8 @@
    "f": "Steve Angello"
   },
   "slash-label": {
-   "f": "KI/KI"
+   "f": "KI/KI",
+   "v": "Disorder"
   },
   "smash-the-house": {
    "f": "Dimitri Vegas & Like Mike"
@@ -877,8 +999,12 @@
   "soave-dusk": {
    "o": "Soave Records"
   },
+  "soave-records": {
+   "f": "Jan-Hendrik Vervelde"
+  },
   "sola": {
-   "f": "Solardo"
+   "f": "Solardo",
+   "v": "Armada Music"
   },
   "soley": {
    "f": "Francis Mercier"
@@ -981,6 +1107,9 @@
   "vandit-records": {
    "f": "Paul van Dyk"
   },
+  "vaos": {
+   "o": "Soave Records"
+  },
   "vod": {
    "o": "Keinemusik"
   },
@@ -990,7 +1119,7 @@
   },
   "wall-recordings": {
    "f": "Afrojack",
-   "o": "Universal Music"
+   "v": "Create Music Group"
   },
   "warner-records": {
    "o": "Warner Music"
@@ -1014,6 +1143,9 @@
   "when-stars-align": {
    "f": "CAMELPHAT"
   },
+  "world-of-walker-music": {
+   "b": "Alan Walker"
+  },
   "x-recordings": {
    "f": "Adriatique"
   },
@@ -1033,14 +1165,18 @@
  },
  "up": {
   "a-state-of-trance": "armada-music",
+  "afterdark": "black-hole-recordings",
+  "alefune": "universal-music",
   "anjunadeep": "anjunabeats",
   "argento": "future-sound-of-egypt",
   "armada-subjekt": "armada-music",
   "armind": "armada-music",
   "atlantic-records": "warner-music",
   "atlantic-records-uk": "warner-music",
+  "ava-white": "black-hole-recordings",
   "b1-recordings": "sony-music",
   "bounce": "dirty-workz",
+  "broke": "create-music-group",
   "capitol-records": "universal-music",
   "casablanca-records": "universal-music",
   "columbia": "sony-music",
@@ -1049,36 +1185,53 @@
   "days-like-nights": "armada-music",
   "dharma-worldwide": "spinnin-records",
   "disorder": "universal-music",
+  "doma": "krach",
   "dreamstate": "insomniac-records",
   "dwx-covers": "dirty-workz",
+  "earths-only-paradise": "warner-music",
+  "elevator-prod": "sony-music",
   "epic-amsterdam": "sony-music",
+  "extatic-records": "revealed-recordings",
   "factory-93-records": "insomniac-records",
+  "fluentia-music": "black-hole-recordings",
+  "frenchcore-worldwide": "scantraxx",
+  "future-rave": "spinnin-records",
   "future-sequence": "planet-punk-music",
   "gameroom-records": "black-hole-recordings",
   "hard-recs": "insomniac-records",
   "high-contrast-recordings": "be-yourself-music",
   "hysteria-records": "spinnin-records",
-  "in-rotation-insomniac-records": "insomniac-records",
+  "in-rotation": "insomniac-records",
   "in-trance-we-trust": "black-hole-recordings",
   "island-records": "universal-music",
   "lost-in-dreams-records": "insomniac-records",
+  "magic-island-elevate": "magic-island-records",
   "magik-muzik": "black-hole-recordings",
   "maxximize": "spinnin-records",
+  "monstercat": "create-music-group",
   "musical-freedom": "spinnin-records",
   "myth-of-nyx": "future-house-music",
+  "nocturnal-knights-fusion": "black-hole-recordings",
+  "nocturnal-knights-music": "black-hole-recordings",
+  "nocturnal-rave": "black-hole-recordings",
   "ozrecords": "spinnin-records",
+  "planet-punk-music": "kontor-records",
   "positiva": "universal-music",
-  "rca-records-label": "sony-music",
+  "rca-records": "sony-music",
   "reprise-records": "warner-music",
   "republic-records": "universal-music",
   "room-two-recordings": "sony-music",
+  "rose-avenue": "warner-music",
   "scantraxx-special": "scantraxx",
   "seven-records": "scantraxx",
+  "soave-dusk": "soave-records",
+  "sola": "armada-music",
   "spinnin-records": "warner-music",
   "ultra-records": "sony-music",
   "universal-music-italia": "universal-music",
   "vandit-alternative": "vandit-records",
-  "wall-recordings": "universal-music",
+  "vaos": "soave-records",
+  "wall-recordings": "create-music-group",
   "warner-records": "warner-music",
   "you-love-dance": "planet-punk-music",
   "zeitgeist": "universal-music"
@@ -1086,9 +1239,12 @@
  "dach": {
   "universal-music": "Universal Music",
   "sony-music": "Sony Music",
-  "warner-music": "Warner Music"
+  "warner-music": "Warner Music",
+  "soave-records": "Soave Records",
+  "create-music-group": "Create Music Group"
  },
  "eigen": [
-  "spinnin-records"
+  "spinnin-records",
+  "monstercat"
  ]
 }
