@@ -156,5 +156,20 @@
 {"g":"melo","s":"Melodic House & Techno","a":["Giorgia Angiuli","Zaa"],"t":"ADHD","ty":"Single","l":"Kurai Records","am":"6842082151","scx":"giorgiaangiuli-1/adhd"},
 {"g":"main","s":"Big Room","a":["Blasterjaxx"],"t":"Vanity","ty":"Single","l":"Maxximize","yt":"HPtevC4LjRg","sp":"t:0ZdwJhFC85xgVFLNXQR5NR"},
 {"g":"tech","s":"Tech House","a":["SIDEPIECE","95 South"],"t":"Can I Ride (Kyle Watson Remix)","ty":"Remix","l":"Lip Service","scx":"kyle-watson/can-i-ride-kyle-watson-remix","r":["Kyle Watson"]},
-{"g":"techno","s":"Techno","a":["SIDEPIECE","95 South"],"t":"Can I Ride (HNTR Remix)","ty":"Remix","l":"Lip Service","scx":"hntrnet/canirideremix","r":["HNTR"]}
+{"g":"techno","s":"Techno","a":["SIDEPIECE","95 South"],"t":"Can I Ride (HNTR Remix)","ty":"Remix","l":"Lip Service","scx":"hntrnet/canirideremix","r":["HNTR"]},
+{"g":"prog","s":"Future House","a":["Centre Court","FROM ORBIT"],"t":"Real For Me","ty":"Single","l":"Future House Music","yt":"P5quNGviNow","am":"6839212626","scx":"futurehousemusic/centre-court-from-orbit-real-for-me"},
+{"g":"prog","s":"Future House","a":["Finger on Eye"],"t":"Off My Feel","ty":"Single","l":"HEXAGON","scx":"hexagon/finger-on-eye-off-my-feel"},
+{"g":"prog","s":"Progressive House","a":["Rareno"],"t":"Harmony","ty":"Single","l":"Protocol Recordings","yt":"TYTI6npj6-A","sp":"t:5njXcE6HL7YGNTCjJYJ5yi","am":"6841452099","bp":"track/harmony/31524675","scx":"protocolrecordings/harmony-extended-mix"},
+{"g":"tech","s":"Bass House","a":["MOTi"],"t":"I'm No Better, Whatever","ty":"Single","l":"Zero Cool","am":"6844533675","scx":"motiofficial/im-no-better-whatever"},
+{"g":"tech","s":"Bass House","a":["Jay Eskar"],"t":"Metaphor","ty":"Single","l":"ESKR RCRDS","am":"6839170797","scx":"jayeskar/metaphor"},
+{"g":"house","s":"Deep House","a":["Kevin McKay","Eppers"],"t":"If You Were Mine","ty":"Single","l":"Glasgow Underground","scx":"kevinmckay/if-you-were-mine-extended-mix"},
+{"g":"tech","s":"Tech House","a":["Abel Budding"],"t":"Get It Twisted","ty":"Single","l":"Repopulate Mars","scx":"repopulatemars/get-it-twisted"},
+{"g":"tech","s":"Tech House","a":["Abel Budding"],"t":"Destiny","ty":"Single","l":"Repopulate Mars","am":"6840035892","scx":"repopulatemars/destiny"},
+{"g":"tech","s":"Bass House","a":["METODI","Sam WOLFE"],"t":"Too Much Power","ty":"Single","l":"Set About Music","sp":"t:1QxJgiW5gVbig3V3B7XbZT"},
+{"g":"prog","s":"Future House","a":["Mike Williams","Dastic"],"t":"Crying At The Discoteque (Robbie Mendez VIP Mix)","ty":"Remix","l":"Actuation","am":"6844065480","scx":"mikewilliams-music/crying-at-the-discoteque","r":["Robbie Mendez"]},
+{"g":"tech","s":"Bass House","a":["Mad Miguel"],"t":"Inner Echoes (The Remixes)","ty":"EP","l":"Bass House Music","am":"6841629923","scx":"basshouse-music/mad-miguel-hold-on-rion-remix"},
+{"g":"tech","s":"Bass House","a":["Toxic Wraith","Stripes","Chen Chao"],"t":"Lost In You","ty":"Single","l":"Toxic House","am":"6846042898","scx":"toxicwraithmusic/toxic-wraith-stripes-chen-chao-lost-in-you"},
+{"g":"tech","s":"Bass House","a":["JØRD","NO STATIC"],"t":"Whatever","ty":"Single","l":"Hyperreal","am":"6841881719","scx":"hyperreallive/jord-no-static-whatever"},
+{"g":"prog","s":"Future House","a":["Retrovision"],"t":"MEGA CLUB TUNES, VOL. 1","ty":"EP","l":"MORE BASS MORE GOOD","am":"6837028726","hid":1},
+{"g":"tech","s":"Tech House","a":["Westend","Lizzy Land"],"t":"Surrender (Emmy Adelle Remix)","ty":"Remix","l":"Trace Amounts","am":"6844748693","scx":"traceamountsnyc/westend-lizzy-land-surrender-1","r":["Emmy Adelle"]}
 ]

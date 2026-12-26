@@ -99,5 +99,17 @@
 {"g":"techno","s":"Techno","a":["The Rocketman"],"t":"OUTCAST","ty":"Album","l":"EXTATIC Records","sp":"a:1pL8sO6mrYPtRjvwgMNfFX","am":"6846084902"},
 {"g":"house","s":"House","a":["Le Twins","INNDRIVE"],"t":"The Vibe","ty":"Single","l":"HUB Records","am":"6843118824","scx":"letwins/the-vibe"},
 {"g":"tech","s":"Tech House","a":["Tigerlily","DOOLIE"],"t":"All the Girls","ty":"Single","l":"TMRW Music","am":"6834072286","hid":1},
-{"g":"bass","s":"Bass","a":["Mylène Farmer","DJ Snake"],"t":"Combien pour la nuit (Remixes)","ty":"EP","l":"Stuffed Monkey","sp":"a:1H9NmQCF1byfREiQn1mj7A","am":"6841492958","r":["Trym","Dave Audé","Alex Wann","Cut Killer & Prez Poney Club","Tony Romera"]}
+{"g":"bass","s":"Bass","a":["Mylène Farmer","DJ Snake"],"t":"Combien pour la nuit (Remixes)","ty":"EP","l":"Stuffed Monkey","sp":"a:1H9NmQCF1byfREiQn1mj7A","am":"6841492958","r":["Trym","Dave Audé","Alex Wann","Cut Killer & Prez Poney Club","Tony Romera"]},
+{"g":"prog","s":"Future House","a":["Ron Caroll","Alex Kosoglaz","Yuri Kay"],"t":"It's House (Alex Kosoglaz VIP Remix)","ty":"Remix","l":"HEXAGON","am":"6848142904","scx":"hexagon/ron-caroll-alex-kosoglaz-and","r":["Alex Kosoglaz"]},
+{"g":"prog","s":"Future House","a":["Victor Tellagio"],"t":"West End Girls","ty":"Single","l":"HEXAGON","am":"6834519446","scx":"hexagon/victor-tellagio-west-end-girls"},
+{"g":"tech","s":"Bass House","a":["Malaa","Illegal Music"],"t":"Money Walk","ty":"Single","l":"Malaa Music","am":"6842715475","scx":"malaamusic/money-walk"},
+{"g":"tech","s":"Bass House","a":["Cityburn"],"t":"Da Hit","ty":"Single","l":"Box of Trax","am":"6829954325","scx":"boxofcatsmusic/cityburn-da-hit-1"},
+{"g":"tech","s":"Bass House","a":["MOTi"],"t":"Me & U","ty":"Single","l":"Zero Cool","yt":"wtnsIMcgq3A","am":"6839224689","scx":"motiofficial/me-u"},
+{"g":"main","s":"Mainstage","a":["Kratos","Hard Lights","Charles B","Karra"],"t":"She Wolf","ty":"Single","l":"Dharma","yt":"aWovNTa9pu8","am":"6840172454","scx":"dharmaworldwide/kratos-hard-lights-charles-b"},
+{"g":"tech","s":"Bass House","a":["Tujamo","SIKS"],"t":"GIRL","ty":"Single","l":"City Stars Record","yt":"VaR62ytPQk4","sp":"t:1vQx8aNO1qDDVoaWD1DqM9","am":"6837264258","scx":"siksmusic/tujamo-siks-girl"},
+{"g":"tech","s":"Tech House","a":["Mindless"],"t":"Lose Yourself","ty":"Single","l":"Repopulate Mars","scx":"repopulatemars/lose-yourself"},
+{"g":"tech","s":"Bass House","a":["Öwnboss","Schillist"],"t":"Bed Shake","ty":"Single","l":"No Signal Collective","yt":"5imRJOtX_28","am":"6841204104"},
+{"g":"tech","s":"Bass House","a":["Wenzday","Haylee Wood"],"t":"Just Like Me","ty":"Single","l":"On The House","am":"6836350519","hid":1},
+{"g":"tech","s":"Bass House","a":["Toxic Wraith","CBM","Aizu"],"t":"Stay Forever (3Scab Remix)","ty":"Remix","l":"Bass House Music x Futurized","am":"6839170788","scx":"toxicwraithmusic/toxic-wraith-cbm-aizu-stay-forever-3scab-remix","r":["3Scab"]},
+{"g":"tech","s":"Bass House","a":["CHYL","KAYA!"],"t":"Luv in the Dark","ty":"Single","l":"Ultra Records","sp":"t:4HuKzAkGSxWurtbN9abgkp","am":"6838491336"}
 ]

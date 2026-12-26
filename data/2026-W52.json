@@ -64,5 +64,12 @@
 {"g":"hardt","s":"Hard Techno","a":["FNCH"],"t":"What Are You Doing Stepmom?","ty":"Single","scx":"ordorebelliumrecords/fnch-what-are-you-doing"},
 {"g":"tech","s":"Tech House","a":["Junior Jack","Pat BDS"],"t":"Thunder","ty":"Single","l":"Adesso Music","scx":"adessomusic/jjpbdthunder"},
 {"g":"mini","s":"Minimal / Deep Tech","a":["Leon (Italy)","Theo Kottis","Ricky Montanari"],"t":"For You","ty":"Single","l":"Valkea Music","hid":1},
-{"g":"techno","s":"Techno","a":["D3XTER"],"t":"Space","ty":"Single","l":"Modular States","scx":"d3xterdj/space"}
+{"g":"techno","s":"Techno","a":["D3XTER"],"t":"Space","ty":"Single","l":"Modular States","scx":"d3xterdj/space"},
+{"g":"main","s":"Mainstage","a":["Martin Trevy"],"t":"Generation","ty":"Single","l":"Future House Music","am":"6842149566","scx":"futurehousemusic/martin-trevy-generation"},
+{"g":"tech","s":"Tech House","a":["Bolier","AMRV"],"t":"This Tune","ty":"Single","l":"Smash The House","am":"6845651992","scx":"smashthehouse/this-tune"},
+{"g":"prog","s":"Progressive House","a":["Bukkoy","Zack Torrez","Volden"],"t":"Where We Belong","ty":"Single","l":"Generation Smash","am":"6839955466","scx":"smashthehouse/where-we-belong"},
+{"g":"tech","s":"Bass House","a":["Shamil","Future B"],"t":"PLAY","ty":"Single","l":"Smash Deep","scx":"smashthehouse/play"},
+{"g":"tech","s":"Tech House","a":["Cloonee"],"t":"Mary Jane","ty":"Single","yt":"Qvkd4yr2Lcg","scx":"cloonee/cloonee-mary-jane"},
+{"g":"tech","s":"Bass House","a":["Wax Motif"],"t":"Murakami Swag","ty":"Single","scx":"waxmotif/murakami-swag"},
+{"g":"tech","s":"Bass House","a":["MANSA"],"t":"Hold On","ty":"Single","l":"broke","am":"6849294673","scx":"mansa12281/hold-on"}
 ]
