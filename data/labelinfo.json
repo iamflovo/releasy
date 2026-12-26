@@ -80,6 +80,7 @@
   "autektone-records",
   "ava-white",
   "baddest-behaviour-records",
+  "baker-s-dozen",
   "bang-jango-records",
   "beltools-records",
   "bichota-records",
@@ -348,6 +349,10 @@
   },
   "baddest-behaviour-records": {
    "f": "Mau P"
+  },
+  "baker-s-dozen": {
+   "b": "Josh Baker",
+   "u": 1
   },
   "bang-jango-records": {
    "b": "bad tuner",
@@ -1175,6 +1180,7 @@
   "atlantic-records-uk": "warner-music",
   "ava-white": "black-hole-recordings",
   "b1-recordings": "sony-music",
+  "baker-s-dozen": "three-six-zero-recordings",
   "bounce": "dirty-workz",
   "broke": "create-music-group",
   "capitol-records": "universal-music",
@@ -1227,6 +1233,7 @@
   "soave-dusk": "soave-records",
   "sola": "armada-music",
   "spinnin-records": "warner-music",
+  "toolroom-trax": "toolroom",
   "ultra-records": "sony-music",
   "universal-music-italia": "universal-music",
   "vandit-alternative": "vandit-records",
