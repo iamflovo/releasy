@@ -165,11 +165,19 @@
 {"g":"house","s":"Deep House","a":["Kevin McKay","Eppers"],"t":"If You Were Mine","ty":"Single","l":"Glasgow Underground","scx":"kevinmckay/if-you-were-mine-extended-mix"},
 {"g":"tech","s":"Tech House","a":["Abel Budding"],"t":"Get It Twisted","ty":"Single","l":"Repopulate Mars","scx":"repopulatemars/get-it-twisted"},
 {"g":"tech","s":"Tech House","a":["Abel Budding"],"t":"Destiny","ty":"Single","l":"Repopulate Mars","am":"6840035892","scx":"repopulatemars/destiny"},
-{"g":"tech","s":"Bass House","a":["METODI","Sam WOLFE"],"t":"Too Much Power","ty":"Single","l":"Set About Music","sp":"t:1QxJgiW5gVbig3V3B7XbZT"},
+{"g":"tech","s":"Bass House","a":["METODI","Sam WOLFE"],"t":"Too Much Power","ty":"Single","l":"Set About Music","sp":"t:1QxJgiW5gVbig3V3B7XbZT","am":"6838060364"},
 {"g":"prog","s":"Future House","a":["Mike Williams","Dastic"],"t":"Crying At The Discoteque (Robbie Mendez VIP Mix)","ty":"Remix","l":"Actuation","am":"6844065480","scx":"mikewilliams-music/crying-at-the-discoteque","r":["Robbie Mendez"]},
 {"g":"tech","s":"Bass House","a":["Mad Miguel"],"t":"Inner Echoes (The Remixes)","ty":"EP","l":"Bass House Music","am":"6841629923","scx":"basshouse-music/mad-miguel-hold-on-rion-remix"},
 {"g":"tech","s":"Bass House","a":["Toxic Wraith","Stripes","Chen Chao"],"t":"Lost In You","ty":"Single","l":"Toxic House","am":"6846042898","scx":"toxicwraithmusic/toxic-wraith-stripes-chen-chao-lost-in-you"},
 {"g":"tech","s":"Bass House","a":["JØRD","NO STATIC"],"t":"Whatever","ty":"Single","l":"Hyperreal","am":"6841881719","scx":"hyperreallive/jord-no-static-whatever"},
 {"g":"prog","s":"Future House","a":["Retrovision"],"t":"MEGA CLUB TUNES, VOL. 1","ty":"EP","l":"MORE BASS MORE GOOD","am":"6837028726","hid":1},
-{"g":"tech","s":"Tech House","a":["Westend","Lizzy Land"],"t":"Surrender (Emmy Adelle Remix)","ty":"Remix","l":"Trace Amounts","am":"6844748693","scx":"traceamountsnyc/westend-lizzy-land-surrender-1","r":["Emmy Adelle"]}
+{"g":"tech","s":"Tech House","a":["Westend","Lizzy Land"],"t":"Surrender (Emmy Adelle Remix)","ty":"Remix","l":"Trace Amounts","am":"6844748693","scx":"traceamountsnyc/westend-lizzy-land-surrender-1","r":["Emmy Adelle"]},
+{"g":"house","s":"House","a":["EMMRSN"],"t":"Love Takes Me Higher","ty":"Single","l":"Musical Freedom","sp":"t:5oZA6Bi4wASFc48RM1drFb","scx":"emmrsn/love-takes-me-higher"},
+{"g":"house","s":"House","a":["Pagan","Kumi"],"t":"Weightless","ty":"Single","l":"Musical Freedom","scx":"musicofpagan/weightless"},
+{"g":"tech","s":"Tech House","a":["Pablo Aristimuño","Jocelyn Enriquez"],"t":"Into The Rhythm","ty":"Single","l":"Innerjoin","scx":"pablitoari/into-the-rhythm"},
+{"g":"house","s":"House","a":["Liu","Kopa Kabana"],"t":"Out of Touch","ty":"Single","l":"Emotion Empire","am":"6846371308","scx":"liu82195/out-of-touch"},
+{"g":"pop","s":"Dance-Pop","a":["Robin Schulz","Barbara Thalheim"],"t":"Eines Tages","ty":"Single","am":"6842108242","scx":"robin-schulz/eines-tages-feat-barbara"},
+{"g":"pop","s":"Dance-Pop","a":["Lara Trautmann","Felix Jaehn"],"t":"no more...","ty":"Single","l":"Embassy of Music","am":"6840979285","hid":1},
+{"g":"house","s":"House","a":["Lucas Estrada"],"t":"Feel It","ty":"Single","l":"Loud Division","scx":"lucasestrada/feel-it"},
+{"g":"tech","s":"Tech House","a":["Abel Budding"],"t":"Glitch Signal","ty":"Single","l":"Repopulate Mars","scx":"abelbudding-music/glitch-signal"}
 ]

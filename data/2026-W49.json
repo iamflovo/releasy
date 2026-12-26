@@ -104,5 +104,15 @@
 {"g":"tech","s":"Bass House","a":["Mad Miguel","Barmuda"],"t":"Lose U (Martin Stevenson Remix)","ty":"Remix","l":"Bass House Music","am":"6839170670","scx":"basshouse-music/mad-miguel-barmuda-lose-u-martin-stevenson-remix","r":["Martin Stevenson"]},
 {"g":"tech","s":"Bass House","a":["Fraxy"],"t":"BULLETPR00F","ty":"Single","l":"Shoot For The Stars","am":"6833218981","scx":"fraxymusic/bulletpr00f"},
 {"g":"tech","s":"Tech House","a":["Matroda","Alex Mills"],"t":"Take Me Up","ty":"Single","l":"Disorder","am":"6831821729","scx":"matrodamusic/takemeup"},
-{"g":"prog","s":"Future House","a":["AVE","Reflect"],"t":"On My Own","ty":"Single","l":"STMPD RCRDS","yt":"IO6dZPEIU_Q","sp":"t:2GPGpIY0ZKIC0J6ExSbGCD","am":"6830556997"}
+{"g":"prog","s":"Future House","a":["AVE","Reflect"],"t":"On My Own","ty":"Single","l":"STMPD RCRDS","yt":"IO6dZPEIU_Q","sp":"t:2GPGpIY0ZKIC0J6ExSbGCD","am":"6830556997"},
+{"g":"house","s":"House","a":["Gusta","Ocean"],"t":"Go With The Flow","ty":"Single","l":"Musical Freedom","yt":"8nWLAqFcnV8","scx":"1gusta/go-with-the-flow"},
+{"g":"house","s":"House","a":["how2fly","Aaron Reddick"],"t":"As Time Slips Slowly","ty":"Single","l":"Musical Freedom","scx":"how2flyyy/as-time-slips-slowly"},
+{"g":"tech","s":"Tech House","a":["ELOQ","n4tee"],"t":"Ya Got 2","ty":"Single","l":"Innerjoin","scx":"eloqqq/ya-got-2"},
+{"g":"hard","s":"Hard House","a":["ARGOT","Ragel Mood"],"t":"Kick The Nation","ty":"Single","scx":"argotfr/argot-x-ragel-mood-kick-the-1"},
+{"g":"house","s":"House","a":["Oliver Heldens","Will Clarke"],"t":"Lost In Music","ty":"Single","l":"Époque","am":"6839291664","scx":"oliverheldens/lost-in-music-1"},
+{"g":"tech","s":"Bass House","a":["Toxic Wraith","Svrt"],"t":"Only One","ty":"Single","l":"Aurorian Records","am":"6837027508","hid":1},
+{"g":"tech","s":"Bass House","a":["Mad Miguel"],"t":"Ether (Laeko Remix)","ty":"Remix","l":"Bass House Music","am":"6839170445","r":["Laeko"],"hid":1},
+{"g":"tech","s":"Bass House","a":["MOTi"],"t":"Y.K.T.I.L.Y.","ty":"Single","l":"Zero Cool","am":"6838470775","scx":"motiofficial/y-k-t-i-l-y"},
+{"g":"tech","s":"Bass House","a":["Kastra","Mingue"],"t":"Afterlife","ty":"Single","l":"Ultra Records","am":"6835610728","scx":"kastramusic/afterlife"},
+{"g":"tech","s":"Tech House","a":["JOA"],"t":"Tell A Lie","ty":"Single","l":"Tomorrowland Music","am":"6834192705","scx":"joajoa97/tell-a-lie"}
 ]
