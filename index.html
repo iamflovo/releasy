@@ -481,7 +481,7 @@ nav a[aria-current] svg{filter:drop-shadow(0 0 9px color-mix(in srgb,var(--acc) 
 .swg{transition:transform .25s}
 }
 .swpl{top:max(52px,min(40%,calc(100% - 205px)))}
-.swfu{position:absolute;right:14px;bottom:14px;z-index:3;height:34px;padding:0 14px;border-radius:17px;border:1px solid rgb(255 255 255/.28);background:rgb(10 9 16/.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font:700 13px Figtree,sans-serif;white-space:nowrap;cursor:pointer;touch-action:manipulation}
+.swsp{display:inline-flex;align-items:center;text-decoration:none;background:#1db954e6!important;border-color:transparent!important;color:#05150b!important}.swfu{position:absolute;right:14px;bottom:14px;z-index:3;height:34px;padding:0 14px;border-radius:17px;border:1px solid rgb(255 255 255/.28);background:rgb(10 9 16/.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font:700 13px Figtree,sans-serif;white-space:nowrap;cursor:pointer;touch-action:manipulation}
 .swfu[aria-pressed=true]{background:#ff3d8b;border-color:transparent}
 .swfu:active{transform:scale(.95)}
 nav{-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
@@ -1254,7 +1254,7 @@ swipe(){if(si>=sw.length){sw=swl();si=0}const t=sw[si];$('#hero').innerHTML=head
  const ply=!D.hidden&&S.ok&&qu[qi]==t&&!(mode=='emb'&&embP=='sp'&&!spLive());setTimeout(swPre,60);
  return fbar+`<div class="swpg" role="img" aria-label="Track ${si+1} von ${sw.length}"><span><i style="width:${((si+1)/sw.length*100).toFixed(2)}%"></i></span><b>${si+1} <small>/ ${sw.length}</small></b></div><div class="swst">${nx.map((c,k)=>sw[si+1+k]?`<div class="swg g${k+1}" aria-hidden="true">${c?`<img alt="" src="${E(c)}" onerror="this.remove()">`:''}</div>`:'').join('')}
  <div class="sw dt mb" id="sw" style="--k:${kc(t.k)||gc(t.g)||'#7b5cff'}">
-  <a class="play swc${cu?' hc':''}" data-h="${E(t.id)}" target="_blank" rel="noopener" href="${E(t.sc?'https://soundcloud.com/'+t.sc:url(t,S.p))}" aria-label="${E(t.t)} abspielen"><span class="swim">${cu?`<img alt="" src="${E(cu)}" onerror="this.remove()">`:`<span class="cvk">${tile(t)}</span>`}</span><span class="swpl${ply?' on':''}" aria-hidden="true"><i></i><i></i><i></i></span></a>${PL&&!t.sc&&s0(t)?`<button class="swfu" data-swfull aria-pressed="${swFull()}">${swFull()?'Zur Hörprobe':'Ganzer Track'}</button>`:''}
+  <a class="play swc${cu?' hc':''}" data-h="${E(t.id)}" target="_blank" rel="noopener" href="${E(t.sc?'https://soundcloud.com/'+t.sc:url(t,S.p))}" aria-label="${E(t.t)} abspielen"><span class="swim">${cu?`<img alt="" src="${E(cu)}" onerror="this.remove()">`:`<span class="cvk">${tile(t)}</span>`}</span><span class="swpl${ply?' on':''}" aria-hidden="true"><i></i><i></i><i></i></span></a>${PL&&!t.sc&&s0(t)?`<button class="swfu" data-swfull aria-pressed="${swFull()}">${swFull()?'Zur Hörprobe':'Ganzer Track'}</button>`:PL&&!t.sc?`<a class="swfu swsp" data-h="${E(t.id)}" target="_blank" rel="noopener" href="${E(url(t,'sp'))}">Ganz in Spotify hören</a>`:''}
   <div class="swtop">${tag}${swbot(t)}</div>
   <b class="stp r" aria-hidden="true">Mag ich</b><b class="stp l" aria-hidden="true">Nö</b><b class="stp u" aria-hidden="true">Ins Set</b>
   <div class="swi">
@@ -1433,6 +1433,7 @@ document.addEventListener('click',async e=>{const q=s=>e.target.closest(s);let x
  if(PL&&q('[data-swfull]')){e.preventDefault();const t=sw[si];if(!t)return;S.ok=true;if(swFull()){qu=sw;unlock();start(si)}else{try{SPC?.pause?.()}catch(e){}qu=sw;unlock();start(si,0,1)}return}
  if(PL&&(x=q('[data-swsrc]'))){const v=x.dataset.swsrc;localStorage.swsrc=v;draw();const t=sw[si];if(t&&!t.sc){if(v=='pv'){if(mode=='emb')hide()}else{if(v=='sp')unlock();emb(t,v)}}return}
  if(PL&&q('#sw .swc')&&swS()!='pv'&&sw[si]&&!sw[si].sc){e.preventDefault();swTap(sw[si]);return}
+ if(x=q('a.swsp')){npStopAll();hlAdd(x.dataset.h);save();return}
  if(PL&&S.app&&(x=q('a.play'))){e.preventDefault();play(x.dataset.h);return}
  if(x=q('[data-h]')){hlAdd(x.dataset.h);if(!S.heard.includes(x.dataset.h)){S.heard.push(x.dataset.h);x.closest('.t')?.classList.add('heard')}save();return}
  const box=q('.t'),t=box&&getT(box.dataset.t);
