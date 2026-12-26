@@ -93,11 +93,11 @@
 {"g":"tech","s":"Tech House","a":["Hot Since 82"],"t":"Who Do You Love (Edit)","ty":"Single","l":"Knee Deep In Sound","yt":"EwQFCEPYa7I","am":"6836011105","bp":"release/who-do-you-love/7819289"},
 {"g":"melo","s":"Melodic House & Techno","a":["Fideles"],"t":"Tornado","ty":"Single","l":"Diynamic","yt":"S7u3GjYaGpU","sp":"t:4ygkPdlfpTNlKWwKrZCwC8","bp":"release/four-to-the-floor-55/7769239","b":127,"k":"5B"},
 {"g":"prog","s":"Progressive House","a":["Tinlicker","Jam & Spoon"],"t":"Stella","ty":"Single","l":"Ultra Records","yt":"BWDmWdSJtuY","sp":"t:3UHgwdF7rsK9OPFT76FDbA","am":"6846993191","bp":"track/stella/31454491"},
-{"g":"techno","s":"Techno","a":["Alan Fitzpatrick","Reset Robot"],"t":"Pattern Shift","ty":"EP","l":"We Are The Brave","am":"6835479688","hid":1},
-{"g":"techno","s":"Techno","a":["Mha Iri","Maski & Banga"],"t":"Ritmo","ty":"Single","l":"doof","am":"6833945029","hid":1},
-{"g":"techno","s":"Techno","a":["The Rocketman","Tai Woffinden","DJ Misjah & DJ Tim"],"t":"Access","ty":"Single","l":"Armada Music","am":"6836209342","hid":1},
+{"g":"techno","s":"Techno","a":["Alan Fitzpatrick","Reset Robot"],"t":"Pattern Shift","ty":"EP","l":"We Are The Brave","am":"6835479688","scx":"alanfitzpatrick/af-rr-pattern-shift"},
+{"g":"techno","s":"Techno","a":["Mha Iri","Maski & Banga"],"t":"Ritmo","ty":"Single","l":"doof","am":"6833945029","scx":"doof_music/mha-iri-maski-banga-ritmo"},
+{"g":"techno","s":"Techno","a":["The Rocketman","Tai Woffinden","DJ Misjah & DJ Tim"],"t":"Access","ty":"Single","l":"Armada Music","am":"6836209342","scx":"therocketman/access-1"},
 {"g":"techno","s":"Techno","a":["The Rocketman"],"t":"OUTCAST","ty":"Album","l":"EXTATIC Records","sp":"a:1pL8sO6mrYPtRjvwgMNfFX","am":"6846084902"},
-{"g":"house","s":"House","a":["Le Twins","INNDRIVE"],"t":"The Vibe","ty":"Single","l":"HUB Records","am":"6843118824","hid":1},
+{"g":"house","s":"House","a":["Le Twins","INNDRIVE"],"t":"The Vibe","ty":"Single","l":"HUB Records","am":"6843118824","scx":"letwins/the-vibe"},
 {"g":"tech","s":"Tech House","a":["Tigerlily","DOOLIE"],"t":"All the Girls","ty":"Single","l":"TMRW Music","am":"6834072286","hid":1},
 {"g":"bass","s":"Bass","a":["Mylène Farmer","DJ Snake"],"t":"Combien pour la nuit (Remixes)","ty":"EP","l":"Stuffed Monkey","sp":"a:1H9NmQCF1byfREiQn1mj7A","am":"6841492958","r":["Trym","Dave Audé","Alex Wann","Cut Killer & Prez Poney Club","Tony Romera"]}
 ]

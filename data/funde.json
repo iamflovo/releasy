@@ -1,5 +1,32 @@
 {
  "weeks": {
+  "2026-W52": [
+   {
+    "a": [
+     "Trenom"
+    ],
+    "t": "London (Trenom Remix)",
+    "ty": "Remix",
+    "g": "main",
+    "s": "Future Rave",
+    "sc": "trenom/london-trenom-remix",
+    "d": "2026-12-21",
+    "fd": 1,
+    "x": "Remix von „London“ von MORTEN, David Guetta und Tinie Tempah, das gerade weit oben in den DJ-Charts steht. Trenom taggt ihn als Future Rave, der Download ist gratis."
+   },
+   {
+    "a": [
+     "Three Dot House"
+    ],
+    "t": "Wham! - Last Christmas (2026 Remix)",
+    "ty": "Remix",
+    "g": "house",
+    "s": "Deep House",
+    "sc": "threedothouse/wham-last-christmas",
+    "d": "2026-12-24",
+    "x": "Pünktlich zu Heiligabend hochgeladen: „Last Christmas“ von Wham! als Deep-House-Remix."
+   }
+  ],
   "2026-W51": [
    {
     "a": [
@@ -102,6 +129,170 @@
     "fd": 1,
     "x": "John Newmans „Love Me Again“ als Future-Rave-Remix von einem ganz kleinen Profil, am 14. Dezember hochgeladen. Download-Link steht beim Track.",
     "cv": "https://i1.sndcdn.com/artworks-QCBicYMEIrgwe5bs-oK0xBA-t500x500.jpg"
+   },
+   {
+    "a": [
+     "Mark Sherry"
+    ],
+    "t": "Morten - Gimme Dat (Mark Sherry Remix)",
+    "ty": "Remix",
+    "g": "trance",
+    "s": "Tech Trance",
+    "sc": "marksherrydj/mortengimmedatmarksherryremix",
+    "d": "2026-12-18",
+    "fd": 1,
+    "x": "Trance-Urgestein Mark Sherry hat sich MORTENs „Gimme Dat“ aus den DJ-Charts vorgenommen und daraus ein Tech-Trance-Brett gemacht. Gibt's gratis zum Download, und über 160 Reposts in einer Woche sprechen für sich."
+   },
+   {
+    "a": [
+     "Mark Sherry"
+    ],
+    "t": "Tiesto, FORS - Bring Me To Life (Mark Sherry Remix)",
+    "ty": "Remix",
+    "g": "trance",
+    "s": "Tech Trance",
+    "sc": "marksherrydj/tiestobacktolifemarksherryremix",
+    "d": "2026-12-18",
+    "fd": 1,
+    "x": "Am selben Tag hat Mark Sherry auch Tiëstos „Bring Me To Life“ mit FORS in Richtung Uplifting- und Tech-Trance gedreht. Ebenfalls Free Download und mit über 400 Likes schon gut angekommen."
+   },
+   {
+    "a": [
+     "UNMONKEY"
+    ],
+    "t": "MORTEN - Gimme Dat (Unmonkey Remix)",
+    "ty": "Remix",
+    "g": "main",
+    "s": "Mainstage",
+    "sc": "unmonkeyreborn/morten-gimme-dat-unmonkey",
+    "d": "2026-12-20",
+    "fd": 1,
+    "x": "Mainstage-Version von MORTENs „Gimme Dat“, also genau dein Festival-Bereich. Unmonkey verschenkt den Remix als Free Download."
+   },
+   {
+    "a": [
+     "Sam Sidewayz"
+    ],
+    "t": "IDEMI - Feel The Power (Sam Sidewayz Remix) [FREE DL]",
+    "ty": "Remix",
+    "g": "tech",
+    "s": "Tech House",
+    "sc": "samsidewayz/feelthepower",
+    "d": "2026-12-16",
+    "fd": 1,
+    "x": "Tech-House-Version von IDEMIs „Feel The Power“, das in den DJ-Charts steht. Free Download direkt vom Producer."
+   },
+   {
+    "a": [
+     "ENDLER"
+    ],
+    "t": "Feel The Power (Endler Extended Remix)",
+    "ty": "Remix",
+    "g": "tech",
+    "s": "Tech House",
+    "sc": "itsendler/feelthepower",
+    "d": "2026-12-19",
+    "fd": 1,
+    "x": "Noch ein Tech-House-Remix von „Feel The Power“, diesmal als Extended-Version, also schön DJ-freundlich. Ebenfalls gratis."
+   },
+   {
+    "a": [
+     "Carl Flanagan"
+    ],
+    "t": "Joel Corry - U Remind Me (Carl Flanagan Remix) Free Download",
+    "ty": "Remix",
+    "g": "house",
+    "s": "Organ House",
+    "sc": "djcarlflanagan/joel-corry-u-remind-me-carl",
+    "d": "2026-12-16",
+    "fd": 1,
+    "x": "Joel Corrys „U Remind Me“ als Organ-House-Remix mit Bassline. Carl Flanagan gibt ihn als Free Download raus."
+   },
+   {
+    "a": [
+     "Kryoman"
+    ],
+    "t": "Fred Again, Jamie T - Lights Burn Dimmer (Kryoman Remix)",
+    "ty": "Remix",
+    "g": "melo",
+    "s": "Melodic Techno",
+    "sc": "kryomanofficial/fred-again-jamie-t-lights-burn",
+    "d": "2026-12-18",
+    "x": "Kryoman macht aus Fred again..s und Jamie Ts „Lights Burn Dimmer“ einen euphorischen Melodic-Techno-Rework. Passt gut zur „Lights Burn“-Tourversion, die schon in Releasy steht."
+   },
+   {
+    "a": [
+     "ZANS"
+    ],
+    "t": "Fred again.. x Swedish House Mafia - Turn On The Lights again (ZANS Remix)",
+    "ty": "Remix",
+    "g": "tech",
+    "s": "Tech House",
+    "sc": "zansmixes/turn-on-the-lights-again-zans-remix-7",
+    "d": "2026-12-17",
+    "fd": 1,
+    "x": "Der Festival-Hit von Fred again.. und Swedish House Mafia als Tech-House-Remix. Free Download über Hypeddit."
+   },
+   {
+    "a": [
+     "Jean Milla"
+    ],
+    "t": "La Bouche - Be my lover (Jean Milla Bootleg)",
+    "ty": "Bootleg",
+    "g": "house",
+    "s": "Tribal House",
+    "sc": "jeanmillamusic/la-bouche-be-my-lover-jean",
+    "d": "2026-12-19",
+    "x": "Den 90er-Klassiker „Be My Lover“ von La Bouche gibt's hier als Tribal-House-Bootleg. Schön für einen Throwback-Moment im Set."
+   },
+   {
+    "a": [
+     "DJ Bloome"
+    ],
+    "t": "Gotye ft. Kimbra • Somebody That I Used To Know (DJ Bloome Deep House Remix)",
+    "ty": "Remix",
+    "g": "house",
+    "s": "Deep House",
+    "sc": "thomasblomdk/gotye-ft-kimbra-o-somebody",
+    "d": "2026-12-16",
+    "x": "Gotyes Welthit mit Kimbra als Deep-House-Remix. Über 2000 Plays in den ersten Tagen."
+   },
+   {
+    "a": [
+     "Domus D"
+    ],
+    "t": "Freed from desire Christmas 2026 ( Domus D rework) - Gala",
+    "ty": "Edit",
+    "g": "house",
+    "s": "House",
+    "sc": "domus-d/freed-from-desire-christmas",
+    "d": "2026-12-19",
+    "x": "Galas „Freed From Desire“ als weihnachtlicher House-Rework. Der perfekte Partyhit für die Feiertage."
+   },
+   {
+    "a": [
+     "Chris Bessy"
+    ],
+    "t": "David Guetta, Seth Hills - Gimme That Shit Hard (Chris Bessy Remix)",
+    "ty": "Remix",
+    "g": "melo",
+    "s": "Melodic House",
+    "l": "Davy Production",
+    "sc": "chrisbessy/david-guetta-seth-hills-gimme",
+    "d": "2026-12-20",
+    "x": "Melodischer Remix von „Gimme That Shit Hard“, dem neuen Future-Rave-Track von David Guetta und Seth Hills. Ganz andere Stimmung als das Original."
+   },
+   {
+    "a": [
+     "LadsOnDeck"
+    ],
+    "t": "Sidepiece - Can I Ride [LadsOnDeck Remix]",
+    "ty": "Remix",
+    "g": "house",
+    "s": "House",
+    "sc": "ladsondeckofficial/sidepiece-can-i-ride",
+    "d": "2026-12-15",
+    "x": "Inoffizieller House-Remix von SIDEPIECEs „Can I Ride“. Die offiziellen Remixe von BRANDON, Kyle Watson und HNTR stehen schon in Releasy, so kannst du gut vergleichen."
    }
   ],
   "2026-W50": [
@@ -207,6 +398,43 @@
     "yt": "jspFOaf-dvM",
     "d": "2026-12-11",
     "x": "Offizieller Remix von axxa*s „No Bammer“: Voka aus Vancouver macht daraus shuffelnden UK Garage mit rollender Percussion und fettem Bass."
+   },
+   {
+    "a": [
+     "Noah_Cowing"
+    ],
+    "t": "Steve Lawler - House Record Edit (Free DL)",
+    "ty": "Edit",
+    "g": "tech",
+    "s": "Tech House",
+    "sc": "noah-cowing/steve-lawler-house-record-2",
+    "d": "2026-12-14",
+    "fd": 1,
+    "x": "Edit von Steve Lawlers „House Record“, gratis zum Download. Für einen so kleinen Account kommt er auf ordentlich Plays."
+   },
+   {
+    "a": [
+     "Southmind"
+    ],
+    "t": "KIKI – This One Is For All The Ravers (Southmind Rave Edit)",
+    "ty": "Edit",
+    "g": "techno",
+    "s": "Peak Time Techno",
+    "sc": "nightdiver-nightdiver/kiki-this-one-is-for-all-the",
+    "d": "2026-12-12",
+    "x": "KI/KIs „This One Is For All The Ravers“ als Acid- und Peak-Time-Rave-Edit. Southmind taggt ihn ausdrücklich als Festival-Track."
+   },
+   {
+    "a": [
+     "Sandy Groove"
+    ],
+    "t": "Naoma - Shapeshifter (Sandy Groove Remix)",
+    "ty": "Remix",
+    "g": "house",
+    "s": "Disco House",
+    "sc": "sandygroovemusic/naoma-shapeshifter-sandy",
+    "d": "2026-12-11",
+    "x": "Funky Disco-House-Remix von Naomas „Shapeshifter“, die Extended-Version gibt's über den Link beim Track."
    }
   ],
   "2026-W49": [
@@ -313,6 +541,21 @@
     "x": "Inoffizieller Remix zur neuen Alan-Walker-Single mit Khalid, vom Producer selbst hochgeladen. Genaues Upload-Datum ist nicht belegt, angegeben ist das Datum des Originals."
    }
   ],
+  "2026-W48": [
+   {
+    "a": [
+     "ANDR"
+    ],
+    "t": "London (ANDR Rework)",
+    "ty": "Bootleg",
+    "g": "main",
+    "s": "Future Rave",
+    "sc": "officialandr/morten-david-guetta-london",
+    "d": "2026-11-27",
+    "x": "Rework zu MORTEN, Guetta und Tinie Tempahs London (Original vom 27. November), Download ist offen. Upload-Datum selbst nicht belegt.",
+    "fd": 1
+   }
+  ],
   "2026-W47": [
    {
     "a": [
@@ -400,21 +643,6 @@
     "d": "2026-11-13",
     "x": "Sechs Tracks für große Bühnen: Progressive House und Melodic Techno treffen auf Bass House. Truthlive hatte schon mehrere Beatport-Nummer-1-Tracks.",
     "cv": "https://i1.sndcdn.com/artworks-VriClWxBPW8IEiks-PDfWEQ-t500x500.jpg"
-   }
-  ],
-  "2026-W48": [
-   {
-    "a": [
-     "ANDR"
-    ],
-    "t": "London (ANDR Rework)",
-    "ty": "Bootleg",
-    "g": "main",
-    "s": "Future Rave",
-    "sc": "officialandr/morten-david-guetta-london",
-    "d": "2026-11-27",
-    "x": "Rework zu MORTEN, Guetta und Tinie Tempahs London (Original vom 27. November), Download ist offen. Upload-Datum selbst nicht belegt.",
-    "fd": 1
    }
   ]
  }
