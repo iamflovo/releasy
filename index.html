@@ -1708,7 +1708,7 @@ const size=()=>{document.body.style.paddingBottom=D.hidden?'':D.parentNode.offse
 const tic=p=>{const s=D.querySelector('[data-pl=tog] svg');if(s)s.innerHTML=I[p?'pause':'play']};
 const say=m=>{const p=$('#ps');if(p)p.textContent=m};
 // iPhone startet YouTube nur per Tipp direkt aufs Video: läuft es nach kurzer Zeit nicht, wird das Video groß und tippbar angezeigt
-const ytNeedTap=(p,ms=1300)=>setTimeout(()=>{if(yp!=p||mode!='yt')return;let st;try{st=p.getPlayerState?.()}catch(e){}if(st==1||st==3)return;D.classList.add('ytt');size();say('Einmal direkt aufs Video tippen, dann läuft der ganze Track')},ms);
+const ytNeedTap=(p,ms=1300)=>setTimeout(()=>{if(yp!=p||mode!='yt')return;let st;try{st=p.getPlayerState?.()}catch(e){}if(st==1||st==3)return;D.classList.add('ytt');size();const tip=()=>{let w=0;try{w=p.getCurrentTime?.()||0}catch(e){}return w>.2?'Erst kurz Werbung von YouTube, danach läuft der Track':'Einmal direkt aufs Video tippen, dann läuft der ganze Track'};say(tip());const iv=setInterval(()=>{if(yp!=p||mode!='yt'||!D.classList.contains('ytt')){clearInterval(iv);return}say(tip())},700)},ms);
 const stop=()=>{tok++;au.pause();try{yp?.destroy?.()}catch(e){}yp=null};
 const hide=()=>{stop();clearTimeout(spT);brg=0;Object.assign(spS,{on:false,v:0,want:0,prep:0,rdy:0});npOn=false;mode='';qi=-1;D.hidden=true;D.innerHTML='';D.className='';now();size()};
 const now=()=>{const b=$('#sb');if(b&&sw[si])b.outerHTML=swbot(sw[si]);mark()},mark=()=>{np();mark0()},mark0=()=>document.querySelectorAll('.t').forEach(b=>b.classList.toggle('now',qi>=0&&b.dataset.t==qu[qi]?.id));
