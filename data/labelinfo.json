@@ -96,11 +96,13 @@
   "cecille",
   "club-level-records",
   "clubwrk",
+  "collecting-dots",
   "cr2-records",
   "crossover-label-group",
   "crosstown-rebels",
   "crucast",
   "cyclops-recordings",
+  "danger-den-records",
   "days-like-nights",
   "deadbeats",
   "dharma-worldwide",
@@ -116,6 +118,7 @@
   "earths-only-paradise",
   "eatbrain",
   "ed-banger-records",
+  "elektra-music",
   "elevator-prod",
   "end-of-line-recordings",
   "era",
@@ -154,8 +157,10 @@
   "kashatskikh",
   "kick-out-records",
   "kmvmusic",
+  "knee-deep-in-sound",
   "kntxt",
   "ko-sign",
+  "koltercamp",
   "koltrax",
   "lelantus-records",
   "liftoff-recordings",
@@ -174,6 +179,7 @@
   "metamorfosi",
   "mirror-society",
   "moblack-records",
+  "moments-that-live-forever",
   "monday-morning-records",
   "monta",
   "musical-freedom",
@@ -198,6 +204,7 @@
   "pentaphonia",
   "phantasy-sound",
   "protocol-recordings",
+  "pure-jungle",
   "pure-progressive",
   "pure-trance",
   "purified-records",
@@ -244,8 +251,11 @@
   "tormento-recordings",
   "trace-amounts",
   "tribe-rec",
+  "triple-six-records",
+  "tronic",
   "unit-13-industries",
   "united-identities",
+  "uptempo-is-the-tempo-records",
   "vandit-alternative",
   "vandit-records",
   "vol-gas-records",
@@ -257,7 +267,8 @@
   "world-of-walker-music",
   "x-recordings",
   "yellow-productions",
-  "yes-yes-yes"
+  "yes-yes-yes",
+  "zero-cool"
  ],
  "who": {
   "1605": {
@@ -423,6 +434,9 @@
    "f": "Will Sparks",
    "p": "Teamwrk Records"
   },
+  "collecting-dots": {
+   "b": "OMRI."
+  },
   "columbia": {
    "o": "Sony Music"
   },
@@ -444,6 +458,10 @@
   },
   "cyclops-recordings": {
    "f": "Subtronics"
+  },
+  "danger-den-records": {
+   "b": "Danger Foley",
+   "u": 1
   },
   "darkroom-records": {
    "o": "Interscope Records (Universal Music)"
@@ -510,6 +528,9 @@
   },
   "ed-banger-records": {
    "f": "Busy P (Pedro Winter)"
+  },
+  "elektra-music": {
+   "f": "Charlie Sparks"
   },
   "elevator-prod": {
    "b": "Creeds",
@@ -696,11 +717,18 @@
    "b": "VASSY",
    "u": 1
   },
+  "knee-deep-in-sound": {
+   "b": "Hot Since 82"
+  },
   "kntxt": {
    "f": "Charlotte de Witte"
   },
   "ko-sign": {
    "b": "Uncle Waffles",
+   "u": 1
+  },
+  "koltercamp": {
+   "b": "Kolter",
    "u": 1
   },
   "koltrax": {
@@ -778,6 +806,10 @@
   },
   "moblack-records": {
    "b": "MoBlack"
+  },
+  "moments-that-live-forever": {
+   "b": "TELYKAST",
+   "u": 1
   },
   "monday-morning-records": {
    "f": "Manuel De Lorenzi, Paul DC und Samuele Pirani"
@@ -883,6 +915,9 @@
   },
   "protocol-recordings": {
    "f": "Nicky Romero"
+  },
+  "pure-jungle": {
+   "b": "Bladerunner"
   },
   "pure-progressive": {
    "b": "Solarstone"
@@ -1089,6 +1124,13 @@
   "tribe-rec": {
    "f": "Funk Tribu"
   },
+  "triple-six-records": {
+   "b": "DRS",
+   "u": 1
+  },
+  "tronic": {
+   "f": "Christian Smith"
+  },
   "ukf": {
    "o": "AEI Media"
   },
@@ -1104,6 +1146,9 @@
   },
   "universal-music-italia": {
    "o": "Universal Music"
+  },
+  "uptempo-is-the-tempo-records": {
+   "f": "Sjammienators"
   },
   "vandit-alternative": {
    "f": "Paul van Dyk",
@@ -1166,6 +1211,9 @@
   },
   "zeitgeist": {
    "o": "Intercord Records (Universal Music)"
+  },
+  "zero-cool": {
+   "b": "MOTi"
   }
  },
  "up": {
@@ -1204,6 +1252,7 @@
   "future-rave": "spinnin-records",
   "future-sequence": "planet-punk-music",
   "gameroom-records": "black-hole-recordings",
+  "generation-smash": "smash-the-house",
   "hard-recs": "insomniac-records",
   "high-contrast-recordings": "be-yourself-music",
   "hysteria-records": "spinnin-records",
@@ -1230,6 +1279,7 @@
   "rose-avenue": "warner-music",
   "scantraxx-special": "scantraxx",
   "seven-records": "scantraxx",
+  "smash-deep": "smash-the-house",
   "soave-dusk": "soave-records",
   "sola": "armada-music",
   "spinnin-records": "warner-music",
