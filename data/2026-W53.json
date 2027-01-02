@@ -1,8 +1,8 @@
 [
 {"g":"pop","s":"Dance-Pop","a":["Tate McRae","Peggy Gou"],"t":"Housewife (Peggy Gou Remix)","ty":"Remix","l":"RCA Records","yt":"My8QF45u5Q8","sp":"t:33BWA1hoekHOAqWx0XK9nE","scx":"tate-mcrae/housewife-peggy-gou-remix","r":["Peggy Gou"]},
 {"g":"pop","s":"Dance-Pop","a":["Jennifer Lopez","Robin Schulz"],"t":"Proof of Love (Robin Schulz Remix)","ty":"Remix","yt":"Q86-qNztx3w","sp":"t:4UYYsCrXV1ecBokI1qyf2E","scx":"jenniferlopez/proof-of-love-robin-schulz","r":["Robin Schulz"]},
-{"g":"tech","s":"Tech House","a":["Walker & Royce","Nathan Nicholson"],"t":"MULTIPLY","ty":"Single","l":"Experts Only","scx":"expertsonly/walker-royce-multiply-feat"},
-{"g":"main","s":"Mainstage","a":["Tiësto","BT","Blasterjaxx"],"t":"Love Comes Again (Blasterjaxx 2027 Remix)","ty":"Remix","scx":"blasterjaxx/lca2027","r":["Blasterjaxx"]},
+{"g":"tech","s":"Tech House","a":["Walker & Royce","Nathan Nicholson"],"t":"MULTIPLY","ty":"Single","l":"Experts Only","bp":"track/multiply/31634771","scx":"expertsonly/walker-royce-multiply-feat"},
+{"g":"main","s":"Mainstage","a":["Tiësto","BT","Blasterjaxx"],"t":"Love Comes Again (Blasterjaxx 2027 Remix)","ty":"Remix","yt":"CrD1Y8p_zmI","scx":"blasterjaxx/lca2027","r":["Blasterjaxx"]},
 {"g":"techno","s":"Peak Time Techno","a":["Arkins","Tazze","Abis"],"t":"Workout","ty":"Single","l":"Generation Smash","yt":"3Ykmeu19mmA","scx":"smashthehouse/workout"},
 {"g":"techno","s":"Peak Time Techno","a":["Drunken Kong"],"t":"Cafe Del Mar","ty":"Single","l":"Tronic","scx":"tronic-music/drunken-kong-cafe-del-mar-tronic-1"},
 {"g":"prog","s":"Progressive House","a":["D-SHIFT"],"t":"Cafe Del Mar","ty":"Single","l":"Tronic","scx":"tronic-music/d-shift-cafe-del-mar-tronic-2"},
