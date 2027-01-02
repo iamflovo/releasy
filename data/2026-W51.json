@@ -179,5 +179,7 @@
 {"g":"pop","s":"Dance-Pop","a":["Robin Schulz","Barbara Thalheim"],"t":"Eines Tages","ty":"Single","am":"6842108242","scx":"robin-schulz/eines-tages-feat-barbara","cv":"a:Music211/v4/65/9d/19/659d1945-1de6-adb7-8a14-22a4f30bb009/1200220493760.jpg","sp":"t:5w4D8guQhXlLYeOJrUNCq6"},
 {"g":"pop","s":"Dance-Pop","a":["Lara Trautmann","Felix Jaehn"],"t":"no more...","ty":"Single","l":"Embassy of Music","am":"6840979285","hid":1,"cv":"a:Music211/v4/a6/37/c7/a637c7fd-1a7f-982f-20e6-fa6afde1494d/4069472022091_3000.jpg"},
 {"g":"house","s":"House","a":["Lucas Estrada"],"t":"Feel It","ty":"Single","l":"Loud Division","scx":"lucasestrada/feel-it","cv":"https://i1.sndcdn.com/artworks-6Ybfrt6iX0Cf-0-t500x500.jpg"},
-{"g":"tech","s":"Tech House","a":["Abel Budding"],"t":"Glitch Signal","ty":"Single","l":"Repopulate Mars","scx":"abelbudding-music/glitch-signal","cv":"https://i1.sndcdn.com/artworks-c5bW6ODeTjd1-0-t500x500.jpg"}
+{"g":"tech","s":"Tech House","a":["Abel Budding"],"t":"Glitch Signal","ty":"Single","l":"Repopulate Mars","scx":"abelbudding-music/glitch-signal","cv":"https://i1.sndcdn.com/artworks-c5bW6ODeTjd1-0-t500x500.jpg"},
+{"g":"house","s":"House","a":["Chicago","ESSED"],"t":"Street Player (ESSED Remix)","ty":"Remix","l":"Spinnin' Deep","scx":"chicago-17/street-player-essed-remix-1","r":["ESSED"]},
+{"g":"tech","s":"Bass House","a":["Retrovision"],"t":"I Wanna Vibe","ty":"Single","l":"MORE BASS MORE GOOD","scx":"retrovision-scmusic/i-wanna-vibe"}
 ]
